@@ -1,0 +1,199 @@
+{
+ "pair": "nTMA Prostate (CosMx)",
+ "use_coarse": false,
+ "S": [
+  "B",
+  "T/NK",
+  "endothelial",
+  "epithelial",
+  "myeloid",
+  "stromal"
+ ],
+ "same_eval_idx": true,
+ "arms": {
+  "raw": {
+   "orig": {
+    "nmi": 0.2115,
+    "ari": 0.1451,
+    "clisi": 0.8636,
+    "asw": 0.5146,
+    "iso_labels": 0.519,
+    "bio_v2": 0.4508,
+    "xfer": 0.3269
+   },
+   "rel": {
+    "nmi": 0.2115,
+    "ari": 0.1451,
+    "clisi": 0.8636,
+    "asw": 0.5146,
+    "iso_labels": 0.519,
+    "bio_v2": 0.4508,
+    "xfer": 0.3269
+   },
+   "map": "cvtmaprostate__cosmx_pca__raw.npy",
+   "sec_orig": 27,
+   "sec_rel": 9
+  },
+  "center": {
+   "orig": {
+    "nmi": 0.1999,
+    "ari": 0.131,
+    "clisi": 0.8282,
+    "asw": 0.5155,
+    "iso_labels": 0.5238,
+    "bio_v2": 0.4397,
+    "xfer": 0.4422
+   },
+   "rel": {
+    "nmi": 0.1999,
+    "ari": 0.131,
+    "clisi": 0.8282,
+    "asw": 0.5155,
+    "iso_labels": 0.5238,
+    "bio_v2": 0.4397,
+    "xfer": 0.4422
+   },
+   "map": "cvtmaprostate__cosmx_pca__center.npy",
+   "sec_orig": 9,
+   "sec_rel": 9
+  },
+  "CORAL": {
+   "orig": {
+    "nmi": 0.2258,
+    "ari": 0.1656,
+    "clisi": 0.8726,
+    "asw": 0.5173,
+    "iso_labels": 0.5263,
+    "bio_v2": 0.4615,
+    "xfer": 0.4816
+   },
+   "rel": {
+    "nmi": 0.2258,
+    "ari": 0.1656,
+    "clisi": 0.8726,
+    "asw": 0.5173,
+    "iso_labels": 0.5263,
+    "bio_v2": 0.4615,
+    "xfer": 0.4816
+   },
+   "map": "cvtmaprostate__cosmx_pca__CORAL.npy",
+   "sec_orig": 9,
+   "sec_rel": 9
+  },
+  "MNN-ref": {
+   "orig": {
+    "nmi": 0.1977,
+    "ari": 0.1232,
+    "clisi": 0.8408,
+    "asw": 0.5157,
+    "iso_labels": 0.52,
+    "bio_v2": 0.4395,
+    "xfer": 0.3538
+   },
+   "rel": {
+    "nmi": 0.1977,
+    "ari": 0.1232,
+    "clisi": 0.8408,
+    "asw": 0.5157,
+    "iso_labels": 0.52,
+    "bio_v2": 0.4395,
+    "xfer": 0.3538
+   },
+   "map": "cvtmaprostate__cosmx_pca__MNN-ref.npy",
+   "sec_orig": 10,
+   "sec_rel": 11
+  },
+  "USHER": {
+   "orig": {
+    "nmi": 0.2468,
+    "ari": 0.181,
+    "clisi": 0.8506,
+    "asw": 0.5073,
+    "iso_labels": 0.52,
+    "bio_v2": 0.4611,
+    "xfer": 0.4849
+   },
+   "rel": {
+    "nmi": 0.2468,
+    "ari": 0.181,
+    "clisi": 0.8506,
+    "asw": 0.5073,
+    "iso_labels": 0.52,
+    "bio_v2": 0.4611,
+    "xfer": 0.4849
+   },
+   "map": "cvtmaprostate__cosmx_pca__USHER_s0.npy",
+   "sec_orig": 12,
+   "sec_rel": 10
+  },
+  "FROST_1.0": {
+   "orig": {
+    "nmi": 0.2359,
+    "ari": 0.1888,
+    "clisi": 0.8768,
+    "asw": 0.5171,
+    "iso_labels": 0.5272,
+    "bio_v2": 0.4692,
+    "xfer": 0.4953
+   },
+   "rel": {
+    "nmi": 0.2359,
+    "ari": 0.1888,
+    "clisi": 0.8768,
+    "asw": 0.5171,
+    "iso_labels": 0.5272,
+    "bio_v2": 0.4692,
+    "xfer": 0.4953
+   },
+   "map": "cvtmaprostate__cosmx_pca__FROST_1.0_s0.npy",
+   "sec_orig": 10,
+   "sec_rel": 10
+  },
+  "FROST_1.0.3": {
+   "orig": {
+    "nmi": 0.2514,
+    "ari": 0.2027,
+    "clisi": 0.8751,
+    "asw": 0.5203,
+    "iso_labels": 0.529,
+    "bio_v2": 0.4757,
+    "xfer": 0.5046
+   },
+   "rel": {
+    "nmi": 0.2514,
+    "ari": 0.2027,
+    "clisi": 0.8751,
+    "asw": 0.5203,
+    "iso_labels": 0.529,
+    "bio_v2": 0.4757,
+    "xfer": 0.5046
+   },
+   "map": "cvtmaprostate__cosmx_pca__FROST_1.0.3_s0.npy",
+   "sec_orig": 21,
+   "sec_rel": 15
+  },
+  "FROST_1.0.5": {
+   "orig": {
+    "nmi": 0.2556,
+    "ari": 0.2108,
+    "clisi": 0.8729,
+    "asw": 0.5211,
+    "iso_labels": 0.5298,
+    "bio_v2": 0.478,
+    "xfer": 0.5232
+   },
+   "rel": {
+    "nmi": 0.2556,
+    "ari": 0.2108,
+    "clisi": 0.8729,
+    "asw": 0.5211,
+    "iso_labels": 0.5298,
+    "bio_v2": 0.478,
+    "xfer": 0.5232
+   },
+   "map": "cvtmaprostate__cosmx_pca__FROST_1.0.5_s0.npy",
+   "sec_orig": 13,
+   "sec_rel": 15
+  }
+ }
+}

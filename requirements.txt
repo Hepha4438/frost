@@ -1,0 +1,26 @@
+# Core scientific stack (matches Kaggle Python 3.13.16 / T4 CUDA environment)
+# On Kaggle, keep preinstalled torch==2.11.0+cu130 and numpy==2.1.3 intact (do not upgrade numpy mid-session).
+numpy==2.1.3
+scipy==1.16.3
+pandas>=2.2.0
+scikit-learn==1.6.1
+pynndescent==0.6.0
+umap-learn==0.5.12
+
+# Single-cell & spatial omics
+anndata==0.11.4
+scanpy==1.12.6
+scib-metrics==0.6.2
+igraph==1.0.0
+POT==0.9.7.post1
+h5py>=3.10.0
+
+# Deep learning & utilities
+torch>=2.6.0
+tqdm>=4.66.0
+requests>=2.31.0
+openpyxl>=3.1.0
+
+# Optional / stage-specific dependencies
+# scgpt-spatial (installed from github.com/bowang-lab/scGPT-spatial for scGPT-spatial embedding prep & masked imputation)
+# scanorama / harmonypy (optional comparator backends)

@@ -1,0 +1,75 @@
+{
+ "spec": [
+  "NSCLC",
+  "nsclc",
+  "lung13/scgpt",
+  "nsclc_ref",
+  100.0
+ ],
+ "n": 500,
+ "dim": 512,
+ "K": 8,
+ "frac_isolated": 0.0,
+ "rows": {
+  "real": {
+   "orig": {
+    "on": true,
+    "lam": 0.1,
+    "w": 75.711,
+    "k": 7
+   },
+   "rel": {
+    "on": true,
+    "lam": 0.1,
+    "w": 75.711,
+    "k": 7
+   },
+   "equal_cols": true,
+   "sa_sb_bitequal": true,
+   "w_expr_equal": true,
+   "loss_grid_orig": {
+    "0.0": 2.8541,
+    "0.01": 2.855,
+    "0.1": 2.8669,
+    "1.0": 3.2216,
+    "3.0": 3.4803,
+    "10.0": 3.5087,
+    "30.0": 3.5181,
+    "100.0": 3.5163
+   },
+   "sec_orig": 209.5,
+   "sec_rel": 211.8
+  },
+  "shuf": {
+   "orig": {
+    "on": false,
+    "lam": 100.0,
+    "w": 0.0,
+    "k": 0
+   },
+   "rel": {
+    "on": false,
+    "lam": 100.0,
+    "w": 0.0,
+    "k": 0
+   },
+   "equal_cols": true,
+   "sa_sb_bitequal": true,
+   "w_expr_equal": true,
+   "loss_grid_orig": {
+    "0.0": 2.2675,
+    "0.01": 2.271,
+    "0.1": 2.3046,
+    "1.0": 2.4361,
+    "3.0": 1.5293,
+    "10.0": 1.5324,
+    "30.0": 1.536,
+    "100.0": 1.5305
+   },
+   "sec_orig": 262.3,
+   "sec_rel": 226.7
+  }
+ },
+ "all_equal": true,
+ "seconds": 911.8
+}

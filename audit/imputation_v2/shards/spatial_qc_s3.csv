@@ -1,0 +1,3 @@
+pair_id,tissue,extent_x_um,extent_y_um,median_nearest_neighbor_um,nn1_median_um,expected_spacing,spacing_flag,flag_lt30_bins
+coad:cosmx6k/pca,coad,7221.788135906852,10230.615938233317,15.906898812590374,15.907,cell-resolution assay (5-20 um),False,False
+coad:visiumhd_ffpe/pca,coad,6671.513525902435,6779.743139494715,15.987248790050394,15.987,cell-resolution assay (5-20 um),False,False

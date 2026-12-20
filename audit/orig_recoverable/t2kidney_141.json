@@ -1,0 +1,18 @@
+{
+ "xenium": [
+  "T/NK",
+  "endothelial",
+  "epithelial",
+  "myeloid",
+  "stromal"
+ ],
+ "cosmx": [
+  "B",
+  "T/NK",
+  "endothelial",
+  "epithelial",
+  "myeloid",
+  "stromal"
+ ],
+ "_ghi_chu": "TMA t2 kidney (vong 141): lop >= 50 diem hq trong lite"
+}

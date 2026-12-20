@@ -1,0 +1,1105 @@
+[{"stream_name":"stderr","time":8.430533074,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.430580439,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.430585473,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.43058824,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":9.166342057,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.166374094,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.166378266,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.166381156,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":10.760593289,"data":"/tmp/ipykernel_16/2383509127.py:8: DeprecationWarning: Python 3.14 will, by default, filter extracted tar archives and reject files or modify their metadata. Use the filter argument to control this behavior.\n"}
+,{"stream_name":"stderr","time":10.760626551,"data":"  tf.extractall(WORK_DIR)\n"}
+,{"stream_name":"stderr","time":10.760631528,"data":"\n"}
+,{"stream_name":"stderr","time":10.760635268,"data":"/tmp/ipykernel_16/2383509127.py:8: DeprecationWarning: Python 3.14 will, by default, filter extracted tar archives and reject files or modify their metadata. Use the filter argument to control this behavior.\n"}
+,{"stream_name":"stderr","time":10.760639908,"data":"  tf.extractall(WORK_DIR)\n"}
+,{"stream_name":"stderr","time":21.687470469,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":21.687510116,"data":"I0000 00:00:1797756494.536846      16 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":21.890690906,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":21.890728371,"data":"I0000 00:00:1797756494.536846      16 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":21.890733839,"data":"\n"}
+,{"stream_name":"stderr","time":21.890737761,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":21.890741472,"data":"I0000 00:00:1797756494.536846      16 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":30.44909067,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":30.449127801,"data":"I0000 00:00:1797756504.382127      16 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":30.652265406,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":30.65228809,"data":"I0000 00:00:1797756504.382127      16 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":30.652291961,"data":"\n"}
+,{"stream_name":"stderr","time":30.652294742,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":30.652297682,"data":"I0000 00:00:1797756504.382127      16 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":35.798651081,"data":"/usr/local/lib/python3.13/dist-packages/ot/datasets.py:204: SyntaxWarning: invalid escape sequence '\\d'\n"}
+,{"stream_name":"stderr","time":35.798688266,"data":"  positive floating numbers corresponding to the isotropic variances in the principal subspace, for the source and target distributions, respectively. The same as \\delta in :ref:`[1] \u003creferences-make_gauss-hd\u003e`, Proposition 2.2\n"}
+,{"stream_name":"stderr","time":35.798696364,"data":"\n"}
+,{"stream_name":"stderr","time":35.798700574,"data":"/usr/local/lib/python3.13/dist-packages/ot/datasets.py:204: SyntaxWarning: invalid escape sequence '\\d'\n"}
+,{"stream_name":"stderr","time":35.798704895,"data":"  positive floating numbers corresponding to the isotropic variances in the principal subspace, for the source and target distributions, respectively. The same as \\delta in :ref:`[1] \u003creferences-make_gauss-hd\u003e`, Proposition 2.2\n"}
+,{"stream_name":"stderr","time":49.43936676,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+,{"stream_name":"stderr","time":49.439405028,"data":"bigframes 2.51.0 requires google-cloud-bigquery-storage\u003c3.0.0,\u003e=2.30.0, which is not installed.\n"}
+,{"stream_name":"stderr","time":49.43941222,"data":"dopamine-rl 4.1.2 requires gym\u003c=0.25.2, but you have gym 0.26.2 which is incompatible.\n"}
+,{"stream_name":"stderr","time":49.439417697,"data":"moviepy 1.0.3 requires decorator\u003c5.0,\u003e=4.0.2, but you have decorator 5.3.1 which is incompatible.\n"}
+,{"stream_name":"stderr","time":49.439422417,"data":"ydf 0.15.0 requires protobuf\u003c7.0.0,\u003e=5.29.1, but you have protobuf 7.36.2 which is incompatible.\n"}
+,{"stream_name":"stderr","time":49.439427612,"data":"gradio 6.30.0 requires pillow\u003c13.0,\u003e=8.0, but you have pillow 13.0.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":49.655528805,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+,{"stream_name":"stderr","time":49.655564349,"data":"bigframes 2.51.0 requires google-cloud-bigquery-storage\u003c3.0.0,\u003e=2.30.0, which is not installed.\n"}
+,{"stream_name":"stderr","time":49.655571892,"data":"dopamine-rl 4.1.2 requires gym\u003c=0.25.2, but you have gym 0.26.2 which is incompatible.\n"}
+,{"stream_name":"stderr","time":49.655578536,"data":"moviepy 1.0.3 requires decorator\u003c5.0,\u003e=4.0.2, but you have decorator 5.3.1 which is incompatible.\n"}
+,{"stream_name":"stderr","time":49.655584713,"data":"ydf 0.15.0 requires protobuf\u003c7.0.0,\u003e=5.29.1, but you have protobuf 7.36.2 which is incompatible.\n"}
+,{"stream_name":"stderr","time":49.655591443,"data":"gradio 6.30.0 requires pillow\u003c13.0,\u003e=8.0, but you have pillow 13.0.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":49.6555978,"data":"\n"}
+,{"stream_name":"stderr","time":49.655603626,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+,{"stream_name":"stderr","time":49.65561016,"data":"bigframes 2.51.0 requires google-cloud-bigquery-storage\u003c3.0.0,\u003e=2.30.0, which is not installed.\n"}
+,{"stream_name":"stderr","time":49.65561693,"data":"dopamine-rl 4.1.2 requires gym\u003c=0.25.2, but you have gym 0.26.2 which is incompatible.\n"}
+,{"stream_name":"stderr","time":49.655623187,"data":"moviepy 1.0.3 requires decorator\u003c5.0,\u003e=4.0.2, but you have decorator 5.3.1 which is incompatible.\n"}
+,{"stream_name":"stderr","time":49.655641721,"data":"ydf 0.15.0 requires protobuf\u003c7.0.0,\u003e=5.29.1, but you have protobuf 7.36.2 which is incompatible.\n"}
+,{"stream_name":"stderr","time":49.65564688,"data":"gradio 6.30.0 requires pillow\u003c13.0,\u003e=8.0, but you have pillow 13.0.0 which is incompatible.\n"}
+,{"stream_name":"stdout","time":68.229583069,"data":"[versions] scib-metrics 0.6.2\n"}
+,{"stream_name":"stdout","time":68.231245032,"data":"[versions] pynndescent 0.6.0\n"}
+,{"stream_name":"stdout","time":68.233453896,"data":"[versions] igraph 1.0.0\n"}
+,{"stream_name":"stdout","time":68.23480002,"data":"[versions] leidenalg not installed\n"}
+,{"stream_name":"stdout","time":68.236381764,"data":"[versions] numba 0.61.2\n"}
+,{"stream_name":"stdout","time":68.241937985,"data":"[versions] numpy 2.2.6\n"}
+,{"stream_name":"stdout","time":68.242842979,"data":"===== pip freeze =====\n"}
+,{"stream_name":"stdout","time":69.346322313,"data":"a2a-sdk==1.3.1\n"}
+,{"stream_name":"stdout","time":69.346358364,"data":"absl-py==2.0.0\n"}
+,{"stream_name":"stdout","time":69.346363779,"data":"accelerate==1.15.0\n"}
+,{"stream_name":"stdout","time":69.346368004,"data":"access==1.1.10.post3\n"}
+,{"stream_name":"stdout","time":69.346371733,"data":"affine==3.0.1\n"}
+,{"stream_name":"stdout","time":69.346375474,"data":"aiofiles==25.1.0\n"}
+,{"stream_name":"stdout","time":69.346379205,"data":"aiohappyeyeballs==2.7.1\n"}
+,{"stream_name":"stdout","time":69.346383111,"data":"aiohttp==3.14.5\n"}
+,{"stream_name":"stdout","time":69.346386804,"data":"aiosignal==1.4.0\n"}
+,{"stream_name":"stdout","time":69.346390377,"data":"aiosqlite==0.22.1\n"}
+,{"stream_name":"stdout","time":69.346393815,"data":"alabaster==1.0.0\n"}
+,{"stream_name":"stdout","time":69.346397785,"data":"albucore==0.0.24\n"}
+,{"stream_name":"stdout","time":69.346401104,"data":"albumentations==2.0.8\n"}
+,{"stream_name":"stdout","time":69.346404474,"data":"ale-py==0.12.1\n"}
+,{"stream_name":"stdout","time":69.346407997,"data":"alembic==1.20.1\n"}
+,{"stream_name":"stdout","time":69.346411561,"data":"altair==5.5.0\n"}
+,{"stream_name":"stdout","time":69.3464149,"data":"anndata==0.14.0\n"}
+,{"stream_name":"stdout","time":69.346418613,"data":"annotated-doc==0.0.5\n"}
+,{"stream_name":"stdout","time":69.346422045,"data":"annotated-types==0.8.0\n"}
+,{"stream_name":"stdout","time":69.346425801,"data":"anyio==4.15.1\n"}
+,{"stream_name":"stdout","time":69.346429699,"data":"anywidget==0.9.21\n"}
+,{"stream_name":"stdout","time":69.346433121,"data":"apsw==3.54.1.0\n"}
+,{"stream_name":"stdout","time":69.346436816,"data":"argon2-cffi==25.1.0\n"}
+,{"stream_name":"stdout","time":69.34644012,"data":"argon2-cffi-bindings==26.1.0\n"}
+,{"stream_name":"stdout","time":69.346443488,"data":"args==0.1.0\n"}
+,{"stream_name":"stdout","time":69.346447313,"data":"array-api-compat==1.16.0\n"}
+,{"stream_name":"stdout","time":69.346450695,"data":"array_record==0.8.6\n"}
+,{"stream_name":"stdout","time":69.34645454,"data":"arrow==1.4.0\n"}
+,{"stream_name":"stdout","time":69.346458066,"data":"arviz==0.22.0\n"}
+,{"stream_name":"stdout","time":69.346461668,"data":"asn1crypto==1.5.1\n"}
+,{"stream_name":"stdout","time":69.346465077,"data":"astropy==7.2.3\n"}
+,{"stream_name":"stdout","time":69.346468556,"data":"astropy-iers-data==0.2026.10.19.0.52.1\n"}
+,{"stream_name":"stdout","time":69.346472004,"data":"asttokens==3.0.2\n"}
+,{"stream_name":"stdout","time":69.346476063,"data":"astunparse==1.6.3\n"}
+,{"stream_name":"stdout","time":69.346497646,"data":"async-lru==2.4.0\n"}
+,{"stream_name":"stdout","time":69.346501885,"data":"atpublic==5.1\n"}
+,{"stream_name":"stdout","time":69.346505175,"data":"attrs==26.1.0\n"}
+,{"stream_name":"stdout","time":69.346508405,"data":"audioop-lts==0.2.2\n"}
+,{"stream_name":"stdout","time":69.346511802,"data":"audioread==3.1.0\n"}
+,{"stream_name":"stdout","time":69.346515028,"data":"Authlib==1.9.1\n"}
+,{"stream_name":"stdout","time":69.346518201,"data":"autograd==1.9.1\n"}
+,{"stream_name":"stdout","time":69.346521549,"data":"babel==2.18.0\n"}
+,{"stream_name":"stdout","time":69.346525096,"data":"backcall==0.2.0\n"}
+,{"stream_name":"stdout","time":69.346528708,"data":"bayesian-optimization==3.4.0\n"}
+,{"stream_name":"stdout","time":69.346532244,"data":"beartype==0.23.1\n"}
+,{"stream_name":"stdout","time":69.346536048,"data":"beautifulsoup4==4.13.5\n"}
+,{"stream_name":"stdout","time":69.346539824,"data":"betterproto==2.0.0b7\n"}
+,{"stream_name":"stdout","time":69.346543709,"data":"bigframes==2.51.0\n"}
+,{"stream_name":"stdout","time":69.346547483,"data":"bigquery-magics==0.14.0\n"}
+,{"stream_name":"stdout","time":69.346551293,"data":"black==26.10.1\n"}
+,{"stream_name":"stdout","time":69.346554974,"data":"blake3==1.0.11\n"}
+,{"stream_name":"stdout","time":69.346559022,"data":"bleach==6.4.0\n"}
+,{"stream_name":"stdout","time":69.346562604,"data":"blinker==1.9.0\n"}
+,{"stream_name":"stdout","time":69.346566031,"data":"blis==1.3.3\n"}
+,{"stream_name":"stdout","time":69.346569441,"data":"blobfile==3.3.0\n"}
+,{"stream_name":"stdout","time":69.346572796,"data":"blosc2==4.14.1\n"}
+,{"stream_name":"stdout","time":69.346576047,"data":"bokeh==3.8.2\n"}
+,{"stream_name":"stdout","time":69.346579128,"data":"Boruta==0.4.3\n"}
+,{"stream_name":"stdout","time":69.346582178,"data":"boto3==1.44.4\n"}
+,{"stream_name":"stdout","time":69.346585764,"data":"botocore==1.44.4\n"}
+,{"stream_name":"stdout","time":69.346589073,"data":"Bottleneck==1.4.2\n"}
+,{"stream_name":"stdout","time":69.346592629,"data":"bqplot==0.12.47\n"}
+,{"stream_name":"stdout","time":69.346596039,"data":"branca==0.8.2\n"}
+,{"stream_name":"stdout","time":69.346599516,"data":"brotli==1.2.1\n"}
+,{"stream_name":"stdout","time":69.346602889,"data":"build==1.6.1\n"}
+,{"stream_name":"stdout","time":69.346606388,"data":"cachebox==5.2.3\n"}
+,{"stream_name":"stdout","time":69.346609723,"data":"CacheControl==0.14.4\n"}
+,{"stream_name":"stdout","time":69.346613532,"data":"cachetools==6.2.6\n"}
+,{"stream_name":"stdout","time":69.346616926,"data":"Cartopy==0.26.0\n"}
+,{"stream_name":"stdout","time":69.346620612,"data":"catalogue==2.0.10\n"}
+,{"stream_name":"stdout","time":69.346624219,"data":"catboost==1.2.10\n"}
+,{"stream_name":"stdout","time":69.346627988,"data":"category_encoders==2.11.2\n"}
+,{"stream_name":"stdout","time":69.346631309,"data":"certifi==2026.10.23\n"}
+,{"stream_name":"stdout","time":69.346634748,"data":"cesium==0.12.4\n"}
+,{"stream_name":"stdout","time":69.346638444,"data":"cffi==2.1.1\n"}
+,{"stream_name":"stdout","time":69.346642269,"data":"chardet==5.2.0\n"}
+,{"stream_name":"stdout","time":69.34664557,"data":"charset-normalizer==3.4.9\n"}
+,{"stream_name":"stdout","time":69.346649002,"data":"chex==0.1.90\n"}
+,{"stream_name":"stdout","time":69.346681479,"data":"clarabel==0.11.1\n"}
+,{"stream_name":"stdout","time":69.346685204,"data":"click==8.5.0\n"}
+,{"stream_name":"stdout","time":69.346688489,"data":"click-plugins==1.1.1.2\n"}
+,{"stream_name":"stdout","time":69.346698592,"data":"cligj==0.7.2\n"}
+,{"stream_name":"stdout","time":69.346702396,"data":"clint==0.5.1\n"}
+,{"stream_name":"stdout","time":69.346706054,"data":"cloudpathlib==0.26.0\n"}
+,{"stream_name":"stdout","time":69.346709924,"data":"cloudpickle==3.1.2\n"}
+,{"stream_name":"stdout","time":69.346713604,"data":"cmake==3.31.10\n"}
+,{"stream_name":"stdout","time":69.346717055,"data":"cmdstanpy==1.3.0\n"}
+,{"stream_name":"stdout","time":69.346720596,"data":"colorama==0.4.6\n"}
+,{"stream_name":"stdout","time":69.346724296,"data":"colorcet==3.2.1\n"}
+,{"stream_name":"stdout","time":69.346728011,"data":"colorlog==6.12.0\n"}
+,{"stream_name":"stdout","time":69.346731798,"data":"colorlover==0.3.0\n"}
+,{"stream_name":"stdout","time":69.34673538,"data":"comm==0.2.3\n"}
+,{"stream_name":"stdout","time":69.346739237,"data":"community==1.0.0b1\n"}
+,{"stream_name":"stdout","time":69.346743044,"data":"confection==1.3.3\n"}
+,{"stream_name":"stdout","time":69.346746455,"data":"ConfigSpace==1.2.2\n"}
+,{"stream_name":"stdout","time":69.346753498,"data":"cons==0.4.7\n"}
+,{"stream_name":"stdout","time":69.346758206,"data":"contourpy==1.4.0\n"}
+,{"stream_name":"stdout","time":69.346761995,"data":"coverage==7.17.3\n"}
+,{"stream_name":"stdout","time":69.346765802,"data":"cpsat-logutils==1.0.0\n"}
+,{"stream_name":"stdout","time":69.346769597,"data":"cramjam==2.14.0\n"}
+,{"stream_name":"stdout","time":69.346773846,"data":"cryptography==50.0.2\n"}
+,{"stream_name":"stdout","time":69.346777732,"data":"cufflinks==0.17.3\n"}
+,{"stream_name":"stdout","time":69.346781521,"data":"curl_cffi==0.16.3\n"}
+,{"stream_name":"stdout","time":69.346785241,"data":"cvxopt==1.3.2\n"}
+,{"stream_name":"stdout","time":69.346789495,"data":"cvxpy==1.6.7\n"}
+,{"stream_name":"stdout","time":69.346793061,"data":"cycler==0.12.1\n"}
+,{"stream_name":"stdout","time":69.346796745,"data":"cyipopt==1.5.0\n"}
+,{"stream_name":"stdout","time":69.346801492,"data":"cymem==2.0.13\n"}
+,{"stream_name":"stdout","time":69.346805663,"data":"Cython==3.0.12\n"}
+,{"stream_name":"stdout","time":69.346809318,"data":"cytoolz==1.2.0\n"}
+,{"stream_name":"stdout","time":69.346813032,"data":"dacite==1.9.2\n"}
+,{"stream_name":"stdout","time":69.346816801,"data":"dask==2026.8.0\n"}
+,{"stream_name":"stdout","time":69.346820561,"data":"dask-expr==2.0.0\n"}
+,{"stream_name":"stdout","time":69.346824079,"data":"dask-jobqueue==0.9.0\n"}
+,{"stream_name":"stdout","time":69.346827759,"data":"dataclasses-json==0.6.7\n"}
+,{"stream_name":"stdout","time":69.346831549,"data":"dataproc-spark-connect==1.1.0\n"}
+,{"stream_name":"stdout","time":69.346835487,"data":"datasets==4.8.5\n"}
+,{"stream_name":"stdout","time":69.34683922400001,"data":"db-dtypes==1.9.0\n"}
+,{"stream_name":"stdout","time":69.346846028,"data":"dbus-python==1.3.2\n"}
+,{"stream_name":"stdout","time":69.346849913,"data":"deap==1.4.4\n"}
+,{"stream_name":"stdout","time":69.34685358,"data":"debugpy==1.8.15\n"}
+,{"stream_name":"stdout","time":69.346857265,"data":"decorator==5.3.1\n"}
+,{"stream_name":"stdout","time":69.346860898,"data":"deepdiff==9.1.0\n"}
+,{"stream_name":"stdout","time":69.346864488,"data":"defusedxml==0.7.1\n"}
+,{"stream_name":"stdout","time":69.346868431,"data":"Deprecated==3.0.1\n"}
+,{"stream_name":"stdout","time":69.346872345,"data":"deprecation==2.1.0\n"}
+,{"stream_name":"stdout","time":69.346875954,"data":"diffusers==0.42.0\n"}
+,{"stream_name":"stdout","time":69.346879744,"data":"dill==0.4.1\n"}
+,{"stream_name":"stdout","time":69.346888421,"data":"dipy==1.12.1\n"}
+,{"stream_name":"stdout","time":69.346891796,"data":"distributed==2026.8.0\n"}
+,{"stream_name":"stdout","time":69.34689542,"data":"distro==1.9.0\n"}
+,{"stream_name":"stdout","time":69.346898764,"data":"dlib==20.0.1\n"}
+,{"stream_name":"stdout","time":69.346902508,"data":"dm-tree==0.1.10\n"}
+,{"stream_name":"stdout","time":69.346907626,"data":"dnspython==2.9.2\n"}
+,{"stream_name":"stdout","time":69.346911147,"data":"docker==7.2.0\n"}
+,{"stream_name":"stdout","time":69.34691465,"data":"docstring-to-markdown==0.17\n"}
+,{"stream_name":"stdout","time":69.346918151,"data":"docstring_parser==0.18.0\n"}
+,{"stream_name":"stdout","time":69.346921813,"data":"docutils==0.21.2\n"}
+,{"stream_name":"stdout","time":69.346925198,"data":"donfig==0.8.1.post1\n"}
+,{"stream_name":"stdout","time":69.346928364,"data":"dopamine_rl==4.1.2\n"}
+,{"stream_name":"stdout","time":69.346932186,"data":"duckdb==1.3.2\n"}
+,{"stream_name":"stdout","time":69.346935676,"data":"earthengine-api==1.7.39\n"}
+,{"stream_name":"stdout","time":69.346939453,"data":"easydict==1.13\n"}
+,{"stream_name":"stdout","time":69.346942798,"data":"easyocr==1.7.2\n"}
+,{"stream_name":"stdout","time":69.346946122,"data":"editdistance==0.8.1\n"}
+,{"stream_name":"stdout","time":69.34694948,"data":"eerepr==0.1.3\n"}
+,{"stream_name":"stdout","time":69.346953191,"data":"einops==0.8.2\n"}
+,{"stream_name":"stdout","time":69.346956512,"data":"email-validator==2.4.0\n"}
+,{"stream_name":"stdout","time":69.346960832,"data":"emoji==2.16.0\n"}
+,{"stream_name":"stdout","time":69.346964763,"data":"en_core_web_sm @ https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl#sha256=1932429db727d4bff3deed6b34cfc05df17794f4a52eeb26cf8928f7c1a0fb85\n"}
+,{"stream_name":"stdout","time":69.346970456,"data":"entrypoints==0.4.2\n"}
+,{"stream_name":"stdout","time":69.346973973,"data":"esda==2.9.0\n"}
+,{"stream_name":"stdout","time":69.346977384,"data":"et_xmlfile==2.0.0\n"}
+,{"stream_name":"stdout","time":69.346980913,"data":"etils==1.14.0\n"}
+,{"stream_name":"stdout","time":69.346984463,"data":"etuples==0.3.10\n"}
+,{"stream_name":"stdout","time":69.34698808,"data":"execnb==0.3.4\n"}
+,{"stream_name":"stdout","time":69.346991516,"data":"Farama-Notifications==0.0.6\n"}
+,{"stream_name":"stdout","time":69.346995047,"data":"fast-array-utils==1.7.0\n"}
+,{"stream_name":"stdout","time":69.346998572,"data":"fastai==2.8.12\n"}
+,{"stream_name":"stdout","time":69.34700206,"data":"fastapi==0.141.1\n"}
+,{"stream_name":"stdout","time":69.347005582,"data":"fastcore==2.2.44\n"}
+,{"stream_name":"stdout","time":69.347008949,"data":"fastdownload==0.0.8\n"}
+,{"stream_name":"stdout","time":69.347012264,"data":"fastgit==0.1.5\n"}
+,{"stream_name":"stdout","time":69.347015583,"data":"fastjsonschema==2.22.2\n"}
+,{"stream_name":"stdout","time":69.347019288,"data":"fastprogress==1.1.6\n"}
+,{"stream_name":"stdout","time":69.347022752,"data":"fastspec==0.2.7\n"}
+,{"stream_name":"stdout","time":69.347026151,"data":"fasttext==0.9.3\n"}
+,{"stream_name":"stdout","time":69.347029643,"data":"fasttransform==0.0.5\n"}
+,{"stream_name":"stdout","time":69.347032753,"data":"fasttransport==0.0.4\n"}
+,{"stream_name":"stdout","time":69.347035933,"data":"fastuuid==0.14.0\n"}
+,{"stream_name":"stdout","time":69.347039115,"data":"featuretools==1.31.0\n"}
+,{"stream_name":"stdout","time":69.34704246,"data":"filelock==4.2.4\n"}
+,{"stream_name":"stdout","time":69.34704608,"data":"filetype==1.2.0\n"}
+,{"stream_name":"stdout","time":69.347054096,"data":"fiona==1.10.1\n"}
+,{"stream_name":"stdout","time":69.347057755,"data":"firebase-admin==6.9.0\n"}
+,{"stream_name":"stdout","time":69.347060975,"data":"Flask==3.1.3\n"}
+,{"stream_name":"stdout","time":69.347064736,"data":"flatbuffers==25.12.19\n"}
+,{"stream_name":"stdout","time":69.3470683,"data":"flax==0.12.12\n"}
+,{"stream_name":"stdout","time":69.347071704,"data":"folium==0.20.0\n"}
+,{"stream_name":"stdout","time":69.347075173,"data":"fonttools==4.67.0\n"}
+,{"stream_name":"stdout","time":69.347078845,"data":"formulaic==1.2.2\n"}
+,{"stream_name":"stdout","time":69.347082122,"data":"fqdn==1.6.0\n"}
+,{"stream_name":"stdout","time":69.347085265,"data":"frozendict==2.4.7\n"}
+,{"stream_name":"stdout","time":69.347088763,"data":"frozenlist==1.8.0\n"}
+,{"stream_name":"stdout","time":69.34709241,"data":"fsspec==2025.12.0\n"}
+,{"stream_name":"stdout","time":69.347096045,"data":"func_timeout==4.3.5\n"}
+,{"stream_name":"stdout","time":69.347099379,"data":"funcy==2.1\n"}
+,{"stream_name":"stdout","time":69.347102937,"data":"fury==0.11.0\n"}
+,{"stream_name":"stdout","time":69.347106434,"data":"future==1.0.0\n"}
+,{"stream_name":"stdout","time":69.347110183,"data":"fuzzywuzzy==0.18.0\n"}
+,{"stream_name":"stdout","time":69.34711381299999,"data":"gast==0.7.0\n"}
+,{"stream_name":"stdout","time":69.347117306,"data":"gatspy==0.3\n"}
+,{"stream_name":"stdout","time":69.347120742,"data":"gcsfs==2025.12.0\n"}
+,{"stream_name":"stdout","time":69.347124208,"data":"GDAL==3.8.4\n"}
+,{"stream_name":"stdout","time":69.347127648,"data":"gdown==5.2.2\n"}
+,{"stream_name":"stdout","time":69.347131197,"data":"geemap==0.38.9\n"}
+,{"stream_name":"stdout","time":69.347155138,"data":"gensim==4.4.0\n"}
+,{"stream_name":"stdout","time":69.347161408,"data":"geocoder==1.38.1\n"}
+,{"stream_name":"stdout","time":69.347165048,"data":"geographiclib==2.1\n"}
+,{"stream_name":"stdout","time":69.347168875,"data":"geojson==3.3.0\n"}
+,{"stream_name":"stdout","time":69.347172657,"data":"geopandas==1.2.0\n"}
+,{"stream_name":"stdout","time":69.347176345,"data":"geopy==2.4.1\n"}
+,{"stream_name":"stdout","time":69.347179898,"data":"gepa==0.1.4\n"}
+,{"stream_name":"stdout","time":69.347183828,"data":"ghapi==2.1.5\n"}
+,{"stream_name":"stdout","time":69.34720389,"data":"giddy==2.3.9\n"}
+,{"stream_name":"stdout","time":69.347222702,"data":"gin-config==0.5.0\n"}
+,{"stream_name":"stdout","time":69.34722708,"data":"glob2==0.7\n"}
+,{"stream_name":"stdout","time":69.347230769,"data":"google==3.0.0\n"}
+,{"stream_name":"stdout","time":69.347234388,"data":"google-adk==2.7.1\n"}
+,{"stream_name":"stdout","time":69.347238393,"data":"google-api-core==2.30.3\n"}
+,{"stream_name":"stdout","time":69.347242263,"data":"google-api-python-client==2.201.0\n"}
+,{"stream_name":"stdout","time":69.347246001,"data":"google-auth==2.49.0\n"}
+,{"stream_name":"stdout","time":69.347249936,"data":"google-auth-httplib2==0.4.4\n"}
+,{"stream_name":"stdout","time":69.347253994,"data":"google-auth-oauthlib==1.5.0\n"}
+,{"stream_name":"stdout","time":69.347257496,"data":"google-cloud-aiplatform==2.9.0\n"}
+,{"stream_name":"stdout","time":69.347261424,"data":"google-cloud-bigquery==3.46.2\n"}
+,{"stream_name":"stdout","time":69.347265129,"data":"google-cloud-bigquery-connection==1.23.0\n"}
+,{"stream_name":"stdout","time":69.347269074,"data":"google-cloud-core==2.8.0\n"}
+,{"stream_name":"stdout","time":69.34727255,"data":"google-cloud-dataproc==5.32.0\n"}
+,{"stream_name":"stdout","time":69.347281528,"data":"google-cloud-datastore==2.27.0\n"}
+,{"stream_name":"stdout","time":69.347287871,"data":"google-cloud-firestore==2.34.1\n"}
+,{"stream_name":"stdout","time":69.347291764,"data":"google-cloud-functions==1.25.0\n"}
+,{"stream_name":"stdout","time":69.347295466,"data":"google-cloud-language==2.22.0\n"}
+,{"stream_name":"stdout","time":69.347298966,"data":"google-cloud-monitoring==2.32.0\n"}
+,{"stream_name":"stdout","time":69.347302675,"data":"google-cloud-resource-manager==1.19.0\n"}
+,{"stream_name":"stdout","time":69.347306847,"data":"google-cloud-spanner==3.71.0\n"}
+,{"stream_name":"stdout","time":69.347310385,"data":"google-cloud-storage==3.17.1\n"}
+,{"stream_name":"stdout","time":69.34731387,"data":"google-cloud-storage-control==1.17.0\n"}
+,{"stream_name":"stdout","time":69.347317184,"data":"google-cloud-texttospeech==2.38.0\n"}
+,{"stream_name":"stdout","time":69.347320596,"data":"google-cloud-translate==3.28.0\n"}
+,{"stream_name":"stdout","time":69.347324165,"data":"google-cloud-videointelligence==2.21.0\n"}
+,{"stream_name":"stdout","time":69.347327804,"data":"google-cloud-vision==3.16.0\n"}
+,{"stream_name":"stdout","time":69.34733136,"data":"google-colab @ file:///colabtools/dist/google_colab-1.0.0.tar.gz\n"}
+,{"stream_name":"stdout","time":69.347335512,"data":"google-crc32c==1.9.0\n"}
+,{"stream_name":"stdout","time":69.347338881,"data":"google-genai==2.12.1\n"}
+,{"stream_name":"stdout","time":69.347342088,"data":"google-pasta==0.2.0\n"}
+,{"stream_name":"stdout","time":69.347345335,"data":"google-resumable-media==2.11.0\n"}
+,{"stream_name":"stdout","time":69.347348778,"data":"googleapis-common-protos==1.76.0\n"}
+,{"stream_name":"stdout","time":69.34735226,"data":"googledrivedownloader==1.1.0\n"}
+,{"stream_name":"stdout","time":69.347355964,"data":"gpxpy==1.6.2\n"}
+,{"stream_name":"stdout","time":69.347359603,"data":"gradio==6.30.0\n"}
+,{"stream_name":"stdout","time":69.347363475,"data":"gradio_client==2.7.2\n"}
+,{"stream_name":"stdout","time":69.347366957,"data":"grain==0.2.18\n"}
+,{"stream_name":"stdout","time":69.347370364,"data":"graphviz==0.21\n"}
+,{"stream_name":"stdout","time":69.347373483,"data":"groovy==0.1.2\n"}
+,{"stream_name":"stdout","time":69.347376473,"data":"grpc-google-iam-v1==0.14.6\n"}
+,{"stream_name":"stdout","time":69.347379816,"data":"grpc-interceptor==0.15.4\n"}
+,{"stream_name":"stdout","time":69.347383115,"data":"grpcio==1.85.1\n"}
+,{"stream_name":"stdout","time":69.347386391,"data":"grpcio-status==1.84.1\n"}
+,{"stream_name":"stdout","time":69.347389845,"data":"grpcio-tools==1.85.1\n"}
+,{"stream_name":"stdout","time":69.347393381,"data":"grpclib==0.4.9\n"}
+,{"stream_name":"stdout","time":69.347396858,"data":"gspread==6.2.1\n"}
+,{"stream_name":"stdout","time":69.347400446,"data":"gspread-dataframe==4.0.0\n"}
+,{"stream_name":"stdout","time":69.34740392,"data":"gym==0.26.2\n"}
+,{"stream_name":"stdout","time":69.347407269,"data":"gym-notices==0.1.0\n"}
+,{"stream_name":"stdout","time":69.347410552,"data":"gymnasium==1.2.0\n"}
+,{"stream_name":"stdout","time":69.347413864,"data":"gymnax==0.0.8\n"}
+,{"stream_name":"stdout","time":69.347417738,"data":"h11==0.16.0\n"}
+,{"stream_name":"stdout","time":69.347420999,"data":"h2==4.4.1\n"}
+,{"stream_name":"stdout","time":69.347424604,"data":"h2o==3.46.0.12\n"}
+,{"stream_name":"stdout","time":69.347428027,"data":"h5netcdf==1.8.1\n"}
+,{"stream_name":"stdout","time":69.347431433,"data":"h5py==3.14.0\n"}
+,{"stream_name":"stdout","time":69.347435263,"data":"haversine==2.9.0\n"}
+,{"stream_name":"stdout","time":69.347445578,"data":"hdbscan==0.8.44\n"}
+,{"stream_name":"stdout","time":69.347449542,"data":"hep_ml==0.8.0\n"}
+,{"stream_name":"stdout","time":69.347453451,"data":"hf-gradio==0.4.1\n"}
+,{"stream_name":"stdout","time":69.347456748,"data":"hf-xet==1.7.0\n"}
+,{"stream_name":"stdout","time":69.3474602,"data":"highspy==1.15.1\n"}
+,{"stream_name":"stdout","time":69.347463965,"data":"holidays==0.107\n"}
+,{"stream_name":"stdout","time":69.34746751,"data":"holoviews==1.23.2\n"}
+,{"stream_name":"stdout","time":69.347470871,"data":"hpack==4.2.0\n"}
+,{"stream_name":"stdout","time":69.347474398,"data":"html5lib==1.1\n"}
+,{"stream_name":"stdout","time":69.347478185,"data":"httpcore==1.0.9\n"}
+,{"stream_name":"stdout","time":69.34748221,"data":"httpcore2==2.16.0\n"}
+,{"stream_name":"stdout","time":69.347485836,"data":"httpimport==1.4.1\n"}
+,{"stream_name":"stdout","time":69.347489706,"data":"httplib2==0.32.0\n"}
+,{"stream_name":"stdout","time":69.347493375,"data":"httptools==0.9.0\n"}
+,{"stream_name":"stdout","time":69.347496653,"data":"httpx==0.28.1\n"}
+,{"stream_name":"stdout","time":69.347499981,"data":"httpx2==2.16.0\n"}
+,{"stream_name":"stdout","time":69.347503681,"data":"huggingface_hub==1.33.0\n"}
+,{"stream_name":"stdout","time":69.347507118,"data":"humanize==4.16.0\n"}
+,{"stream_name":"stdout","time":69.347510516,"data":"hyperframe==6.1.0\n"}
+,{"stream_name":"stdout","time":69.347513933,"data":"hyperopt==0.3.0\n"}
+,{"stream_name":"stdout","time":69.347517496,"data":"ibis-framework==9.5.0\n"}
+,{"stream_name":"stdout","time":69.347520779,"data":"id==1.6.1\n"}
+,{"stream_name":"stdout","time":69.347524354,"data":"idna==3.20\n"}
+,{"stream_name":"stdout","time":69.347527866,"data":"igraph==1.0.0\n"}
+,{"stream_name":"stdout","time":69.347531408,"data":"ImageHash==4.3.2\n"}
+,{"stream_name":"stdout","time":69.347535244,"data":"ImageIO==2.38.1\n"}
+,{"stream_name":"stdout","time":69.347539037,"data":"imageio-ffmpeg==0.6.0\n"}
+,{"stream_name":"stdout","time":69.347542658,"data":"imagesize==2.0.1\n"}
+,{"stream_name":"stdout","time":69.347546392,"data":"imbalanced-learn==0.14.2\n"}
+,{"stream_name":"stdout","time":69.347549863,"data":"immutabledict==4.3.1\n"}
+,{"stream_name":"stdout","time":69.34755321,"data":"importlib_metadata==8.9.0\n"}
+,{"stream_name":"stdout","time":69.347556644,"data":"importlib_resources==7.1.0\n"}
+,{"stream_name":"stdout","time":69.347559932,"data":"imutils==0.5.4\n"}
+,{"stream_name":"stdout","time":69.347563213,"data":"in-toto-attestation==0.9.3\n"}
+,{"stream_name":"stdout","time":69.347566841,"data":"inequality==1.1.2\n"}
+,{"stream_name":"stdout","time":69.347570284,"data":"inflect==7.6.0\n"}
+,{"stream_name":"stdout","time":69.347574373,"data":"iniconfig==2.3.1\n"}
+,{"stream_name":"stdout","time":69.347576803,"data":"intel-cmplr-lib-ur==2025.3.3\n"}
+,{"stream_name":"stdout","time":69.347579169,"data":"intel-openmp==2025.3.3\n"}
+,{"stream_name":"stdout","time":69.347581501,"data":"interface_meta==2.0.1\n"}
+,{"stream_name":"stdout","time":69.347584337,"data":"ipyevents==2.0.4\n"}
+,{"stream_name":"stdout","time":69.347586728,"data":"ipyfilechooser==0.6.0\n"}
+,{"stream_name":"stdout","time":69.347589235,"data":"ipykernel==6.17.1\n"}
+,{"stream_name":"stdout","time":69.347591567,"data":"ipyleaflet==0.20.0\n"}
+,{"stream_name":"stdout","time":69.347593988,"data":"ipympl==0.10.0\n"}
+,{"stream_name":"stdout","time":69.347596297,"data":"ipyparallel==8.8.0\n"}
+,{"stream_name":"stdout","time":69.347602287,"data":"ipython==7.34.0\n"}
+,{"stream_name":"stdout","time":69.347604703,"data":"ipython-genutils==0.2.0\n"}
+,{"stream_name":"stdout","time":69.347607179,"data":"ipython-sql==0.5.0\n"}
+,{"stream_name":"stdout","time":69.347609488,"data":"ipython_pygments_lexers==1.1.1\n"}
+,{"stream_name":"stdout","time":69.347612003,"data":"ipywidgets==8.1.5\n"}
+,{"stream_name":"stdout","time":69.347614304,"data":"isoduration==20.11.0\n"}
+,{"stream_name":"stdout","time":69.347616631,"data":"isoweek==1.3.3\n"}
+,{"stream_name":"stdout","time":69.34761892,"data":"itsdangerous==2.2.0\n"}
+,{"stream_name":"stdout","time":69.347621327,"data":"janome==0.5.2\n"}
+,{"stream_name":"stdout","time":69.347623629,"data":"jaraco.classes==3.4.0\n"}
+,{"stream_name":"stdout","time":69.347628092,"data":"jaraco.context==6.1.2\n"}
+,{"stream_name":"stdout","time":69.347630476,"data":"jaraco.functools==4.6.0\n"}
+,{"stream_name":"stdout","time":69.34763301,"data":"jax==0.11.1\n"}
+,{"stream_name":"stdout","time":69.347635304,"data":"jaxlib==0.11.1\n"}
+,{"stream_name":"stdout","time":69.347637614,"data":"jedi==0.20.1\n"}
+,{"stream_name":"stdout","time":69.347640435,"data":"jeepney==0.9.0\n"}
+,{"stream_name":"stdout","time":69.347642852,"data":"jieba==0.42.1\n"}
+,{"stream_name":"stdout","time":69.347645153,"data":"Jinja2==3.1.6\n"}
+,{"stream_name":"stdout","time":69.347647443,"data":"jiter==0.10.0\n"}
+,{"stream_name":"stdout","time":69.347649736,"data":"jmespath==1.1.0\n"}
+,{"stream_name":"stdout","time":69.347652211,"data":"joblib==1.6.0\n"}
+,{"stream_name":"stdout","time":69.347654576,"data":"joserfc==1.7.7\n"}
+,{"stream_name":"stdout","time":69.347656953,"data":"json-rpc==1.15.0\n"}
+,{"stream_name":"stdout","time":69.347659243,"data":"json5==0.17.3\n"}
+,{"stream_name":"stdout","time":69.347661532,"data":"jsonpatch==1.36\n"}
+,{"stream_name":"stdout","time":69.347663831,"data":"jsonpickle==4.1.4\n"}
+,{"stream_name":"stdout","time":69.347666214,"data":"jsonpointer==3.4\n"}
+,{"stream_name":"stdout","time":69.347668518,"data":"jsonschema==4.26.0\n"}
+,{"stream_name":"stdout","time":69.347673104,"data":"jsonschema-specifications==2025.9.1\n"}
+,{"stream_name":"stdout","time":69.347675573,"data":"jupyter-console==6.6.3\n"}
+,{"stream_name":"stdout","time":69.347677923,"data":"jupyter-events==0.12.1\n"}
+,{"stream_name":"stdout","time":69.347680328,"data":"jupyter-leaflet==0.20.0\n"}
+,{"stream_name":"stdout","time":69.347682659,"data":"jupyter-lsp==2.3.1\n"}
+,{"stream_name":"stdout","time":69.347684973,"data":"jupyter_client==7.4.9\n"}
+,{"stream_name":"stdout","time":69.34768731,"data":"jupyter_core==5.9.1\n"}
+,{"stream_name":"stdout","time":69.347689807,"data":"jupyter_kernel_gateway @ git+https://github.com/googlecolab/kernel_gateway@b134e9945df25c2dcb98ade9129399be10788671\n"}
+,{"stream_name":"stdout","time":69.347692561,"data":"jupyter_server==2.12.5\n"}
+,{"stream_name":"stdout","time":69.347694897,"data":"jupyter_server_proxy==4.6.1\n"}
+,{"stream_name":"stdout","time":69.347697261,"data":"jupyter_server_terminals==0.5.4\n"}
+,{"stream_name":"stdout","time":69.347699667,"data":"jupyterlab==4.5.11\n"}
+,{"stream_name":"stdout","time":69.347702008,"data":"jupyterlab-lsp==5.3.0\n"}
+,{"stream_name":"stdout","time":69.347704331,"data":"jupyterlab_pygments==0.3.0\n"}
+,{"stream_name":"stdout","time":69.347706644,"data":"jupyterlab_server==2.28.1\n"}
+,{"stream_name":"stdout","time":69.347709043,"data":"jupyterlab_widgets==3.0.17\n"}
+,{"stream_name":"stdout","time":69.347711815,"data":"jupytext==1.19.6\n"}
+,{"stream_name":"stdout","time":69.347717223,"data":"kaggle==2.0.2\n"}
+,{"stream_name":"stdout","time":69.347721151,"data":"kaggle-environments==1.32.2\n"}
+,{"stream_name":"stdout","time":69.347723693,"data":"kagglehub==1.0.3\n"}
+,{"stream_name":"stdout","time":69.347726041,"data":"kagglesdk==0.1.38\n"}
+,{"stream_name":"stdout","time":69.347728365,"data":"keras==3.13.2\n"}
+,{"stream_name":"stdout","time":69.347730719,"data":"keras-core==0.1.7\n"}
+,{"stream_name":"stdout","time":69.347733034,"data":"keras-cv==0.9.0\n"}
+,{"stream_name":"stdout","time":69.347735532,"data":"keras-hub==0.26.0\n"}
+,{"stream_name":"stdout","time":69.347737945,"data":"keras-nlp==0.26.0\n"}
+,{"stream_name":"stdout","time":69.347740374,"data":"keras-tuner==1.4.8\n"}
+,{"stream_name":"stdout","time":69.347742731,"data":"keyring==25.7.0\n"}
+,{"stream_name":"stdout","time":69.347745054,"data":"keyrings.google-artifactregistry-auth==1.1.2\n"}
+,{"stream_name":"stdout","time":69.347747411,"data":"kiwisolver==1.5.1\n"}
+,{"stream_name":"stdout","time":69.347749784,"data":"kornia==0.9.2\n"}
+,{"stream_name":"stdout","time":69.347752091,"data":"kornia_rs==0.2.0\n"}
+,{"stream_name":"stdout","time":69.347754679,"data":"kt-legacy==1.0.5\n"}
+,{"stream_name":"stdout","time":69.347757004,"data":"langchain==1.4.7\n"}
+,{"stream_name":"stdout","time":69.347759383,"data":"langchain-core==1.7.0\n"}
+,{"stream_name":"stdout","time":69.347761716,"data":"langchain-protocol==0.0.20\n"}
+,{"stream_name":"stdout","time":69.347764123,"data":"langgraph==1.2.17\n"}
+,{"stream_name":"stdout","time":69.347766419,"data":"langgraph-checkpoint==4.3.0\n"}
+,{"stream_name":"stdout","time":69.34776879,"data":"langgraph-prebuilt==1.1.1\n"}
+,{"stream_name":"stdout","time":69.347771094,"data":"langgraph-sdk==0.4.9\n"}
+,{"stream_name":"stdout","time":69.347773712,"data":"langid==1.1.6\n"}
+,{"stream_name":"stdout","time":69.34777603,"data":"langsmith==0.14.12\n"}
+,{"stream_name":"stdout","time":69.347778353,"data":"lark==1.3.1\n"}
+,{"stream_name":"stdout","time":69.347780681,"data":"launchpadlib==1.11.0\n"}
+,{"stream_name":"stdout","time":69.347783014,"data":"lazr.restfulclient==0.14.6\n"}
+,{"stream_name":"stdout","time":69.347785333,"data":"lazr.uri==1.0.6\n"}
+,{"stream_name":"stdout","time":69.347787646,"data":"lazy-loader==0.6\n"}
+,{"stream_name":"stdout","time":69.347790012,"data":"learntools @ git+https://github.com/Kaggle/learntools@e9ba66dc899d3e17b80d3a1b9a5d29f430d310cb\n"}
+,{"stream_name":"stdout","time":69.347792688,"data":"legacy-api-wrap==1.5\n"}
+,{"stream_name":"stdout","time":69.347795028,"data":"libclang==18.1.1\n"}
+,{"stream_name":"stdout","time":69.347797361,"data":"libpysal==4.14.1\n"}
+,{"stream_name":"stdout","time":69.347799674,"data":"librosa==0.11.0\n"}
+,{"stream_name":"stdout","time":69.347801954,"data":"lightgbm==4.6.0\n"}
+,{"stream_name":"stdout","time":69.347804271,"data":"lightning-utilities==0.15.3\n"}
+,{"stream_name":"stdout","time":69.347806602,"data":"lime==0.2.0.1\n"}
+,{"stream_name":"stdout","time":69.347808921,"data":"line_profiler==5.1.0\n"}
+,{"stream_name":"stdout","time":69.347811442,"data":"linkify-it-py==2.2.0\n"}
+,{"stream_name":"stdout","time":69.347813789,"data":"litellm==1.109.1\n"}
+,{"stream_name":"stdout","time":69.347816096,"data":"llvmlite==0.44.0\n"}
+,{"stream_name":"stdout","time":69.347818434,"data":"lml==0.2.0\n"}
+,{"stream_name":"stdout","time":69.347820723,"data":"locket==1.0.0\n"}
+,{"stream_name":"stdout","time":69.347823044,"data":"logical-unification==0.4.7\n"}
+,{"stream_name":"stdout","time":69.347827501,"data":"lxml==6.1.3\n"}
+,{"stream_name":"stdout","time":69.347829874,"data":"lz4==4.4.5\n"}
+,{"stream_name":"stdout","time":69.347832377,"data":"Mako==1.4.3\n"}
+,{"stream_name":"stdout","time":69.347835226,"data":"mamba==0.11.3\n"}
+,{"stream_name":"stdout","time":69.347837664,"data":"mapclassify==2.10.0\n"}
+,{"stream_name":"stdout","time":69.347840046,"data":"Markdown==3.11.2\n"}
+,{"stream_name":"stdout","time":69.347842364,"data":"markdown-it-py==4.2.0\n"}
+,{"stream_name":"stdout","time":69.347844778,"data":"MarkupSafe==3.0.4\n"}
+,{"stream_name":"stdout","time":69.347847078,"data":"marshmallow==3.26.2\n"}
+,{"stream_name":"stdout","time":69.347849446,"data":"matplotlib==3.10.0\n"}
+,{"stream_name":"stdout","time":69.347851928,"data":"matplotlib-inline==0.2.2\n"}
+,{"stream_name":"stdout","time":69.347854357,"data":"matplotlib-venn==1.1.2\n"}
+,{"stream_name":"stdout","time":69.347856707,"data":"mdit-py-plugins==0.6.1\n"}
+,{"stream_name":"stdout","time":69.347859053,"data":"mdurl==0.1.2\n"}
+,{"stream_name":"stdout","time":69.347861353,"data":"mgwr==2.2.1\n"}
+,{"stream_name":"stdout","time":69.347863632,"data":"minify_html==0.18.1\n"}
+,{"stream_name":"stdout","time":69.347865944,"data":"miniKanren==1.0.5\n"}
+,{"stream_name":"stdout","time":69.347868303,"data":"missingno==0.5.2\n"}
+,{"stream_name":"stdout","time":69.347871168,"data":"mistune==0.8.4\n"}
+,{"stream_name":"stdout","time":69.347873502,"data":"mizani==0.13.5\n"}
+,{"stream_name":"stdout","time":69.347875794,"data":"mkl==2025.3.1\n"}
+,{"stream_name":"stdout","time":69.347878109,"data":"ml_collections==1.1.0\n"}
+,{"stream_name":"stdout","time":69.347880424,"data":"ml_dtypes==0.6.0\n"}
+,{"stream_name":"stdout","time":69.347882717,"data":"mlcrate==0.2.0\n"}
+,{"stream_name":"stdout","time":69.347885046,"data":"mlxtend==0.23.4\n"}
+,{"stream_name":"stdout","time":69.347887336,"data":"mmh3==5.3.1\n"}
+,{"stream_name":"stdout","time":69.34788982,"data":"mne==1.13.2\n"}
+,{"stream_name":"stdout","time":69.347892113,"data":"model-signing==1.1.1\n"}
+,{"stream_name":"stdout","time":69.347894453,"data":"momepy==0.11.0\n"}
+,{"stream_name":"stdout","time":69.347896748,"data":"moocore==0.3.2\n"}
+,{"stream_name":"stdout","time":69.347899103,"data":"more-itertools==10.8.0\n"}
+,{"stream_name":"stdout","time":69.347901423,"data":"moviepy==1.0.3\n"}
+,{"stream_name":"stdout","time":69.347903707,"data":"mpld3==0.5.12\n"}
+,{"stream_name":"stdout","time":69.347906,"data":"mpmath==1.3.0\n"}
+,{"stream_name":"stdout","time":69.347908484,"data":"msgpack==1.2.3\n"}
+,{"stream_name":"stdout","time":69.347910807,"data":"msgspec==0.23.0\n"}
+,{"stream_name":"stdout","time":69.347913143,"data":"multidict==7.2.0\n"}
+,{"stream_name":"stdout","time":69.347915458,"data":"multimethod==1.12\n"}
+,{"stream_name":"stdout","time":69.347917753,"data":"multipledispatch==1.0.0\n"}
+,{"stream_name":"stdout","time":69.347920089,"data":"multiprocess==0.70.19\n"}
+,{"stream_name":"stdout","time":69.347922412,"data":"multitasking==0.0.13\n"}
+,{"stream_name":"stdout","time":69.347924744,"data":"murmurhash==1.0.15\n"}
+,{"stream_name":"stdout","time":69.347927317,"data":"music21==9.9.2\n"}
+,{"stream_name":"stdout","time":69.347929691,"data":"mypy_extensions==1.2.0\n"}
+,{"stream_name":"stdout","time":69.347932029,"data":"namex==0.1.0\n"}
+,{"stream_name":"stdout","time":69.347934524,"data":"narwhals==2.27.1\n"}
+,{"stream_name":"stdout","time":69.347936813,"data":"natsort==8.4.0\n"}
+,{"stream_name":"stdout","time":69.347941128,"data":"nbclassic==1.3.3\n"}
+,{"stream_name":"stdout","time":69.347943544,"data":"nbclient==0.5.13\n"}
+,{"stream_name":"stdout","time":69.347945844,"data":"nbconvert==6.4.5\n"}
+,{"stream_name":"stdout","time":69.347948326,"data":"nbdev==3.3.29\n"}
+,{"stream_name":"stdout","time":69.347950612,"data":"nbformat==5.11.1\n"}
+,{"stream_name":"stdout","time":69.347952971,"data":"ndindex==1.10.1\n"}
+,{"stream_name":"stdout","time":69.347955273,"data":"nest-asyncio==1.6.0\n"}
+,{"stream_name":"stdout","time":69.347957598,"data":"networkx==3.7\n"}
+,{"stream_name":"stdout","time":69.347959893,"data":"nh3==0.3.7\n"}
+,{"stream_name":"stdout","time":69.34796218,"data":"nibabel==5.4.2\n"}
+,{"stream_name":"stdout","time":69.347964561,"data":"nilearn==0.14.1\n"}
+,{"stream_name":"stdout","time":69.34796705,"data":"ninja==1.13.2\n"}
+,{"stream_name":"stdout","time":69.347969341,"data":"nltk==3.9.1\n"}
+,{"stream_name":"stdout","time":69.347971627,"data":"notebook==6.5.7\n"}
+,{"stream_name":"stdout","time":69.347973961,"data":"notebook_shim==0.2.4\n"}
+,{"stream_name":"stdout","time":69.347976272,"data":"numba==0.61.2\n"}
+,{"stream_name":"stdout","time":69.347978563,"data":"numcodecs==0.17.1\n"}
+,{"stream_name":"stdout","time":69.347980873,"data":"numexpr==2.14.2\n"}
+,{"stream_name":"stdout","time":69.347983156,"data":"numpy==2.2.6\n"}
+,{"stream_name":"stdout","time":69.347985637,"data":"nvidia-nccl-cu13==2.32.3\n"}
+,{"stream_name":"stdout","time":69.347987997,"data":"oauth2client==4.1.3\n"}
+,{"stream_name":"stdout","time":69.34799038,"data":"oauthlib==3.3.1\n"}
+,{"stream_name":"stdout","time":69.347992675,"data":"odfpy==1.4.1\n"}
+,{"stream_name":"stdout","time":69.347994956,"data":"olefile==0.47\n"}
+,{"stream_name":"stdout","time":69.347997237,"data":"omegaconf==2.4.0\n"}
+,{"stream_name":"stdout","time":69.347999591,"data":"onemkl-license==2025.3.1\n"}
+,{"stream_name":"stdout","time":69.348001894,"data":"onnx==1.23.2\n"}
+,{"stream_name":"stdout","time":69.348004383,"data":"open-spiel==2.0.1\n"}
+,{"stream_name":"stdout","time":69.348006699,"data":"openai==2.54.0\n"}
+,{"stream_name":"stdout","time":69.348009035,"data":"opencv-contrib-python==4.14.0.94\n"}
+,{"stream_name":"stdout","time":69.348011414,"data":"opencv-python==4.14.0.94\n"}
+,{"stream_name":"stdout","time":69.348013744,"data":"opencv-python-headless==4.14.0.94\n"}
+,{"stream_name":"stdout","time":69.348016103,"data":"openpyxl==3.1.5\n"}
+,{"stream_name":"stdout","time":69.348018398,"data":"openslide-bin==4.0.1.2\n"}
+,{"stream_name":"stdout","time":69.348020718,"data":"openslide-python==1.4.7\n"}
+,{"stream_name":"stdout","time":69.348024753,"data":"opentelemetry-api==1.42.1\n"}
+,{"stream_name":"stdout","time":69.348027103,"data":"opentelemetry-resourcedetector-gcp==1.14.0\n"}
+,{"stream_name":"stdout","time":69.348029487,"data":"opentelemetry-sdk==1.42.1\n"}
+,{"stream_name":"stdout","time":69.348031964,"data":"opentelemetry-semantic-conventions==0.63b1\n"}
+,{"stream_name":"stdout","time":69.348034401,"data":"opt_einsum==3.4.0\n"}
+,{"stream_name":"stdout","time":69.348036698,"data":"optax==0.2.8\n"}
+,{"stream_name":"stdout","time":69.348039001,"data":"optree==0.20.0\n"}
+,{"stream_name":"stdout","time":69.348041423,"data":"optuna==5.1.0\n"}
+,{"stream_name":"stdout","time":69.348044015,"data":"orbax-checkpoint==0.12.8\n"}
+,{"stream_name":"stdout","time":69.348046398,"data":"orderly-set==5.5.0\n"}
+,{"stream_name":"stdout","time":69.348048724,"data":"orjson==3.13.0\n"}
+,{"stream_name":"stdout","time":69.348053373,"data":"orloge==1.0.0\n"}
+,{"stream_name":"stdout","time":69.348055904,"data":"ormsgpack==1.13.0\n"}
+,{"stream_name":"stdout","time":69.348058381,"data":"osqp==1.1.3\n"}
+,{"stream_name":"stdout","time":69.348060652,"data":"overrides==7.7.0\n"}
+,{"stream_name":"stdout","time":69.348062949,"data":"packaging==26.3\n"}
+,{"stream_name":"stdout","time":69.348065584,"data":"pandas==2.3.3\n"}
+,{"stream_name":"stdout","time":69.348067893,"data":"pandas-datareader==0.11.1\n"}
+,{"stream_name":"stdout","time":69.348070242,"data":"pandas-gbq==0.30.0\n"}
+,{"stream_name":"stdout","time":69.348072573,"data":"pandas-profiling==3.6.6\n"}
+,{"stream_name":"stdout","time":69.348074914,"data":"pandas-stubs==2.2.3.250527\n"}
+,{"stream_name":"stdout","time":69.34807734,"data":"pandasql==0.7.3\n"}
+,{"stream_name":"stdout","time":69.348079621,"data":"pandocfilters==1.5.1\n"}
+,{"stream_name":"stdout","time":69.348081947,"data":"panel==1.9.4\n"}
+,{"stream_name":"stdout","time":69.348084438,"data":"panel-material-ui==0.16.6\n"}
+,{"stream_name":"stdout","time":69.348086774,"data":"papermill==2.7.0\n"}
+,{"stream_name":"stdout","time":69.348089103,"data":"param==2.4.2\n"}
+,{"stream_name":"stdout","time":69.348091388,"data":"parso==0.8.7\n"}
+,{"stream_name":"stdout","time":69.34809375,"data":"parsy==2.2\n"}
+,{"stream_name":"stdout","time":69.348096113,"data":"partd==1.4.2\n"}
+,{"stream_name":"stdout","time":69.348098393,"data":"path==17.1.1\n"}
+,{"stream_name":"stdout","time":69.348100685,"data":"path.py==12.5.0\n"}
+,{"stream_name":"stdout","time":69.348103173,"data":"pathlib_abc==0.5.2\n"}
+,{"stream_name":"stdout","time":69.34810551,"data":"pathos==0.3.5\n"}
+,{"stream_name":"stdout","time":69.348107799,"data":"pathspec==1.1.1\n"}
+,{"stream_name":"stdout","time":69.348110223,"data":"patsy==1.0.3\n"}
+,{"stream_name":"stdout","time":69.348112567,"data":"pdf2image==1.17.0\n"}
+,{"stream_name":"stdout","time":69.348114892,"data":"peewee==4.5.3\n"}
+,{"stream_name":"stdout","time":69.348117257,"data":"peft==0.21.2\n"}
+,{"stream_name":"stdout","time":69.348119693,"data":"pettingzoo==1.24.0\n"}
+,{"stream_name":"stdout","time":69.348122194,"data":"pexpect==4.9.0\n"}
+,{"stream_name":"stdout","time":69.348124496,"data":"phik==0.12.5\n"}
+,{"stream_name":"stdout","time":69.348126803,"data":"pickleshare==0.7.5\n"}
+,{"stream_name":"stdout","time":69.348129143,"data":"pillow==13.0.0\n"}
+,{"stream_name":"stdout","time":69.348131433,"data":"platformdirs==4.13.5\n"}
+,{"stream_name":"stdout","time":69.34813392,"data":"plotly==5.24.1\n"}
+,{"stream_name":"stdout","time":69.348136227,"data":"plotly-express==0.4.1\n"}
+,{"stream_name":"stdout","time":69.348138594,"data":"plotnine==0.14.5\n"}
+,{"stream_name":"stdout","time":69.348141081,"data":"plottable==0.1.5\n"}
+,{"stream_name":"stdout","time":69.348143381,"data":"pluggy==1.7.0\n"}
+,{"stream_name":"stdout","time":69.348145686,"data":"plum-dispatch==2.9.0\n"}
+,{"stream_name":"stdout","time":69.348148435,"data":"pointpats==2.5.5\n"}
+,{"stream_name":"stdout","time":69.348150762,"data":"pokerkit==0.6.3\n"}
+,{"stream_name":"stdout","time":69.348153052,"data":"polars==1.35.2\n"}
+,{"stream_name":"stdout","time":69.348155352,"data":"polars-runtime-32==1.35.2\n"}
+,{"stream_name":"stdout","time":69.348157686,"data":"pooch==1.9.0\n"}
+,{"stream_name":"stdout","time":69.348160169,"data":"portpicker==1.6.0\n"}
+,{"stream_name":"stdout","time":69.348162503,"data":"POT==0.9.7.post1\n"}
+,{"stream_name":"stdout","time":69.348166632,"data":"pox==0.3.7\n"}
+,{"stream_name":"stdout","time":69.34816904,"data":"ppft==1.7.8\n"}
+,{"stream_name":"stdout","time":69.348171345,"data":"preshed==3.0.13\n"}
+,{"stream_name":"stdout","time":69.348173627,"data":"prettytable==3.18.0\n"}
+,{"stream_name":"stdout","time":69.348175968,"data":"proglog==0.1.12\n"}
+,{"stream_name":"stdout","time":69.348178354,"data":"progressbar2==4.5.0\n"}
+,{"stream_name":"stdout","time":69.348180872,"data":"prometheus_client==0.26.0\n"}
+,{"stream_name":"stdout","time":69.34818322,"data":"promise==2.3\n"}
+,{"stream_name":"stdout","time":69.348203568,"data":"prompt_toolkit==3.0.53\n"}
+,{"stream_name":"stdout","time":69.348212452,"data":"propcache==0.5.4\n"}
+,{"stream_name":"stdout","time":69.348223432,"data":"prophet==1.5.0\n"}
+,{"stream_name":"stdout","time":69.348227312,"data":"proto-plus==1.29.0\n"}
+,{"stream_name":"stdout","time":69.348230974,"data":"protobuf==7.36.2\n"}
+,{"stream_name":"stdout","time":69.34823419,"data":"psutil==5.9.5\n"}
+,{"stream_name":"stdout","time":69.348237555,"data":"psycopg2==2.9.13\n"}
+,{"stream_name":"stdout","time":69.348240838,"data":"psygnal==0.16.1\n"}
+,{"stream_name":"stdout","time":69.348244499,"data":"ptyprocess==0.7.0\n"}
+,{"stream_name":"stdout","time":69.34824798,"data":"pudb==2026.1\n"}
+,{"stream_name":"stdout","time":69.348251358,"data":"PuLP==4.2.0\n"}
+,{"stream_name":"stdout","time":69.348255412,"data":"puremagic==2.3.0\n"}
+,{"stream_name":"stdout","time":69.348258648,"data":"py-cpuinfo==9.0.0\n"}
+,{"stream_name":"stdout","time":69.348261964,"data":"py4j==0.10.9.9\n"}
+,{"stream_name":"stdout","time":69.348265132,"data":"pyaml==26.7.0\n"}
+,{"stream_name":"stdout","time":69.34826865,"data":"PyArabic==0.6.15\n"}
+,{"stream_name":"stdout","time":69.348272123,"data":"pyarrow==23.0.1\n"}
+,{"stream_name":"stdout","time":69.348275486,"data":"pyasn1==0.6.4\n"}
+,{"stream_name":"stdout","time":69.34827878,"data":"pyasn1_modules==0.4.2\n"}
+,{"stream_name":"stdout","time":69.348282681,"data":"pybind11==3.1.0\n"}
+,{"stream_name":"stdout","time":69.348285936,"data":"pycairo==1.29.2\n"}
+,{"stream_name":"stdout","time":69.34828944,"data":"pyclipper==1.4.0\n"}
+,{"stream_name":"stdout","time":69.348292644,"data":"pycocotools==2.0.11\n"}
+,{"stream_name":"stdout","time":69.3482963,"data":"pycparser==3.12\n"}
+,{"stream_name":"stdout","time":69.348300123,"data":"pycryptodome==4.5.0\n"}
+,{"stream_name":"stdout","time":69.348303797,"data":"pycryptodomex==3.24.1\n"}
+,{"stream_name":"stdout","time":69.348307288,"data":"pydantic==2.14.1\n"}
+,{"stream_name":"stdout","time":69.348311001,"data":"pydantic-settings==2.16.3\n"}
+,{"stream_name":"stdout","time":69.348314613,"data":"pydantic_core==2.50.1\n"}
+,{"stream_name":"stdout","time":69.348318084,"data":"pydata-google-auth==1.9.1\n"}
+,{"stream_name":"stdout","time":69.348322206,"data":"pydicom==3.0.2\n"}
+,{"stream_name":"stdout","time":69.348326045,"data":"pydot==4.0.1\n"}
+,{"stream_name":"stdout","time":69.348329778,"data":"pydotplus==2.0.2\n"}
+,{"stream_name":"stdout","time":69.348333382,"data":"PyDrive2==1.21.1\n"}
+,{"stream_name":"stdout","time":69.348336996,"data":"pydub==0.25.1\n"}
+,{"stream_name":"stdout","time":69.348340631,"data":"pyemd==2.0.0\n"}
+,{"stream_name":"stdout","time":69.348343261,"data":"pyerfa==2.0.1.5\n"}
+,{"stream_name":"stdout","time":69.348345563,"data":"pyexcel-io==0.6.8\n"}
+,{"stream_name":"stdout","time":69.348347884,"data":"pyexcel-ods==0.6.0\n"}
+,{"stream_name":"stdout","time":69.348354019,"data":"pygame==2.6.1\n"}
+,{"stream_name":"stdout","time":69.348356431,"data":"pygit2==1.20.1\n"}
+,{"stream_name":"stdout","time":69.348359035,"data":"pygltflib==1.16.5\n"}
+,{"stream_name":"stdout","time":69.348361342,"data":"Pygments==2.21.0\n"}
+,{"stream_name":"stdout","time":69.348363796,"data":"PyGObject==3.48.2\n"}
+,{"stream_name":"stdout","time":69.348366109,"data":"pyiceberg==0.12.0\n"}
+,{"stream_name":"stdout","time":69.348368411,"data":"pyjson5==2.0.1\n"}
+,{"stream_name":"stdout","time":69.348370704,"data":"PyJWT==2.15.1\n"}
+,{"stream_name":"stdout","time":69.348372968,"data":"pyLDAvis==3.4.1\n"}
+,{"stream_name":"stdout","time":69.348375243,"data":"pymc==5.28.5\n"}
+,{"stream_name":"stdout","time":69.348377498,"data":"pymongo==4.20.0\n"}
+,{"stream_name":"stdout","time":69.34837994,"data":"Pympler==1.1\n"}
+,{"stream_name":"stdout","time":69.348382462,"data":"pynndescent==0.6.0\n"}
+,{"stream_name":"stdout","time":69.348384773,"data":"pyogrio==0.13.0\n"}
+,{"stream_name":"stdout","time":69.348387037,"data":"pyomo==6.10.1\n"}
+,{"stream_name":"stdout","time":69.348389444,"data":"PyOpenGL==3.1.10\n"}
+,{"stream_name":"stdout","time":69.348391755,"data":"pyOpenSSL==26.4.0\n"}
+,{"stream_name":"stdout","time":69.348394025,"data":"pyparsing==3.3.3\n"}
+,{"stream_name":"stdout","time":69.3483963,"data":"pypdf==7.1.0\n"}
+,{"stream_name":"stdout","time":69.348398673,"data":"pyperclip==1.11.0\n"}
+,{"stream_name":"stdout","time":69.348401333,"data":"pyproj==3.8.0\n"}
+,{"stream_name":"stdout","time":69.348403706,"data":"pyproject_hooks==1.3.3\n"}
+,{"stream_name":"stdout","time":69.348406114,"data":"pyroaring==1.2.0\n"}
+,{"stream_name":"stdout","time":69.348408792,"data":"pysal==25.7\n"}
+,{"stream_name":"stdout","time":69.348411056,"data":"pyshp==3.1.6\n"}
+,{"stream_name":"stdout","time":69.348413315,"data":"PySocks==1.7.1\n"}
+,{"stream_name":"stdout","time":69.348415703,"data":"pyspark==4.0.4\n"}
+,{"stream_name":"stdout","time":69.348418138,"data":"pytensor==2.38.3\n"}
+,{"stream_name":"stdout","time":69.348420692,"data":"pytesseract==0.3.13\n"}
+,{"stream_name":"stdout","time":69.348423099,"data":"pytest==8.4.2\n"}
+,{"stream_name":"stdout","time":69.348425413,"data":"python-apt==0.0.0\n"}
+,{"stream_name":"stdout","time":69.348427977,"data":"python-bidi==0.6.12\n"}
+,{"stream_name":"stdout","time":69.3484303,"data":"python-box==7.4.1\n"}
+,{"stream_name":"stdout","time":69.348432593,"data":"python-dateutil==2.9.0.post0\n"}
+,{"stream_name":"stdout","time":69.348435095,"data":"python-dotenv==1.2.4\n"}
+,{"stream_name":"stdout","time":69.348437754,"data":"python-fasthtml==0.14.14\n"}
+,{"stream_name":"stdout","time":69.348440246,"data":"python-json-logger==4.2.0\n"}
+,{"stream_name":"stdout","time":69.348442536,"data":"python-louvain==0.16\n"}
+,{"stream_name":"stdout","time":69.348444852,"data":"python-lsp-jsonrpc==1.1.2\n"}
+,{"stream_name":"stdout","time":69.348447288,"data":"python-lsp-server==1.15.0\n"}
+,{"stream_name":"stdout","time":69.348449574,"data":"python-multipart==0.0.32\n"}
+,{"stream_name":"stdout","time":69.3484519,"data":"python-slugify==9.1.3\n"}
+,{"stream_name":"stdout","time":69.348454195,"data":"python-snappy==0.7.3\n"}
+,{"stream_name":"stdout","time":69.348456515,"data":"python-utils==4.1.4\n"}
+,{"stream_name":"stdout","time":69.348459063,"data":"pytokens==0.4.1\n"}
+,{"stream_name":"stdout","time":69.348461425,"data":"pytorch-ignite==0.5.5\n"}
+,{"stream_name":"stdout","time":69.34846378,"data":"pytorch-lightning==2.6.6\n"}
+,{"stream_name":"stdout","time":69.348469179,"data":"pytz==2025.2\n"}
+,{"stream_name":"stdout","time":69.348471582,"data":"PyUpSet==0.1.1.post7\n"}
+,{"stream_name":"stdout","time":69.348473888,"data":"pyviz_comms==3.0.6\n"}
+,{"stream_name":"stdout","time":69.348476187,"data":"PyWavelets==1.10.0\n"}
+,{"stream_name":"stdout","time":69.348478596,"data":"PyYAML==6.0.3\n"}
+,{"stream_name":"stdout","time":69.348481123,"data":"pyzmq==27.0.2\n"}
+,{"stream_name":"stdout","time":69.348483439,"data":"qgrid==1.3.1\n"}
+,{"stream_name":"stdout","time":69.348485736,"data":"qtconsole==5.7.2\n"}
+,{"stream_name":"stdout","time":69.348488023,"data":"QtPy==2.4.3\n"}
+,{"stream_name":"stdout","time":69.348490298,"data":"quantecon==0.13.1\n"}
+,{"stream_name":"stdout","time":69.348492593,"data":"rasterio==1.5.2\n"}
+,{"stream_name":"stdout","time":69.348494871,"data":"rasterstats==0.21.0\n"}
+,{"stream_name":"stdout","time":69.348497183,"data":"ratelim==0.1.6\n"}
+,{"stream_name":"stdout","time":69.348499637,"data":"ray==2.60.0\n"}
+,{"stream_name":"stdout","time":69.348501944,"data":"referencing==0.37.0\n"}
+,{"stream_name":"stdout","time":69.348504296,"data":"regex==2025.11.3\n"}
+,{"stream_name":"stdout","time":69.34850751,"data":"requests==2.34.2\n"}
+,{"stream_name":"stdout","time":69.348509891,"data":"requests-oauthlib==2.0.0\n"}
+,{"stream_name":"stdout","time":69.348512196,"data":"requests-toolbelt==1.0.0\n"}
+,{"stream_name":"stdout","time":69.348514524,"data":"requirements-parser==0.9.0\n"}
+,{"stream_name":"stdout","time":69.348516892,"data":"rfc3161-client==1.0.9\n"}
+,{"stream_name":"stdout","time":69.348519372,"data":"rfc3339-validator==0.1.4\n"}
+,{"stream_name":"stdout","time":69.348521677,"data":"rfc3986-validator==0.1.1\n"}
+,{"stream_name":"stdout","time":69.348524039,"data":"rfc3987-syntax==1.1.0\n"}
+,{"stream_name":"stdout","time":69.348526474,"data":"rfc8785==0.1.4\n"}
+,{"stream_name":"stdout","time":69.348528758,"data":"rgf-python==3.12.0\n"}
+,{"stream_name":"stdout","time":69.348531056,"data":"rich==13.9.4\n"}
+,{"stream_name":"stdout","time":69.348533376,"data":"roman-numerals==4.1.0\n"}
+,{"stream_name":"stdout","time":69.348535672,"data":"roman-numerals-py==4.1.0\n"}
+,{"stream_name":"stdout","time":69.34853815,"data":"rouge_score==0.1.2\n"}
+,{"stream_name":"stdout","time":69.348540439,"data":"rpds-py==2026.9.1\n"}
+,{"stream_name":"stdout","time":69.348542733,"data":"rpy2==3.5.17\n"}
+,{"stream_name":"stdout","time":69.348545007,"data":"rsa==4.9.1\n"}
+,{"stream_name":"stdout","time":69.348547279,"data":"rtree==1.4.1\n"}
+,{"stream_name":"stdout","time":69.348549539,"data":"ruamel.yaml==0.19.1\n"}
+,{"stream_name":"stdout","time":69.348551929,"data":"s3fs==0.4.2\n"}
+,{"stream_name":"stdout","time":69.348554206,"data":"s3transfer==0.19.3\n"}
+,{"stream_name":"stdout","time":69.348556685,"data":"safehttpx==0.1.7\n"}
+,{"stream_name":"stdout","time":69.348558982,"data":"safetensors==0.8.0\n"}
+,{"stream_name":"stdout","time":69.3485613,"data":"scanpy==1.13.1\n"}
+,{"stream_name":"stdout","time":69.348563584,"data":"scib-metrics==0.6.2\n"}
+,{"stream_name":"stdout","time":69.348565894,"data":"scikit-image==0.25.2\n"}
+,{"stream_name":"stdout","time":69.348568213,"data":"scikit-learn==1.6.1\n"}
+,{"stream_name":"stdout","time":69.348570493,"data":"scikit-multilearn==0.2.0\n"}
+,{"stream_name":"stdout","time":69.348572792,"data":"scikit-optimize==0.10.2\n"}
+,{"stream_name":"stdout","time":69.348575281,"data":"scikit-plot==0.3.7\n"}
+,{"stream_name":"stdout","time":69.348579592,"data":"scikit-surprise==1.1.5\n"}
+,{"stream_name":"stdout","time":69.348582054,"data":"scipy==1.16.3\n"}
+,{"stream_name":"stdout","time":69.348584411,"data":"scooby==0.12.0\n"}
+,{"stream_name":"stdout","time":69.34858673,"data":"scs==3.3.1\n"}
+,{"stream_name":"stdout","time":69.348588986,"data":"scverse-misc==0.1.10\n"}
+,{"stream_name":"stdout","time":69.348591303,"data":"seaborn==0.13.2\n"}
+,{"stream_name":"stdout","time":69.348593588,"data":"SecretStorage==3.5.0\n"}
+,{"stream_name":"stdout","time":69.348596071,"data":"securesystemslib==1.6.0\n"}
+,{"stream_name":"stdout","time":69.348598481,"data":"segment_anything @ git+https://github.com/facebookresearch/segment-anything.git@dca509fe793f601edb92606367a655c15ac00fdf\n"}
+,{"stream_name":"stdout","time":69.348601016,"data":"segregation==2.5.4\n"}
+,{"stream_name":"stdout","time":69.348603323,"data":"semantic-version==2.10.0\n"}
+,{"stream_name":"stdout","time":69.348605612,"data":"Send2Trash==2.1.0\n"}
+,{"stream_name":"stdout","time":69.348607908,"data":"sentence-transformers==5.7.0\n"}
+,{"stream_name":"stdout","time":69.348610342,"data":"sentencepiece==0.2.2\n"}
+,{"stream_name":"stdout","time":69.348612678,"data":"sentry-sdk==2.73.0\n"}
+,{"stream_name":"stdout","time":69.348615561,"data":"session-info2==0.4.2\n"}
+,{"stream_name":"stdout","time":69.34861785,"data":"setuptools==81.0.0\n"}
+,{"stream_name":"stdout","time":69.348620159,"data":"shap==0.54.1\n"}
+,{"stream_name":"stdout","time":69.348622443,"data":"shapely==2.2.0\n"}
+,{"stream_name":"stdout","time":69.348624708,"data":"shellingham==1.5.4\n"}
+,{"stream_name":"stdout","time":69.348626998,"data":"Shimmy==2.0.1\n"}
+,{"stream_name":"stdout","time":69.348629276,"data":"sigstore==4.5.1\n"}
+,{"stream_name":"stdout","time":69.348631727,"data":"sigstore-models==0.0.6\n"}
+,{"stream_name":"stdout","time":69.348634241,"data":"sigstore-rekor-types==0.0.18\n"}
+,{"stream_name":"stdout","time":69.348636602,"data":"simpervisor==1.0.0\n"}
+,{"stream_name":"stdout","time":69.348638887,"data":"simple-parsing==0.1.9\n"}
+,{"stream_name":"stdout","time":69.34864122,"data":"simpleitk==2.5.7\n"}
+,{"stream_name":"stdout","time":69.34864347,"data":"simplejson==4.2.0\n"}
+,{"stream_name":"stdout","time":69.348645762,"data":"simsimd==6.5.16\n"}
+,{"stream_name":"stdout","time":69.348648137,"data":"six==1.17.0\n"}
+,{"stream_name":"stdout","time":69.348650432,"data":"sklearn-compat==0.1.6\n"}
+,{"stream_name":"stdout","time":69.348652921,"data":"sklearn-pandas==2.2.0\n"}
+,{"stream_name":"stdout","time":69.348655242,"data":"slicer==0.0.8\n"}
+,{"stream_name":"stdout","time":69.348657523,"data":"smart_open==8.0.4\n"}
+,{"stream_name":"stdout","time":69.348659826,"data":"sniffio==1.3.1\n"}
+,{"stream_name":"stdout","time":69.348662119,"data":"snowballstemmer==3.1.1\n"}
+,{"stream_name":"stdout","time":69.348664609,"data":"sortedcontainers==2.4.0\n"}
+,{"stream_name":"stdout","time":69.348666898,"data":"soundfile==0.14.0\n"}
+,{"stream_name":"stdout","time":69.348669174,"data":"soupsieve==3.0.4\n"}
+,{"stream_name":"stdout","time":69.348671643,"data":"soxr==1.1.0\n"}
+,{"stream_name":"stdout","time":69.34867406,"data":"spacy==3.8.16\n"}
+,{"stream_name":"stdout","time":69.348676346,"data":"spacy-legacy==3.0.12\n"}
+,{"stream_name":"stdout","time":69.348680729,"data":"spacy-loggers==1.0.5\n"}
+,{"stream_name":"stdout","time":69.348683049,"data":"spaghetti==1.7.6\n"}
+,{"stream_name":"stdout","time":69.348685385,"data":"spanner-graph-notebook==1.1.11\n"}
+,{"stream_name":"stdout","time":69.348689756,"data":"spglm==1.1.0\n"}
+,{"stream_name":"stdout","time":69.348692366,"data":"Sphinx==8.2.3\n"}
+,{"stream_name":"stdout","time":69.34869493,"data":"sphinxcontrib-applehelp==2.0.0\n"}
+,{"stream_name":"stdout","time":69.348697371,"data":"sphinxcontrib-devhelp==2.0.0\n"}
+,{"stream_name":"stdout","time":69.348699786,"data":"sphinxcontrib-htmlhelp==2.1.0\n"}
+,{"stream_name":"stdout","time":69.348702124,"data":"sphinxcontrib-jsmath==2.0.0\n"}
+,{"stream_name":"stdout","time":69.348704439,"data":"sphinxcontrib-qthelp==2.0.0\n"}
+,{"stream_name":"stdout","time":69.348706948,"data":"sphinxcontrib-serializinghtml==2.0.0\n"}
+,{"stream_name":"stdout","time":69.348709412,"data":"spint==1.1.0\n"}
+,{"stream_name":"stdout","time":69.348711678,"data":"splot==1.1.7\n"}
+,{"stream_name":"stdout","time":69.348714348,"data":"spopt==0.7.0\n"}
+,{"stream_name":"stdout","time":69.348717807,"data":"spreg==1.9.0\n"}
+,{"stream_name":"stdout","time":69.348721354,"data":"SQLAlchemy==2.1.6\n"}
+,{"stream_name":"stdout","time":69.348723822,"data":"sqlglot==25.20.2\n"}
+,{"stream_name":"stdout","time":69.348726223,"data":"sqlparse==0.6.0\n"}
+,{"stream_name":"stdout","time":69.348728523,"data":"squarify==0.4.5\n"}
+,{"stream_name":"stdout","time":69.348731013,"data":"srsly==2.5.4\n"}
+,{"stream_name":"stdout","time":69.348733561,"data":"standard-aifc==3.13.0\n"}
+,{"stream_name":"stdout","time":69.348736139,"data":"standard-chunk==3.13.0\n"}
+,{"stream_name":"stdout","time":69.348738481,"data":"standard-sunau==3.13.0\n"}
+,{"stream_name":"stdout","time":69.34874089,"data":"stanio==0.5.1\n"}
+,{"stream_name":"stdout","time":69.348743177,"data":"starlette==1.9.0\n"}
+,{"stream_name":"stdout","time":69.348745488,"data":"statsmodels==0.15.0\n"}
+,{"stream_name":"stdout","time":69.348747804,"data":"stopit==1.1.2\n"}
+,{"stream_name":"stdout","time":69.348750098,"data":"strictyaml==1.7.3\n"}
+,{"stream_name":"stdout","time":69.348753592,"data":"stringzilla==5.3.1\n"}
+,{"stream_name":"stdout","time":69.348756132,"data":"stumpy==1.14.1\n"}
+,{"stream_name":"stdout","time":69.348758458,"data":"sympy==1.14.0\n"}
+,{"stream_name":"stdout","time":69.34876074,"data":"tables==3.10.2\n"}
+,{"stream_name":"stdout","time":69.348763031,"data":"tabulate==0.9.0\n"}
+,{"stream_name":"stdout","time":69.34876536,"data":"tbb==2022.3.1\n"}
+,{"stream_name":"stdout","time":69.348767644,"data":"tblib==3.2.2\n"}
+,{"stream_name":"stdout","time":69.348769929,"data":"tcmlib==1.6.0\n"}
+,{"stream_name":"stdout","time":69.348772213,"data":"tenacity==9.1.4\n"}
+,{"stream_name":"stdout","time":69.348774707,"data":"tensorboard==2.21.0\n"}
+,{"stream_name":"stdout","time":69.348777126,"data":"tensorboard-data-server==0.7.2\n"}
+,{"stream_name":"stdout","time":69.348779548,"data":"tensorflow==2.21.0\n"}
+,{"stream_name":"stdout","time":69.348781872,"data":"tensorflow-datasets==4.9.10\n"}
+,{"stream_name":"stdout","time":69.348784192,"data":"tensorflow-hub==0.16.1\n"}
+,{"stream_name":"stdout","time":69.348786514,"data":"tensorflow-metadata==1.21.0\n"}
+,{"stream_name":"stdout","time":69.34878902,"data":"tensorflow-probability==0.25.0\n"}
+,{"stream_name":"stdout","time":69.34879144,"data":"tensorflow-text==2.21.1\n"}
+,{"stream_name":"stdout","time":69.348794012,"data":"tensorstore==0.1.85\n"}
+,{"stream_name":"stdout","time":69.34879634,"data":"termcolor==3.3.0\n"}
+,{"stream_name":"stdout","time":69.348798707,"data":"terminado==0.18.1\n"}
+,{"stream_name":"stdout","time":69.348803515,"data":"testpath==0.6.0\n"}
+,{"stream_name":"stdout","time":69.348805997,"data":"text-unidecode==1.3\n"}
+,{"stream_name":"stdout","time":69.348808604,"data":"textblob==0.19.0\n"}
+,{"stream_name":"stdout","time":69.348810925,"data":"texttable==1.7.3\n"}
+,{"stream_name":"stdout","time":69.348813242,"data":"tf-slim==1.1.0\n"}
+,{"stream_name":"stdout","time":69.348815811,"data":"tf_keras==2.21.0\n"}
+,{"stream_name":"stdout","time":69.348818136,"data":"thinc==8.3.13\n"}
+,{"stream_name":"stdout","time":69.348820465,"data":"threadpoolctl==3.7.0\n"}
+,{"stream_name":"stdout","time":69.348822793,"data":"tifffile==2026.10.15\n"}
+,{"stream_name":"stdout","time":69.34882512,"data":"tiktoken==0.14.0\n"}
+,{"stream_name":"stdout","time":69.348827415,"data":"timm==1.0.30\n"}
+,{"stream_name":"stdout","time":69.348829722,"data":"tinycss2==1.5.1\n"}
+,{"stream_name":"stdout","time":69.348832013,"data":"tobler==0.14.0\n"}
+,{"stream_name":"stdout","time":69.348834516,"data":"tokenizers==0.23.3\n"}
+,{"stream_name":"stdout","time":69.34883683300001,"data":"toml==0.10.2\n"}
+,{"stream_name":"stdout","time":69.348839186,"data":"tomlkit==0.14.0\n"}
+,{"stream_name":"stdout","time":69.348841521,"data":"toolz==0.12.1\n"}
+,{"stream_name":"stdout","time":69.348843873,"data":"torch @ https://download.pytorch.org/whl/cpu/torch-2.11.0%2Bcpu-cp313-cp313-manylinux_2_28_x86_64.whl\n"}
+,{"stream_name":"stdout","time":69.348846372,"data":"torchao==0.10.0\n"}
+,{"stream_name":"stdout","time":69.348848699,"data":"torchaudio @ https://download.pytorch.org/whl/cpu/torchaudio-2.11.0%2Bcpu-cp313-cp313-manylinux_2_28_x86_64.whl\n"}
+,{"stream_name":"stdout","time":69.34885122,"data":"torchcodec @ https://download.pytorch.org/whl/cpu/torchcodec-0.11.0%2Bcpu-cp313-cp313-manylinux_2_28_x86_64.whl\n"}
+,{"stream_name":"stdout","time":69.348853899,"data":"torchdata==0.11.0\n"}
+,{"stream_name":"stdout","time":69.348856224,"data":"torchinfo==1.8.0\n"}
+,{"stream_name":"stdout","time":69.348858555,"data":"torchmetrics==1.9.0\n"}
+,{"stream_name":"stdout","time":69.348860898,"data":"torchsummary==1.5.1\n"}
+,{"stream_name":"stdout","time":69.348863359,"data":"torchtune==0.6.1\n"}
+,{"stream_name":"stdout","time":69.348865684,"data":"torchvision @ https://download.pytorch.org/whl/cpu/torchvision-0.26.0%2Bcpu-cp313-cp313-manylinux_2_28_x86_64.whl\n"}
+,{"stream_name":"stdout","time":69.348868177,"data":"tornado==6.5.7\n"}
+,{"stream_name":"stdout","time":69.348870475,"data":"TPOT==1.1.0\n"}
+,{"stream_name":"stdout","time":69.348873023,"data":"tqdm==4.67.3\n"}
+,{"stream_name":"stdout","time":69.348875389,"data":"traitlets==5.16.1\n"}
+,{"stream_name":"stdout","time":69.348877808,"data":"traittypes==0.2.3\n"}
+,{"stream_name":"stdout","time":69.348880127,"data":"transformers==5.20.2\n"}
+,{"stream_name":"stdout","time":69.348882476,"data":"treescope==0.1.10\n"}
+,{"stream_name":"stdout","time":69.348885893,"data":"truststore==0.10.5\n"}
+,{"stream_name":"stdout","time":69.348888281,"data":"trx-python==0.6\n"}
+,{"stream_name":"stdout","time":69.348890572,"data":"tsfresh==0.21.2\n"}
+,{"stream_name":"stdout","time":69.348893125,"data":"tuf==7.0.1\n"}
+,{"stream_name":"stdout","time":69.348895492,"data":"tweepy==4.17.0\n"}
+,{"stream_name":"stdout","time":69.348897865,"data":"typeguard==4.6.0\n"}
+,{"stream_name":"stdout","time":69.34890026,"data":"typer==0.27.3\n"}
+,{"stream_name":"stdout","time":69.348902581,"data":"types-pytz==2026.5.0.20261006\n"}
+,{"stream_name":"stdout","time":69.348904991,"data":"types-setuptools==84.0.0.20261006\n"}
+,{"stream_name":"stdout","time":69.348910045,"data":"typing-inspect==0.9.0\n"}
+,{"stream_name":"stdout","time":69.348912497,"data":"typing-inspection==0.4.4\n"}
+,{"stream_name":"stdout","time":69.348915016,"data":"typing_extensions==4.16.0\n"}
+,{"stream_name":"stdout","time":69.348917347,"data":"tzdata==2026.5\n"}
+,{"stream_name":"stdout","time":69.348919681,"data":"tzlocal==5.4.5\n"}
+,{"stream_name":"stdout","time":69.348922024,"data":"ujson==6.1.0\n"}
+,{"stream_name":"stdout","time":69.348924432,"data":"umap-learn==0.5.12\n"}
+,{"stream_name":"stdout","time":69.348926813,"data":"umf==1.0.3\n"}
+,{"stream_name":"stdout","time":69.34892917,"data":"universal_pathlib==0.3.10\n"}
+,{"stream_name":"stdout","time":69.3489315,"data":"update_checker==1.0.1\n"}
+,{"stream_name":"stdout","time":69.348934004,"data":"uri-template==1.3.0\n"}
+,{"stream_name":"stdout","time":69.348936328,"data":"uritemplate==4.2.0\n"}
+,{"stream_name":"stdout","time":69.348938646,"data":"urllib3==2.8.0\n"}
+,{"stream_name":"stdout","time":69.348940954,"data":"urwid==5.1.3\n"}
+,{"stream_name":"stdout","time":69.34894324,"data":"urwid_readline==0.15.1\n"}
+,{"stream_name":"stdout","time":69.348945533,"data":"uuid_utils==0.18.0\n"}
+,{"stream_name":"stdout","time":69.34894786,"data":"uvicorn==0.54.0\n"}
+,{"stream_name":"stdout","time":69.348950145,"data":"uvloop==0.23.0\n"}
+,{"stream_name":"stdout","time":69.348952612,"data":"vega-datasets==0.9.0\n"}
+,{"stream_name":"stdout","time":69.348954934,"data":"visions==0.8.1\n"}
+,{"stream_name":"stdout","time":69.348957299,"data":"vtk==9.7.2\n"}
+,{"stream_name":"stdout","time":69.348959583,"data":"wadllib==1.3.6\n"}
+,{"stream_name":"stdout","time":69.348961858,"data":"Wand==0.7.2\n"}
+,{"stream_name":"stdout","time":69.348964127,"data":"wandb==0.28.1\n"}
+,{"stream_name":"stdout","time":69.348966632,"data":"wasabi==1.1.3\n"}
+,{"stream_name":"stdout","time":69.348968904,"data":"watchdog==6.0.0\n"}
+,{"stream_name":"stdout","time":69.348971397,"data":"watchfiles==1.3.0\n"}
+,{"stream_name":"stdout","time":69.348973728,"data":"wavio==0.0.9\n"}
+,{"stream_name":"stdout","time":69.348976013,"data":"wcwidth==0.9.3\n"}
+,{"stream_name":"stdout","time":69.348978294,"data":"weasel==1.0.0\n"}
+,{"stream_name":"stdout","time":69.348980607,"data":"webcolors==25.10.0\n"}
+,{"stream_name":"stdout","time":69.348982943,"data":"webencodings==0.6.1\n"}
+,{"stream_name":"stdout","time":69.348985623,"data":"websocket-client==1.9.2\n"}
+,{"stream_name":"stdout","time":69.34898799,"data":"websockets==15.0.1\n"}
+,{"stream_name":"stdout","time":69.348990552,"data":"Werkzeug==3.1.9\n"}
+,{"stream_name":"stdout","time":69.348992873,"data":"wheel==0.48.0\n"}
+,{"stream_name":"stdout","time":69.348995184,"data":"widgetsnbextension==4.0.16\n"}
+,{"stream_name":"stdout","time":69.348997637,"data":"woodwork==0.31.0\n"}
+,{"stream_name":"stdout","time":69.348999952,"data":"wordcloud==1.9.6\n"}
+,{"stream_name":"stdout","time":69.349002234,"data":"wrapt==2.5.1\n"}
+,{"stream_name":"stdout","time":69.349004496,"data":"xarray==2025.12.0\n"}
+,{"stream_name":"stdout","time":69.349006805,"data":"xarray-einstats==0.11.0\n"}
+,{"stream_name":"stdout","time":69.349009368,"data":"xee==0.1.2\n"}
+,{"stream_name":"stdout","time":69.349011709,"data":"xgboost==3.4.1\n"}
+,{"stream_name":"stdout","time":69.349014063,"data":"xlrd==2.0.2\n"}
+,{"stream_name":"stdout","time":69.349016483,"data":"xvfbwrapper==0.2.38\n"}
+,{"stream_name":"stdout","time":69.349018783,"data":"xxhash==4.0.2\n"}
+,{"stream_name":"stdout","time":69.349023438,"data":"xyzservices==2026.9.1\n"}
+,{"stream_name":"stdout","time":69.349025847,"data":"yarl==1.25.1\n"}
+,{"stream_name":"stdout","time":69.349028143,"data":"ydata-profiling==4.18.4\n"}
+,{"stream_name":"stdout","time":69.349030744,"data":"ydf==0.15.0\n"}
+,{"stream_name":"stdout","time":69.349033053,"data":"ydf_tf==2.21.0\n"}
+,{"stream_name":"stdout","time":69.349035358,"data":"yellowbrick==1.5\n"}
+,{"stream_name":"stdout","time":69.34903765,"data":"yfinance==0.2.66\n"}
+,{"stream_name":"stdout","time":69.349039976,"data":"zarr==3.4.2\n"}
+,{"stream_name":"stdout","time":69.349042244,"data":"zict==3.0.0\n"}
+,{"stream_name":"stdout","time":69.349044533,"data":"zipp==4.1.2\n"}
+,{"stream_name":"stdout","time":69.349046824,"data":"zstandard==0.25.0\n"}
+,{"stream_name":"stdout","time":69.349049342,"data":"\n"}
+,{"stream_name":"stdout","time":69.349051627,"data":"===== torch config =====\n"}
+,{"stream_name":"stdout","time":71.546031438,"data":"2.11.0+cpu None False\n"}
+,{"stream_name":"stdout","time":71.546066928,"data":"PyTorch built with:\n"}
+,{"stream_name":"stdout","time":71.54607173,"data":"  - GCC 13.3\n"}
+,{"stream_name":"stdout","time":71.546075772,"data":"  - C++ Version: 201703\n"}
+,{"stream_name":"stdout","time":71.546079727,"data":"  - Intel(R) oneAPI Math Kernel Library Version 2024.2-Product Build 20240605 for Intel(R) 64 architecture applications\n"}
+,{"stream_name":"stdout","time":71.546083988,"data":"  - Intel(R) MKL-DNN v3.10.2 (Git Hash f1d471933dc852f956fd05389f9313c7148783d5)\n"}
+,{"stream_name":"stdout","time":71.546088195,"data":"  - OpenMP 201511 (a.k.a. OpenMP 4.5)\n"}
+,{"stream_name":"stdout","time":71.546092159,"data":"  - LAPACK is enabled (usually provided by MKL)\n"}
+,{"stream_name":"stdout","time":71.546096058,"data":"  - NNPACK is enabled\n"}
+,{"stream_name":"stdout","time":71.546099581,"data":"  - CPU capability usage: AVX2\n"}
+,{"stream_name":"stdout","time":71.546105162,"data":"  - Build settings: BLAS_INFO=mkl, BUILD_TYPE=Release, COMMIT_SHA=70d99e998b4955e0049d13a98d77ae1b14db1f45, CXX_COMPILER=/opt/rh/gcc-toolset-13/root/usr/bin/c++, CXX_FLAGS= -fvisibility-inlines-hidden -DUSE_PTHREADPOOL -DNDEBUG -DUSE_KINETO -DLIBKINETO_NOCUPTI -DLIBKINETO_NOROCTRACER -DLIBKINETO_NOXPUPTI=ON -DUSE_FBGEMM -DUSE_PYTORCH_QNNPACK -DUSE_XNNPACK -DSYMBOLICATE_MOBILE_DEBUG_HANDLE -O2 -fPIC -DC10_NODEPRECATED -Wall -Wextra -Werror=return-type -Werror=non-virtual-dtor -Werror=range-loop-construct -Werror=bool-operation -Wnarrowing -Wno-missing-field-initializers -Wno-unknown-pragmas -Wno-unused-parameter -Wno-strict-overflow -Wno-strict-aliasing -Wno-stringop-overflow -Wsuggest-override -Wno-psabi -Wno-error=old-style-cast -faligned-new -Wno-maybe-uninitialized -fno-math-errno -fno-trapping-math -Werror=format -Wno-dangling-reference -Wno-error=dangling-reference -Wno-stringop-overflow, LAPACK_INFO=mkl, PERF_WITH_AVX=1, PERF_WITH_AVX2=1, TORCH_VERSION=2.11.0, USE_CUDA=0, USE_CUDNN=OFF, USE_CUSPARSELT=OFF, USE_GFLAGS=OFF, USE_GLOG=OFF, USE_GLOO=ON, USE_MKL=ON, USE_MKLDNN=ON, USE_MPI=OFF, USE_NCCL=OFF, USE_NNPACK=ON, USE_OPENMP=ON, USE_ROCM=OFF, USE_ROCM_KERNEL_ASSERT=OFF, USE_XCCL=OFF, USE_XPU=OFF, \n"}
+,{"stream_name":"stdout","time":71.546116954,"data":"\n"}
+,{"stream_name":"stdout","time":71.546120675,"data":"ATen/Parallel:\n"}
+,{"stream_name":"stdout","time":71.5461244,"data":"\tat::get_num_threads() : 2\n"}
+,{"stream_name":"stdout","time":71.546128468,"data":"\tat::get_num_interop_threads() : 2\n"}
+,{"stream_name":"stdout","time":71.546133351,"data":"OpenMP 201511 (a.k.a. OpenMP 4.5)\n"}
+,{"stream_name":"stdout","time":71.546136876,"data":"\tomp_get_max_threads() : 2\n"}
+,{"stream_name":"stdout","time":71.546155675,"data":"Intel(R) oneAPI Math Kernel Library Version 2024.2-Product Build 20240605 for Intel(R) 64 architecture applications\n"}
+,{"stream_name":"stdout","time":71.546160271,"data":"\tmkl_get_max_threads() : 2\n"}
+,{"stream_name":"stdout","time":71.546164172,"data":"Intel(R) MKL-DNN v3.10.2 (Git Hash f1d471933dc852f956fd05389f9313c7148783d5)\n"}
+,{"stream_name":"stdout","time":71.546168227,"data":"std::thread::hardware_concurrency() : 4\n"}
+,{"stream_name":"stdout","time":71.546173875,"data":"Environment variables:\n"}
+,{"stream_name":"stdout","time":71.54617758,"data":"\tOMP_NUM_THREADS : [not set]\n"}
+,{"stream_name":"stdout","time":71.546181328,"data":"\tMKL_NUM_THREADS : [not set]\n"}
+,{"stream_name":"stdout","time":71.546185029,"data":"ATen parallel backend: OpenMP\n"}
+,{"stream_name":"stdout","time":71.546214049,"data":"\n"}
+,{"stream_name":"stdout","time":71.546230428,"data":"\n"}
+,{"stream_name":"stdout","time":71.54703643,"data":"===== lscpu =====\n"}
+,{"stream_name":"stdout","time":71.559436614,"data":"Architecture:                            x86_64\n"}
+,{"stream_name":"stdout","time":71.560556809,"data":"CPU op-mode(s):                          32-bit, 64-bit\n"}
+,{"stream_name":"stdout","time":71.560594475,"data":"Address sizes:                           46 bits physical, 48 bits virtual\n"}
+,{"stream_name":"stdout","time":71.560600195,"data":"Byte Order:                              Little Endian\n"}
+,{"stream_name":"stdout","time":71.560604019,"data":"CPU(s):                                  4\n"}
+,{"stream_name":"stdout","time":71.560607956,"data":"On-line CPU(s) list:                     0-3\n"}
+,{"stream_name":"stdout","time":71.56061156,"data":"Vendor ID:                               GenuineIntel\n"}
+,{"stream_name":"stdout","time":71.560616417,"data":"Model name:                              Intel(R) Xeon(R) CPU @ 2.20GHz\n"}
+,{"stream_name":"stdout","time":71.560620638,"data":"CPU family:                              6\n"}
+,{"stream_name":"stdout","time":71.560624802,"data":"Model:                                   79\n"}
+,{"stream_name":"stdout","time":71.560628634,"data":"Thread(s) per core:                      2\n"}
+,{"stream_name":"stdout","time":71.56063232,"data":"Core(s) per socket:                      2\n"}
+,{"stream_name":"stdout","time":71.56063646,"data":"Socket(s):                               1\n"}
+,{"stream_name":"stdout","time":71.560640171,"data":"Stepping:                                0\n"}
+,{"stream_name":"stdout","time":71.560643964,"data":"BogoMIPS:                                4400.26\n"}
+,{"stream_name":"stdout","time":71.560649132,"data":"Flags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ss ht syscall nx pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology nonstop_tsc cpuid tsc_known_freq pni pclmulqdq ssse3 fma cx16 pcid sse4_1 sse4_2 x2apic movbe popcnt aes xsave avx f16c rdrand hypervisor lahf_lm abm 3dnowprefetch pti ssbd ibrs ibpb stibp fsgsbase tsc_adjust bmi1 hle avx2 smep bmi2 erms invpcid rtm rdseed adx smap xsaveopt arat md_clear arch_capabilities\n"}
+,{"stream_name":"stdout","time":71.560657017,"data":"Hypervisor vendor:                       KVM\n"}
+,{"stream_name":"stdout","time":71.560660627,"data":"Virtualization type:                     full\n"}
+,{"stream_name":"stdout","time":71.560663993,"data":"L1d cache:                               64 KiB (2 instances)\n"}
+,{"stream_name":"stdout","time":71.56066746,"data":"L1i cache:                               64 KiB (2 instances)\n"}
+,{"stream_name":"stdout","time":71.560671058,"data":"L2 cache:                                512 KiB (2 instances)\n"}
+,{"stream_name":"stdout","time":71.560686362,"data":"L3 cache:                                55 MiB (1 instance)\n"}
+,{"stream_name":"stdout","time":71.560689882,"data":"NUMA node(s):                            1\n"}
+,{"stream_name":"stdout","time":71.560693635,"data":"NUMA node0 CPU(s):                       0-3\n"}
+,{"stream_name":"stdout","time":71.560697096,"data":"Vulnerability Gather data sampling:      Not affected\n"}
+,{"stream_name":"stdout","time":71.560700887,"data":"Vulnerability Ghostwrite:                Not affected\n"}
+,{"stream_name":"stdout","time":71.56070459,"data":"Vulnerability Indirect target selection: Mitigation; Aligned branch/return thunks\n"}
+,{"stream_name":"stdout","time":71.560708277,"data":"Vulnerability Itlb multihit:             Not affected\n"}
+,{"stream_name":"stdout","time":71.560711872,"data":"Vulnerability L1tf:                      Mitigation; PTE Inversion\n"}
+,{"stream_name":"stdout","time":71.560719128,"data":"Vulnerability Mds:                       Mitigation; Clear CPU buffers; SMT Host state unknown\n"}
+,{"stream_name":"stdout","time":71.560722942,"data":"Vulnerability Meltdown:                  Mitigation; PTI\n"}
+,{"stream_name":"stdout","time":71.560727125,"data":"Vulnerability Mmio stale data:           Vulnerable: Clear CPU buffers attempted, no microcode; SMT Host state unknown\n"}
+,{"stream_name":"stdout","time":71.560731108,"data":"Vulnerability Old microcode:             Not affected\n"}
+,{"stream_name":"stdout","time":71.56073494,"data":"Vulnerability Reg file data sampling:    Not affected\n"}
+,{"stream_name":"stdout","time":71.560738968,"data":"Vulnerability Retbleed:                  Mitigation; IBRS\n"}
+,{"stream_name":"stdout","time":71.56074273,"data":"Vulnerability Spec rstack overflow:      Not affected\n"}
+,{"stream_name":"stdout","time":71.560746549,"data":"Vulnerability Spec store bypass:         Mitigation; Speculative Store Bypass disabled via prctl\n"}
+,{"stream_name":"stdout","time":71.560750375,"data":"Vulnerability Spectre v1:                Mitigation; usercopy/swapgs barriers and __user pointer sanitization\n"}
+,{"stream_name":"stdout","time":71.560754239,"data":"Vulnerability Spectre v2:                Mitigation; IBRS; IBPB conditional; STIBP conditional; RSB filling; PBRSB-eIBRS Not affected; BHI SW loop, KVM SW loop\n"}
+,{"stream_name":"stdout","time":71.560758311,"data":"Vulnerability Srbds:                     Not affected\n"}
+,{"stream_name":"stdout","time":71.560761888,"data":"Vulnerability Tsa:                       Not affected\n"}
+,{"stream_name":"stdout","time":71.560765522,"data":"Vulnerability Tsx async abort:           Mitigation; Clear CPU buffers; SMT Host state unknown\n"}
+,{"stream_name":"stdout","time":71.560769194,"data":"Vulnerability Vmscape:                   Not affected\n"}
+,{"stream_name":"stdout","time":71.560773443,"data":"\n"}
+,{"stream_name":"stdout","time":71.560875903,"data":"===== nvidia-smi =====\n"}
+,{"stream_name":"stdout","time":71.567867362,"data":"[nvidia-smi] unavailable: FileNotFoundError(2, 'No such file or directory')\n"}
+,{"stream_name":"stdout","time":71.571299424,"data":"FROST v1.0.5 ready | WORK_DIR=/kaggle/working\n"}
+,{"stream_name":"stderr","time":72.061253729,"data":"/tmp/ipykernel_16/2008629835.py:4: DeprecationWarning: Python 3.14 will, by default, filter extracted tar archives and reject files or modify their metadata. Use the filter argument to control this behavior.\n"}
+,{"stream_name":"stderr","time":72.061292586,"data":"  tf.extractall(WORK_DIR)\n"}
+,{"stream_name":"stderr","time":72.061298121,"data":"\n"}
+,{"stream_name":"stderr","time":72.061317715,"data":"/tmp/ipykernel_16/2008629835.py:4: DeprecationWarning: Python 3.14 will, by default, filter extracted tar archives and reject files or modify their metadata. Use the filter argument to control this behavior.\n"}
+,{"stream_name":"stderr","time":72.06132273,"data":"  tf.extractall(WORK_DIR)\n"}
+,{"stream_name":"stdout","time":72.602818653,"data":"orig package 5 30 modules\n"}
+,{"stream_name":"stdout","time":72.602856169,"data":"orig package 7 30 modules\n"}
+,{"stream_name":"stdout","time":72.602862139,"data":"orig package 10 30 modules\n"}
+,{"stream_name":"stdout","time":72.602866559,"data":"orig package 21 30 modules\n"}
+,{"stream_name":"stdout","time":72.602870332,"data":"orig package 23 30 modules\n"}
+,{"stream_name":"stdout","time":72.637454935,"data":"Writing diag05a.py\n"}
+,{"stream_name":"stdout","time":72.667631034,"data":"[run_isolated] diag05a.py {'MKL_NUM_THREADS': '4', 'MODE': 'full', 'OMP_NUM_THREADS': '4', 'OPENBLAS_NUM_THREADS': '4', 'ORIG_DIR': '/kaggle/working/orig_pair05', 'PAIR_IDX': '5', 'PYTHONUNBUFFERED': '1', 'RESUME': '1'}\n"}
+,{"stream_name":"stdout","time":84.382023835,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stdout","time":84.382967626,"data":"I0000 00:00:1797756558.384886     112 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stdout","time":86.396753634,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stdout","time":86.398099201,"data":"I0000 00:00:1797756560.399396     112 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stdout","time":99.53175598199999,"data":"[      0s] pair 5 Heart hrtav14 (PCA) | q/pca | r_max 200.0 | MODE full | versions {'scib-metrics': '0.6.2', 'pynndescent': '0.6.0', 'igraph': '1.0.0', 'numba': '0.61.2', 'numpy': '2.2.6', 'scipy': '1.16.3', 'scikit-learn': '1.6.1', 'torch': '2.11.0+cpu'}\n"}
+,{"stream_name":"stdout","time":166.063042237,"data":"[     67s] inputs md5: {\"Fx\": \"defbef7cfdfc|(50000, 50)|float32\", \"lab_q\": \"40644e8f85dc|(6282,)|\u003cU64\", \"lab_r\": \"e7bfc2ba5834|(50000,)|\u003cU64\", \"lab_q_c\": \"215864d0b941|(6282,)|\u003cU64\", \"lab_r_c\": \"6fa75ea94fe3|(50000,)|\u003cU64\", \"H\": \"e3046fa16a2d|(3129,)|int64\", \"ref_rel\": \"5478264e11d8|(20000,)|int64\", \"ref_orig\": \"5478264e11d8|(20000,)|int64\", \"idx_s_rel\": \"ad8cd6ba7c3b|(2351,)|int64\", \"idx_t_rel\": \"ae57954d4570|(2351,)|int64\", \"idx_s_orig\": \"ad8cd6ba7c3b|(2351,)|int64\", \"idx_t_orig\": \"ae57954d4570|(2351,)|int64\", \"q_rel\": \"e3046fa16a2d|(3129,)|int64\", \"q_orig\": \"e3046fa16a2d|(3129,)|int64\", \"xy_q\": \"4df4a42ed558|(6282, 2)|float64\", \"S\": [\"adipocyte\", \"fibroblast of cardiac tissue\", \"glial cell\", \"regular atrial cardiac myocyte\", \"smooth muscle cell of the pulmonary artery\", \"vein endothelial cell\"], \"use_coarse\": false, \"n_H\": 3129, \"same_idx\": true, \"same_ref\": true, \"same_q\": true}\n"}
+,{"stream_name":"stdout","time":277.828856622,"data":"[    178s] [Heart hrtav14 (PCA) | raw        ] Fs 399b934caf11|(6282, 50)|float32 | unequal orig-vs-rel: none | batch_v2 o=0.4562 r=0.4562 kbet o=0.0622 r=0.0622 ilisi o=0.0039 r=0.0039 gconn o=0.9677 r=0.9677 bras o=0.7909 r=0.7909 | xfer o=0.6338 r=0.6338 st_ari o=0.3506 r=0.3506 pas_dev o=0.125 r=0.125 | 62s+42s\n"}
+,{"stream_name":"stdout","time":351.31738454,"data":"[    252s] [Heart hrtav14 (PCA) | center     ] Fs e0b994ef6cda|(6282, 50)|float32 | unequal orig-vs-rel: none | batch_v2 o=0.5039 r=0.5039 kbet o=0.1693 r=0.1693 ilisi o=0.0183 r=0.0183 gconn o=0.9688 r=0.9688 bras o=0.8592 r=0.8592 | xfer o=0.5443 r=0.5443 st_ari o=0.2657 r=0.2657 pas_dev o=0.2148 r=0.2148 | 23s+43s\n"}
+,{"stream_name":"stdout","time":426.13988519,"data":"[    327s] [Heart hrtav14 (PCA) | CORAL      ] Fs 0fbeac0866b3|(6282, 50)|float32 | unequal orig-vs-rel: none | batch_v2 o=0.6203 r=0.6203 kbet o=0.4339 r=0.4339 ilisi o=0.2424 r=0.2424 gconn o=0.9673 r=0.9673 bras o=0.8377 r=0.8377 | xfer o=0.3145 r=0.3145 st_ari o=0.1835 r=0.1835 pas_dev o=0.2123 r=0.2123 | 25s+42s\n"}
+,{"stream_name":"stdout","time":497.254168304,"data":"[    398s] [Heart hrtav14 (PCA) | MNN-ref    ] Fs 5be17906e8b6|(6282, 50)|float32 | unequal orig-vs-rel: none | batch_v2 o=0.5689 r=0.5689 kbet o=0.2545 r=0.2545 ilisi o=0.1752 r=0.1752 gconn o=0.9656 r=0.9656 bras o=0.8804 r=0.8804 | xfer o=0.6457 r=0.6457 st_ari o=0.3822 r=0.3822 pas_dev o=0.1256 r=0.1256 | 21s+42s\n"}
+,{"stream_name":"stdout","time":571.877958295,"data":"[    472s] [Heart hrtav14 (PCA) | USHER      ] Fs d22f165efffb|(6282, 50)|float32 | unequal orig-vs-rel: none | batch_v2 o=0.6127 r=0.6127 kbet o=0.3644 r=0.3644 ilisi o=0.2423 r=0.2423 gconn o=0.9496 r=0.9496 bras o=0.8946 r=0.8946 | xfer o=0.4581 r=0.4581 st_ari o=0.0461 r=0.0461 pas_dev o=0.376 r=0.376 | 23s+43s\n"}
+,{"stream_name":"stdout","time":647.125273433,"data":"[    548s] [Heart hrtav14 (PCA) | FROST_1.0  ] Fs f9811ea61b5d|(6282, 50)|float32 | unequal orig-vs-rel: none | batch_v2 o=0.6153 r=0.6153 kbet o=0.3962 r=0.3962 ilisi o=0.2481 r=0.2481 gconn o=0.973 r=0.973 bras o=0.844 r=0.844 | xfer o=0.3302 r=0.3302 st_ari o=0.2031 r=0.2031 pas_dev o=0.2228 r=0.2228 | 23s+44s\n"}
+,{"stream_name":"stdout","time":722.637949508,"data":"[    623s] [Heart hrtav14 (PCA) | FROST_1.0.3] Fs 64d2658b03ba|(6282, 50)|float32 | unequal orig-vs-rel: none | batch_v2 o=0.6311 r=0.6311 kbet o=0.3998 r=0.3998 ilisi o=0.299 r=0.299 gconn o=0.9735 r=0.9735 bras o=0.852 r=0.852 | xfer o=0.3587 r=0.3587 st_ari o=0.2358 r=0.2358 pas_dev o=0.1656 r=0.1656 | 23s+44s\n"}
+,{"stream_name":"stdout","time":796.252682338,"data":"[    697s] [Heart hrtav14 (PCA) | FROST_1.0.5] Fs b844f22d2347|(6282, 50)|float32 | unequal orig-vs-rel: none | batch_v2 o=0.6932 r=0.6932 kbet o=0.4756 r=0.4756 ilisi o=0.4552 r=0.4552 gconn o=0.9634 r=0.9634 bras o=0.8785 r=0.8785 | xfer o=0.3878 r=0.3878 st_ari o=0.2494 r=0.2494 pas_dev o=0.0473 r=0.0473 | 23s+43s\n"}
+,{"stream_name":"stdout","time":796.254033667,"data":"[    697s] done\n"}
+,{"stream_name":"stdout","time":799.610586093,"data":"[run_isolated] diag05a.py {'MKL_NUM_THREADS': '4', 'MODE': 'full', 'OMP_NUM_THREADS': '4', 'OPENBLAS_NUM_THREADS': '4', 'ORIG_DIR': '/kaggle/working/orig_pair07', 'PAIR_IDX': '7', 'PYTHONUNBUFFERED': '1', 'RESUME': '1'}\n"}
+,{"stream_name":"stdout","time":811.337346758,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stdout","time":811.3384859,"data":"I0000 00:00:1797757285.340278    1450 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stdout","time":813.425732126,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stdout","time":813.42668018,"data":"I0000 00:00:1797757287.428871    1450 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stdout","time":819.658877831,"data":"[      0s] pair 7 Heart hrtah6 (PCA) | q/pca | r_max 200.0 | MODE full | versions {'scib-metrics': '0.6.2', 'pynndescent': '0.6.0', 'igraph': '1.0.0', 'numba': '0.61.2', 'numpy': '2.2.6', 'scipy': '1.16.3', 'scikit-learn': '1.6.1', 'torch': '2.11.0+cpu'}\n"}
+,{"stream_name":"stdout","time":872.152666787,"data":"[     53s] inputs md5: {\"Fx\": \"afaa8b39d72c|(50000, 50)|float32\", \"lab_q\": \"2d31014f0d8d|(2942,)|\u003cU64\", \"lab_r\": \"e7bfc2ba5834|(50000,)|\u003cU64\", \"lab_q_c\": \"92de9251c7ee|(2942,)|\u003cU64\", \"lab_r_c\": \"6fa75ea94fe3|(50000,)|\u003cU64\", \"H\": \"365114a19de1|(1452,)|int64\", \"ref_rel\": \"3f19ae07279e|(20000,)|int64\", \"ref_orig\": \"3f19ae07279e|(20000,)|int64\", \"idx_s_rel\": \"3dde01c82241|(1346,)|int64\", \"idx_t_rel\": \"a7bff4c0fdf7|(1346,)|int64\", \"idx_s_orig\": \"3dde01c82241|(1346,)|int64\", \"idx_t_orig\": \"a7bff4c0fdf7|(1346,)|int64\", \"q_rel\": \"365114a19de1|(1452,)|int64\", \"q_orig\": \"365114a19de1|(1452,)|int64\", \"xy_q\": \"b9a876832743|(2942, 2)|float64\", \"S\": [\"CD8-positive, alpha-beta cytotoxic T cell\", \"adipocyte\", \"cardiac pacemaker cell of sinoatrial node\", \"fibroblast of cardiac tissue\", \"macrophage\", \"regular atrial cardiac myocyte\", \"regular ventricular cardiac myocyte\", \"smooth muscle cell of the pulmonary artery\"], \"use_coarse\": false, \"n_H\": 1452, \"same_idx\": true, \"same_ref\": true, \"same_q\": true}\n"}
+,{"stream_name":"stdout","time":953.856408287,"data":"[    134s] [Heart hrtah6 (PCA) | raw        ] Fs 0a045f6c65b0|(2942, 50)|float32 | unequal orig-vs-rel: none | batch_v2 o=0.4373 r=0.4373 kbet o=0.0936 r=0.0936 ilisi o=0.0 r=0.0 gconn o=0.9712 r=0.9712 bras o=0.6842 r=0.6842 | xfer o=0.4548 r=0.4548 st_ari o=0.2193 r=0.2193 pas_dev o=0.0704 r=0.0704 | 53s+21s\n"}
+,{"stream_name":"stdout","time":995.029138401,"data":"[    175s] [Heart hrtah6 (PCA) | center     ] Fs b930eaf149e4|(2942, 50)|float32 | unequal orig-vs-rel: none | batch_v2 o=0.4641 r=0.4641 kbet o=0.0858 r=0.0858 ilisi o=0.0054 r=0.0054 gconn o=0.9755 r=0.9755 bras o=0.7897 r=0.7897 | xfer o=0.4436 r=0.4436 st_ari o=0.1514 r=0.1514 pas_dev o=0.0062 r=0.0062 | 12s+20s\n"}
+,{"stream_name":"stdout","time":1037.467991472,"data":"[    218s] [Heart hrtah6 (PCA) | CORAL      ] Fs 57df7b96fc8f|(2942, 50)|float32 | unequal orig-vs-rel: none | batch_v2 o=0.6666 r=0.6666 kbet o=0.3723 r=0.3723 ilisi o=0.4665 r=0.4665 gconn o=0.9751 r=0.9751 bras o=0.8525 r=0.8525 | xfer o=0.3528 r=0.3528 st_ari o=0.0872 r=0.0872 pas_dev o=0.1035 r=0.1035 | 13s+21s\n"}
+,{"stream_name":"stdout","time":1077.996906917,"data":"[    258s] [Heart hrtah6 (PCA) | MNN-ref    ] Fs 27a9c0b98d8b|(2942, 50)|float32 | unequal orig-vs-rel: none | batch_v2 o=0.4671 r=0.4671 kbet o=0.1129 r=0.1129 ilisi o=0.026 r=0.026 gconn o=0.9735 r=0.9735 bras o=0.7561 r=0.7561 | xfer o=0.4553 r=0.4553 st_ari o=0.2213 r=0.2213 pas_dev o=0.0656 r=0.0656 | 12s+20s\n"}
+,{"stream_name":"stdout","time":1118.004152853,"data":"[    298s] [Heart hrtah6 (PCA) | USHER      ] Fs 2394f3df8b7d|(2942, 50)|float32 | unequal orig-vs-rel: none | batch_v2 o=0.6189 r=0.6189 kbet o=0.3477 r=0.3477 ilisi o=0.3081 r=0.3081 gconn o=0.9661 r=0.9661 bras o=0.8538 r=0.8538 | xfer o=0.3182 r=0.3182 st_ari o=0.0809 r=0.0809 pas_dev o=0.285 r=0.285 | 12s+20s\n"}
+,{"stream_name":"stdout","time":1157.351168474,"data":"[    338s] [Heart hrtah6 (PCA) | FROST_1.0  ] Fs fce22c3c11a7|(2942, 50)|float32 | unequal orig-vs-rel: none | batch_v2 o=0.6331 r=0.6331 kbet o=0.3059 r=0.3059 ilisi o=0.3933 r=0.3933 gconn o=0.9784 r=0.9784 bras o=0.8547 r=0.8547 | xfer o=0.3863 r=0.3863 st_ari o=0.1324 r=0.1324 pas_dev o=0.0725 r=0.0725 | 11s+20s\n"}
+,{"stream_name":"stdout","time":1197.095250689,"data":"[    377s] [Heart hrtah6 (PCA) | FROST_1.0.3] Fs 9f60c668a1b9|(2942, 50)|float32 | unequal orig-vs-rel: none | batch_v2 o=0.6144 r=0.6144 kbet o=0.2864 r=0.2864 ilisi o=0.3456 r=0.3456 gconn o=0.9728 r=0.9728 bras o=0.853 r=0.853 | xfer o=0.4229 r=0.4229 st_ari o=0.1741 r=0.1741 pas_dev o=0.0028 r=0.0028 | 12s+21s\n"}
+,{"stream_name":"stdout","time":1236.511162222,"data":"[    417s] [Heart hrtah6 (PCA) | FROST_1.0.5] Fs 40b46d8fa491|(2942, 50)|float32 | unequal orig-vs-rel: none | batch_v2 o=0.6893 r=0.6893 kbet o=0.368 r=0.368 ilisi o=0.5449 r=0.5449 gconn o=0.9745 r=0.9745 bras o=0.8697 r=0.8697 | xfer o=0.4424 r=0.4424 st_ari o=0.209 r=0.209 pas_dev o=0.0994 r=0.0994 | 12s+20s\n"}
+,{"stream_name":"stdout","time":1236.512731021,"data":"[    417s] done\n"}
+,{"stream_name":"stdout","time":1239.903080441,"data":"[run_isolated] diag05a.py {'MKL_NUM_THREADS': '4', 'MODE': 'full', 'OMP_NUM_THREADS': '4', 'OPENBLAS_NUM_THREADS': '4', 'ORIG_DIR': '/kaggle/working/orig_pair10', 'PAIR_IDX': '10', 'PYTHONUNBUFFERED': '1', 'RESUME': '1'}\n"}
+,{"stream_name":"stdout","time":1251.449905707,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stdout","time":1251.45248228,"data":"I0000 00:00:1797757725.453181    3124 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stdout","time":1253.51033631,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stdout","time":1253.511032718,"data":"I0000 00:00:1797757727.512901    3124 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stdout","time":1259.728889664,"data":"[      0s] pair 10 COAD VisiumHD FFPE | visiumhd_ffpe/pca | r_max 100.0 | MODE full | versions {'scib-metrics': '0.6.2', 'pynndescent': '0.6.0', 'igraph': '1.0.0', 'numba': '0.61.2', 'numpy': '2.2.6', 'scipy': '1.16.3', 'scikit-learn': '1.6.1', 'torch': '2.11.0+cpu'}\n"}
+,{"stream_name":"stdout","time":1365.37851313,"data":"[    106s] inputs md5: {\"Fx\": \"627948bc5de9|(45121, 50)|float32\", \"lab_q\": \"5eba7f37e753|(40383,)|\u003cU64\", \"lab_r\": \"48eb21f9512c|(45121,)|\u003cU64\", \"lab_q_c\": \"4c537ee2cddc|(40383,)|\u003cU64\", \"lab_r_c\": \"cf2104c77acb|(45121,)|\u003cU64\", \"H\": \"b6cf6af8ffcf|(20331,)|int64\", \"ref_rel\": \"3e41802196e0|(20000,)|int64\", \"ref_orig\": \"3e41802196e0|(20000,)|int64\", \"idx_s_rel\": \"0f799907becd|(4838,)|int64\", \"idx_t_rel\": \"fc0398cef98b|(4838,)|int64\", \"idx_s_orig\": \"0f799907becd|(4838,)|int64\", \"idx_t_orig\": \"fc0398cef98b|(4838,)|int64\", \"q_rel\": \"65207d6d30e7|(10000,)|int64\", \"q_orig\": \"65207d6d30e7|(10000,)|int64\", \"xy_q\": \"1554811a107c|(40383, 2)|float64\", \"S\": [\"Endothelial\", \"Epithelial\", \"Fibroblast\", \"Macrophage\", \"Plasma\", \"SMC\", \"mregDC\"], \"use_coarse\": false, \"n_H\": 20331, \"same_idx\": true, \"same_ref\": true, \"same_q\": true}\n"}
+,{"stream_name":"stdout","time":1562.140810816,"data":"[    302s] [COAD VisiumHD FFPE | raw        ] Fs 5d799a346f4e|(40383, 50)|float32 | unequal orig-vs-rel: none | batch_v2 o=0.4418 r=0.4418 kbet o=0.0343 r=0.0343 ilisi o=0.0145 r=0.0145 gconn o=0.9931 r=0.9931 bras o=0.7252 r=0.7252 | xfer o=0.7417 r=0.7417 st_ari o=0.7016 r=0.7016 pas_dev o=0.0187 r=0.0187 | 89s+98s\n"}
+,{"stream_name":"stdout","time":1729.196700579,"data":"[    469s] [COAD VisiumHD FFPE | center     ] Fs 82ad2a16c2ca|(40383, 50)|float32 | unequal orig-vs-rel: none | batch_v2 o=0.5224 r=0.5224 kbet o=0.1594 r=0.1594 ilisi o=0.1238 r=0.1238 gconn o=0.986 r=0.986 bras o=0.8203 r=0.8203 | xfer o=0.7882 r=0.7882 st_ari o=0.7951 r=0.7951 pas_dev o=0.0566 r=0.0566 | 56s+103s\n"}
+,{"stream_name":"stdout","time":1903.987955737,"data":"[    644s] [COAD VisiumHD FFPE | CORAL      ] Fs 7257a4de1aff|(40383, 50)|float32 | unequal orig-vs-rel: none | batch_v2 o=0.6609 r=0.6609 kbet o=0.3428 r=0.3428 ilisi o=0.4882 r=0.4882 gconn o=0.983 r=0.983 bras o=0.8296 r=0.8296 | xfer o=0.7089 r=0.7089 st_ari o=0.699 r=0.699 pas_dev o=0.1169 r=0.1169 | 58s+106s\n"}
+,{"stream_name":"stdout","time":2069.728132985,"data":"[    810s] [COAD VisiumHD FFPE | MNN-ref    ] Fs fa773575aef3|(40383, 50)|float32 | unequal orig-vs-rel: none | batch_v2 o=0.5353 r=0.5353 kbet o=0.1609 r=0.1609 ilisi o=0.1994 r=0.1994 gconn o=0.9875 r=0.9875 bras o=0.7935 r=0.7935 | xfer o=0.7663 r=0.7663 st_ari o=0.7523 r=0.7523 pas_dev o=0.0316 r=0.0316 | 54s+104s\n"}
+,{"stream_name":"stdout","time":2232.426077954,"data":"[    973s] [COAD VisiumHD FFPE | USHER      ] Fs 11d80584d415|(40383, 50)|float32 | unequal orig-vs-rel: none | batch_v2 o=0.7508 r=0.7508 kbet o=0.5403 r=0.5403 ilisi o=0.6007 r=0.6007 gconn o=0.9804 r=0.9804 bras o=0.8817 r=0.8817 | xfer o=0.7636 r=0.7636 st_ari o=0.6657 r=0.6657 pas_dev o=0.1026 r=0.1026 | 55s+100s\n"}
+,{"stream_name":"stdout","time":2396.819348732,"data":"[   1137s] [COAD VisiumHD FFPE | FROST_1.0  ] Fs d87ece1cf188|(40383, 50)|float32 | unequal orig-vs-rel: none | batch_v2 o=0.6916 r=0.6916 kbet o=0.3849 r=0.3849 ilisi o=0.5414 r=0.5414 gconn o=0.9822 r=0.9822 bras o=0.8578 r=0.8578 | xfer o=0.7358 r=0.7358 st_ari o=0.743 r=0.743 pas_dev o=0.0987 r=0.0987 | 53s+101s\n"}
+,{"stream_name":"stdout","time":2551.51260659,"data":"[   1292s] [COAD VisiumHD FFPE | FROST_1.0.3] Fs 226a451bf0b7|(40383, 50)|float32 | unequal orig-vs-rel: none | batch_v2 o=0.7214 r=0.7214 kbet o=0.3689 r=0.3689 ilisi o=0.6552 r=0.6552 gconn o=0.9839 r=0.9839 bras o=0.8777 r=0.8777 | xfer o=0.7435 r=0.7435 st_ari o=0.7758 r=0.7758 pas_dev o=0.0683 r=0.0683 | 50s+97s\n"}
+,{"stream_name":"stdout","time":2711.194344193,"data":"[   1451s] [COAD VisiumHD FFPE | FROST_1.0.5] Fs 7b051f68b868|(40383, 50)|float32 | unequal orig-vs-rel: none | batch_v2 o=0.7848 r=0.7848 kbet o=0.5289 r=0.5289 ilisi o=0.7521 r=0.7521 gconn o=0.9779 r=0.9779 bras o=0.8801 r=0.8801 | xfer o=0.7447 r=0.7447 st_ari o=0.7773 r=0.7773 pas_dev o=0.0647 r=0.0647 | 53s+97s\n"}
+,{"stream_name":"stdout","time":2711.195486669,"data":"[   1451s] done\n"}
+,{"stream_name":"stdout","time":2714.608021052,"data":"[run_isolated] diag05a.py {'MKL_NUM_THREADS': '4', 'MODE': 'full', 'OMP_NUM_THREADS': '4', 'OPENBLAS_NUM_THREADS': '4', 'ORIG_DIR': '/kaggle/working/orig_pair21', 'PAIR_IDX': '21', 'PYTHONUNBUFFERED': '1', 'RESUME': '1'}\n"}
+,{"stream_name":"stdout","time":2726.383967736,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stdout","time":2726.385171693,"data":"I0000 00:00:1797759200.386871    4629 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stdout","time":2728.493730606,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stdout","time":2728.49517265,"data":"I0000 00:00:1797759202.496537    4629 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stdout","time":2734.871460844,"data":"[      0s] pair 21 nTMA Prostate (CosMx) | cosmx/pca | r_max 100.0 | MODE full | versions {'scib-metrics': '0.6.2', 'pynndescent': '0.6.0', 'igraph': '1.0.0', 'numba': '0.61.2', 'numpy': '2.2.6', 'scipy': '1.16.3', 'scikit-learn': '1.6.1', 'torch': '2.11.0+cpu'}\n"}
+,{"stream_name":"stdout","time":2765.675923707,"data":"[     31s] inputs md5: {\"Fx\": \"a9876d2aba3d|(13023, 50)|float32\", \"lab_q\": \"3e9203658020|(6759,)|\u003cU64\", \"lab_r\": \"8f639b7c5782|(13023,)|\u003cU64\", \"lab_q_c\": \"3e9203658020|(6759,)|\u003cU64\", \"lab_r_c\": \"8f639b7c5782|(13023,)|\u003cU64\", \"H\": \"11aca6229eb1|(3648,)|int64\", \"ref_rel\": \"fb70e53ae1c0|(13023,)|int64\", \"ref_orig\": \"fb70e53ae1c0|(13023,)|int64\", \"idx_s_rel\": \"4978068a3518|(2757,)|int64\", \"idx_t_rel\": \"f0fd58ec35f0|(2757,)|int64\", \"idx_s_orig\": \"4978068a3518|(2757,)|int64\", \"idx_t_orig\": \"f0fd58ec35f0|(2757,)|int64\", \"q_rel\": \"11aca6229eb1|(3648,)|int64\", \"q_orig\": \"11aca6229eb1|(3648,)|int64\", \"xy_q\": \"6977c4d24efd|(6759, 2)|float64\", \"S\": [\"B\", \"T/NK\", \"endothelial\", \"epithelial\", \"myeloid\", \"stromal\"], \"use_coarse\": false, \"n_H\": 3648, \"same_idx\": true, \"same_ref\": true, \"same_q\": true}\n"}
+,{"stream_name":"stdout","time":2881.181617165,"data":"[    146s] [nTMA Prostate (CosMx) | raw        ] Fs 8651c3318a1b|(6759, 50)|float32 | unequal orig-vs-rel: none | batch_v2 o=0.4634 r=0.4634 kbet o=0.106 r=0.106 ilisi o=0.138 r=0.138 gconn o=0.8924 r=0.8924 bras o=0.7173 r=0.7173 | xfer o=0.3269 r=0.3269 st_ari o=0.1298 r=0.1298 pas_dev o=0.091 r=0.091 | 62s+47s\n"}
+,{"stream_name":"stdout","time":2965.959454082,"data":"[    231s] [nTMA Prostate (CosMx) | center     ] Fs 3e5d3034dcb2|(6759, 50)|float32 | unequal orig-vs-rel: none | batch_v2 o=0.6123 r=0.6123 kbet o=0.1882 r=0.1882 ilisi o=0.4944 r=0.4944 gconn o=0.9116 r=0.9116 bras o=0.8549 r=0.8549 | xfer o=0.4422 r=0.4422 st_ari o=0.2895 r=0.2895 pas_dev o=0.0181 r=0.0181 | 29s+46s\n"}
+,{"stream_name":"stdout","time":3046.869963704,"data":"[    312s] [nTMA Prostate (CosMx) | CORAL      ] Fs 2c90f00db567|(6759, 50)|float32 | unequal orig-vs-rel: none | batch_v2 o=0.7009 r=0.7009 kbet o=0.407 r=0.407 ilisi o=0.6352 r=0.6352 gconn o=0.8978 r=0.8978 bras o=0.8637 r=0.8637 | xfer o=0.4816 r=0.4816 st_ari o=0.3056 r=0.3056 pas_dev o=0.0578 r=0.0578 | 29s+45s\n"}
+,{"stream_name":"stdout","time":3130.243089802,"data":"[    395s] [nTMA Prostate (CosMx) | MNN-ref    ] Fs e1ae28506494|(6759, 50)|float32 | unequal orig-vs-rel: none | batch_v2 o=0.5188 r=0.5188 kbet o=0.1181 r=0.1181 ilisi o=0.2853 r=0.2853 gconn o=0.8947 r=0.8947 bras o=0.7769 r=0.7769 | xfer o=0.3538 r=0.3538 st_ari o=0.1698 r=0.1698 pas_dev o=0.0735 r=0.0735 | 28s+47s\n"}
+,{"stream_name":"stdout","time":3222.931452881,"data":"[    488s] [nTMA Prostate (CosMx) | USHER      ] Fs 182281a04c21|(6759, 50)|float32 | unequal orig-vs-rel: none | batch_v2 o=0.6263 r=0.6263 kbet o=0.3736 r=0.3736 ilisi o=0.3938 r=0.3938 gconn o=0.8815 r=0.8815 bras o=0.8562 r=0.8562 | xfer o=0.4849 r=0.4849 st_ari o=0.2337 r=0.2337 pas_dev o=0.1595 r=0.1595 | 31s+52s\n"}
+,{"stream_name":"stdout","time":3310.286946377,"data":"[    575s] [nTMA Prostate (CosMx) | FROST_1.0  ] Fs dacd97f1c10c|(6759, 50)|float32 | unequal orig-vs-rel: none | batch_v2 o=0.6741 r=0.6741 kbet o=0.3486 r=0.3486 ilisi o=0.5805 r=0.5805 gconn o=0.8973 r=0.8973 bras o=0.87 r=0.87 | xfer o=0.4953 r=0.4953 st_ari o=0.3215 r=0.3215 pas_dev o=0.0641 r=0.0641 | 29s+47s\n"}
+,{"stream_name":"stdout","time":3394.910505462,"data":"[    660s] [nTMA Prostate (CosMx) | FROST_1.0.3] Fs f1450087c90e|(6759, 50)|float32 | unequal orig-vs-rel: none | batch_v2 o=0.6909 r=0.6909 kbet o=0.3984 r=0.3984 ilisi o=0.5872 r=0.5872 gconn o=0.9072 r=0.9072 bras o=0.8706 r=0.8706 | xfer o=0.5046 r=0.5046 st_ari o=0.3625 r=0.3625 pas_dev o=0.0151 r=0.0151 | 27s+50s\n"}
+,{"stream_name":"stdout","time":3486.708868526,"data":"[    752s] [nTMA Prostate (CosMx) | FROST_1.0.5] Fs b893f9862950|(6759, 50)|float32 | unequal orig-vs-rel: none | batch_v2 o=0.7217 r=0.7217 kbet o=0.4569 r=0.4569 ilisi o=0.6276 r=0.6276 gconn o=0.9198 r=0.9198 bras o=0.8824 r=0.8824 | xfer o=0.5232 r=0.5232 st_ari o=0.4069 r=0.4069 pas_dev o=0.0282 r=0.0282 | 30s+53s\n"}
+,{"stream_name":"stdout","time":3486.710032221,"data":"[    752s] done\n"}
+,{"stream_name":"stdout","time":3490.370728607,"data":"[run_isolated] diag05a.py {'MKL_NUM_THREADS': '4', 'MODE': 'full', 'OMP_NUM_THREADS': '4', 'OPENBLAS_NUM_THREADS': '4', 'ORIG_DIR': '/kaggle/working/orig_pair23', 'PAIR_IDX': '23', 'PYTHONUNBUFFERED': '1', 'RESUME': '1'}\n"}
+,{"stream_name":"stdout","time":3502.215875805,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stdout","time":3502.217152936,"data":"I0000 00:00:1797759976.218597    5967 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stdout","time":3504.316900804,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stdout","time":3504.318369921,"data":"I0000 00:00:1797759978.320043    5967 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stdout","time":3510.6697786,"data":"[      0s] pair 23 tTMA2 Lymphoma (CosMx) | cosmx/pca | r_max 100.0 | MODE full | versions {'scib-metrics': '0.6.2', 'pynndescent': '0.6.0', 'igraph': '1.0.0', 'numba': '0.61.2', 'numpy': '2.2.6', 'scipy': '1.16.3', 'scikit-learn': '1.6.1', 'torch': '2.11.0+cpu'}\n"}
+,{"stream_name":"stdout","time":3540.640541146,"data":"[     30s] inputs md5: {\"Fx\": \"d3362071af52|(21196, 50)|float32\", \"lab_q\": \"13cff498220b|(11488,)|\u003cU64\", \"lab_r\": \"0a0734514066|(21196,)|\u003cU64\", \"lab_q_c\": \"13cff498220b|(11488,)|\u003cU64\", \"lab_r_c\": \"0a0734514066|(21196,)|\u003cU64\", \"H\": \"21a3775e630e|(5040,)|int64\", \"ref_rel\": \"a64c6c775b32|(20000,)|int64\", \"ref_orig\": \"a64c6c775b32|(20000,)|int64\", \"idx_s_rel\": \"b390a5524d5c|(1921,)|int64\", \"idx_t_rel\": \"e208164f9308|(1921,)|int64\", \"idx_s_orig\": \"b390a5524d5c|(1921,)|int64\", \"idx_t_orig\": \"e208164f9308|(1921,)|int64\", \"q_rel\": \"21a3775e630e|(5040,)|int64\", \"q_orig\": \"21a3775e630e|(5040,)|int64\", \"xy_q\": \"91737ef54aaf|(11488, 2)|float64\", \"S\": [\"B\", \"T/NK\", \"endothelial\", \"myeloid\", \"stromal\"], \"use_coarse\": false, \"n_H\": 5040, \"same_idx\": true, \"same_ref\": true, \"same_q\": true}\n"}
+,{"stream_name":"stdout","time":3638.808854388,"data":"[    128s] [tTMA2 Lymphoma (CosMx) | raw        ] Fs 831307027648|(11488, 50)|float32 | unequal orig-vs-rel: none | batch_v2 o=0.6033 r=0.6033 kbet o=0.2248 r=0.2248 ilisi o=0.3177 r=0.3177 gconn o=0.9953 r=0.9953 bras o=0.8755 r=0.8755 | xfer o=0.6177 r=0.6177 st_ari o=0.4975 r=0.4975 pas_dev o=0.0421 r=0.0421 | 56s+35s\n"}
+,{"stream_name":"stdout","time":3693.936993484,"data":"[    183s] [tTMA2 Lymphoma (CosMx) | center     ] Fs fce8aad88c4c|(11488, 50)|float32 | unequal orig-vs-rel: none | batch_v2 o=0.7883 r=0.7883 kbet o=0.5224 r=0.5224 ilisi o=0.7056 r=0.7056 gconn o=0.9949 r=0.9949 bras o=0.9303 r=0.9303 | xfer o=0.6644 r=0.6644 st_ari o=0.4867 r=0.4867 pas_dev o=0.0123 r=0.0123 | 16s+31s\n"}
+,{"stream_name":"stdout","time":3754.954611847,"data":"[    244s] [tTMA2 Lymphoma (CosMx) | CORAL      ] Fs a2910f4b8b23|(11488, 50)|float32 | unequal orig-vs-rel: none | batch_v2 o=0.8565 r=0.8565 kbet o=0.6697 r=0.6697 ilisi o=0.8255 r=0.8255 gconn o=0.984 r=0.984 bras o=0.947 r=0.947 | xfer o=0.7078 r=0.7078 st_ari o=0.3873 r=0.3873 pas_dev o=0.1214 r=0.1214 | 21s+32s\n"}
+,{"stream_name":"stdout","time":3810.993130254,"data":"[    300s] [tTMA2 Lymphoma (CosMx) | MNN-ref    ] Fs c1a6ffc96d03|(11488, 50)|float32 | unequal orig-vs-rel: none | batch_v2 o=0.7303 r=0.7303 kbet o=0.4028 r=0.4028 ilisi o=0.6141 r=0.6141 gconn o=0.9926 r=0.9926 bras o=0.9118 r=0.9118 | xfer o=0.6158 r=0.6158 st_ari o=0.4997 r=0.4997 pas_dev o=0.0444 r=0.0444 | 16s+31s\n"}
+,{"stream_name":"stdout","time":3871.267834518,"data":"[    361s] [tTMA2 Lymphoma (CosMx) | USHER      ] Fs 268b8a550e41|(11488, 50)|float32 | unequal orig-vs-rel: none | batch_v2 o=0.6745 r=0.6745 kbet o=0.3715 r=0.3715 ilisi o=0.4103 r=0.4103 gconn o=0.9851 r=0.9851 bras o=0.9313 r=0.9313 | xfer o=0.6921 r=0.6921 st_ari o=0.2258 r=0.2258 pas_dev o=0.2724 r=0.2724 | 19s+33s\n"}
+,{"stream_name":"stdout","time":3929.228936643,"data":"[    419s] [tTMA2 Lymphoma (CosMx) | FROST_1.0  ] Fs 66d7eea92d5f|(11488, 50)|float32 | unequal orig-vs-rel: none | batch_v2 o=0.8478 r=0.8478 kbet o=0.6378 r=0.6378 ilisi o=0.8177 r=0.8177 gconn o=0.9852 r=0.9852 bras o=0.9503 r=0.9503 | xfer o=0.7238 r=0.7238 st_ari o=0.3853 r=0.3853 pas_dev o=0.1339 r=0.1339 | 17s+33s\n"}
+,{"stream_name":"stdout","time":3988.132348463,"data":"[    477s] [tTMA2 Lymphoma (CosMx) | FROST_1.0.3] Fs 78ec7d3cb558|(11488, 50)|float32 | unequal orig-vs-rel: none | batch_v2 o=0.8477 r=0.8477 kbet o=0.6486 r=0.6486 ilisi o=0.8247 r=0.8247 gconn o=0.9754 r=0.9754 bras o=0.942 r=0.942 | xfer o=0.7301 r=0.7301 st_ari o=0.4004 r=0.4004 pas_dev o=0.1218 r=0.1218 | 17s+34s\n"}
+,{"stream_name":"stdout","time":4045.077237963,"data":"[    534s] [tTMA2 Lymphoma (CosMx) | FROST_1.0.5] Fs 9317743104ed|(11488, 50)|float32 | unequal orig-vs-rel: none | batch_v2 o=0.8701 r=0.8701 kbet o=0.7146 r=0.7146 ilisi o=0.8378 r=0.8378 gconn o=0.9755 r=0.9755 bras o=0.9526 r=0.9526 | xfer o=0.7308 r=0.7308 st_ari o=0.3972 r=0.3972 pas_dev o=0.119 r=0.119 | 17s+32s\n"}
+,{"stream_name":"stdout","time":4045.078299213,"data":"[    534s] done\n"}
+,{"stream_name":"stderr","time":4054.614828758,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":4054.614866559,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":4054.810595734,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":4054.810635222,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":4055.772988195,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":4055.896693684,"data":"[NbConvertApp] Writing 824018 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":4059.224524424,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":4059.977079035,"data":"[NbConvertApp] Writing 1172156 bytes to __results__.html\n"}
+]

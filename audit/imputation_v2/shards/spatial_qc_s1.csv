@@ -1,0 +1,5 @@
+pair_id,tissue,extent_x_um,extent_y_um,median_nearest_neighbor_um,nn1_median_um,expected_spacing,spacing_flag,flag_lt30_bins
+dlpfc151509/scgpt,dlpfc,6348.920863309352,6697.841726618704,100.0,100.0,Visium spots (~100 um),False,False
+dlpfc151672/scgpt,dlpfc,6134.143159959071,6118.815101134805,100.00000000000057,100.0,Visium spots (~100 um),False,False
+tmaovarian:cosmx/pca,cvtmaovarian,938.3600000000001,902.0000000000018,10.912741970539663,10.913,cell-resolution assay (5-20 um),False,True
+tmaprostate:cosmx/pca,cvtmaprostate,1118.4399999999996,3319.9599999999973,9.019977827023927,9.02,cell-resolution assay (5-20 um),False,False

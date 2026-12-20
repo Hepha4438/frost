@@ -1,0 +1,198 @@
+{
+ "pair": "tTMA2 Kidney (CosMx)",
+ "use_coarse": false,
+ "S": [
+  "T/NK",
+  "endothelial",
+  "epithelial",
+  "myeloid",
+  "stromal"
+ ],
+ "same_eval_idx": true,
+ "arms": {
+  "raw": {
+   "orig": {
+    "nmi": 0.3323,
+    "ari": 0.2218,
+    "clisi": 0.8021,
+    "asw": 0.5251,
+    "iso_labels": 0.5347,
+    "bio_v2": 0.4832,
+    "xfer": 0.6212
+   },
+   "rel": {
+    "nmi": 0.3323,
+    "ari": 0.2218,
+    "clisi": 0.8021,
+    "asw": 0.5251,
+    "iso_labels": 0.5347,
+    "bio_v2": 0.4832,
+    "xfer": 0.6212
+   },
+   "map": "cvt2kidney__cosmx_pca__raw.npy",
+   "sec_orig": 32,
+   "sec_rel": 11
+  },
+  "center": {
+   "orig": {
+    "nmi": 0.3097,
+    "ari": 0.2406,
+    "clisi": 0.8139,
+    "asw": 0.5262,
+    "iso_labels": 0.5358,
+    "bio_v2": 0.4852,
+    "xfer": 0.635
+   },
+   "rel": {
+    "nmi": 0.3097,
+    "ari": 0.2406,
+    "clisi": 0.8139,
+    "asw": 0.5262,
+    "iso_labels": 0.5358,
+    "bio_v2": 0.4852,
+    "xfer": 0.635
+   },
+   "map": "cvt2kidney__cosmx_pca__center.npy",
+   "sec_orig": 10,
+   "sec_rel": 10
+  },
+  "CORAL": {
+   "orig": {
+    "nmi": 0.404,
+    "ari": 0.3725,
+    "clisi": 0.8985,
+    "asw": 0.5343,
+    "iso_labels": 0.5473,
+    "bio_v2": 0.5513,
+    "xfer": 0.6691
+   },
+   "rel": {
+    "nmi": 0.404,
+    "ari": 0.3725,
+    "clisi": 0.8985,
+    "asw": 0.5343,
+    "iso_labels": 0.5473,
+    "bio_v2": 0.5513,
+    "xfer": 0.6691
+   },
+   "map": "cvt2kidney__cosmx_pca__CORAL.npy",
+   "sec_orig": 11,
+   "sec_rel": 22
+  },
+  "MNN-ref": {
+   "orig": {
+    "nmi": 0.3208,
+    "ari": 0.2391,
+    "clisi": 0.8118,
+    "asw": 0.526,
+    "iso_labels": 0.5358,
+    "bio_v2": 0.4867,
+    "xfer": 0.6366
+   },
+   "rel": {
+    "nmi": 0.3208,
+    "ari": 0.2391,
+    "clisi": 0.8118,
+    "asw": 0.526,
+    "iso_labels": 0.5358,
+    "bio_v2": 0.4867,
+    "xfer": 0.6366
+   },
+   "map": "cvt2kidney__cosmx_pca__MNN-ref.npy",
+   "sec_orig": 13,
+   "sec_rel": 15
+  },
+  "USHER": {
+   "orig": {
+    "nmi": 0.3482,
+    "ari": 0.3116,
+    "clisi": 0.8801,
+    "asw": 0.5228,
+    "iso_labels": 0.5342,
+    "bio_v2": 0.5194,
+    "xfer": 0.5889
+   },
+   "rel": {
+    "nmi": 0.3482,
+    "ari": 0.3116,
+    "clisi": 0.8801,
+    "asw": 0.5228,
+    "iso_labels": 0.5342,
+    "bio_v2": 0.5194,
+    "xfer": 0.5889
+   },
+   "map": "cvt2kidney__cosmx_pca__USHER_s0.npy",
+   "sec_orig": 15,
+   "sec_rel": 13
+  },
+  "FROST_1.0": {
+   "orig": {
+    "nmi": 0.4085,
+    "ari": 0.3774,
+    "clisi": 0.8997,
+    "asw": 0.535,
+    "iso_labels": 0.5481,
+    "bio_v2": 0.5537,
+    "xfer": 0.6721
+   },
+   "rel": {
+    "nmi": 0.4085,
+    "ari": 0.3774,
+    "clisi": 0.8997,
+    "asw": 0.535,
+    "iso_labels": 0.5481,
+    "bio_v2": 0.5537,
+    "xfer": 0.6721
+   },
+   "map": "cvt2kidney__cosmx_pca__FROST_1.0_s0.npy",
+   "sec_orig": 11,
+   "sec_rel": 12
+  },
+  "FROST_1.0.3": {
+   "orig": {
+    "nmi": 0.4227,
+    "ari": 0.3854,
+    "clisi": 0.9089,
+    "asw": 0.5376,
+    "iso_labels": 0.5508,
+    "bio_v2": 0.5611,
+    "xfer": 0.6832
+   },
+   "rel": {
+    "nmi": 0.4227,
+    "ari": 0.3854,
+    "clisi": 0.9089,
+    "asw": 0.5376,
+    "iso_labels": 0.5508,
+    "bio_v2": 0.5611,
+    "xfer": 0.6832
+   },
+   "map": "cvt2kidney__cosmx_pca__FROST_1.0.3_s0.npy",
+   "sec_orig": 14,
+   "sec_rel": 11
+  },
+  "FROST_1.0.5": {
+   "orig": {
+    "nmi": 0.4307,
+    "ari": 0.3901,
+    "clisi": 0.9112,
+    "asw": 0.537,
+    "iso_labels": 0.5506,
+    "bio_v2": 0.5639,
+    "xfer": 0.6891
+   },
+   "rel": {
+    "nmi": 0.4307,
+    "ari": 0.3901,
+    "clisi": 0.9112,
+    "asw": 0.537,
+    "iso_labels": 0.5506,
+    "bio_v2": 0.5639,
+    "xfer": 0.6891
+   },
+   "map": "cvt2kidney__cosmx_pca__FROST_1.0.5_s0.npy",
+   "sec_orig": 12,
+   "sec_rel": 14
+  }
+ }
+}

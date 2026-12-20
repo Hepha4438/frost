@@ -1,0 +1,87 @@
+{
+ "pair": "Heart hrtd8 (PCA)",
+ "n_q": 1500,
+ "n_H": 745,
+ "n_r": 1500,
+ "same_ref": true,
+ "arms": {
+  "raw": {
+   "orig": {
+    "nmi": 0.5427,
+    "ari": 0.5921,
+    "clisi": 0.996,
+    "asw": 0.5426,
+    "iso_labels": 0.5391,
+    "batch_v2": 0.5672,
+    "bio_v2": 0.6425,
+    "xfer_main": 0.4979,
+    "st_ari": 0.8414
+   },
+   "rel": {
+    "nmi": 0.5427,
+    "ari": 0.5921,
+    "clisi": 0.996,
+    "asw": 0.5426,
+    "iso_labels": 0.5391,
+    "batch_v2": 0.5672,
+    "bio_v2": 0.6425,
+    "xfer_main": 0.4979,
+    "st_ari": 0.8414
+   },
+   "unequal": [],
+   "same_eval_idx": true
+  },
+  "USHER": {
+   "orig": {
+    "nmi": 0.2479,
+    "ari": 0.1505,
+    "clisi": 0.9213,
+    "asw": 0.4912,
+    "iso_labels": 0.5102,
+    "batch_v2": 0.6126,
+    "bio_v2": 0.4642,
+    "xfer_main": 0.243,
+    "st_ari": 0.0994
+   },
+   "rel": {
+    "nmi": 0.2479,
+    "ari": 0.1505,
+    "clisi": 0.9213,
+    "asw": 0.4912,
+    "iso_labels": 0.5102,
+    "batch_v2": 0.6126,
+    "bio_v2": 0.4642,
+    "xfer_main": 0.243,
+    "st_ari": 0.0994
+   },
+   "unequal": [],
+   "same_eval_idx": true
+  },
+  "FROST_1.0.5": {
+   "orig": {
+    "nmi": 0.692,
+    "ari": 0.7692,
+    "clisi": 0.9904,
+    "asw": 0.5328,
+    "iso_labels": 0.5342,
+    "batch_v2": 0.8229,
+    "bio_v2": 0.7037,
+    "xfer_main": 0.4822,
+    "st_ari": 0.7701
+   },
+   "rel": {
+    "nmi": 0.692,
+    "ari": 0.7692,
+    "clisi": 0.9904,
+    "asw": 0.5328,
+    "iso_labels": 0.5342,
+    "batch_v2": 0.8229,
+    "bio_v2": 0.7037,
+    "xfer_main": 0.4822,
+    "st_ari": 0.7701
+   },
+   "unequal": [],
+   "same_eval_idx": true
+  }
+ }
+}

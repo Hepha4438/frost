@@ -1,0 +1,87 @@
+{
+ "pair": "NSCLC Lung13 (PCA)",
+ "n_q": 1500,
+ "n_H": 756,
+ "n_r": 1500,
+ "same_ref": true,
+ "arms": {
+  "raw": {
+   "orig": {
+    "nmi": 0.5324,
+    "ari": 0.4044,
+    "clisi": 0.9788,
+    "asw": 0.5123,
+    "iso_labels": 0.5282,
+    "batch_v2": 0.545,
+    "bio_v2": 0.5912,
+    "xfer_main": 0.6877,
+    "st_ari": 0.5986
+   },
+   "rel": {
+    "nmi": 0.5324,
+    "ari": 0.4044,
+    "clisi": 0.9788,
+    "asw": 0.5123,
+    "iso_labels": 0.5282,
+    "batch_v2": 0.545,
+    "bio_v2": 0.5912,
+    "xfer_main": 0.6877,
+    "st_ari": 0.5986
+   },
+   "unequal": [],
+   "same_eval_idx": true
+  },
+  "USHER": {
+   "orig": {
+    "nmi": 0.559,
+    "ari": 0.4374,
+    "clisi": 0.9861,
+    "asw": 0.4931,
+    "iso_labels": 0.5213,
+    "batch_v2": 0.7683,
+    "bio_v2": 0.5994,
+    "xfer_main": 0.645,
+    "st_ari": 0.6143
+   },
+   "rel": {
+    "nmi": 0.559,
+    "ari": 0.4374,
+    "clisi": 0.9861,
+    "asw": 0.4931,
+    "iso_labels": 0.5213,
+    "batch_v2": 0.7683,
+    "bio_v2": 0.5994,
+    "xfer_main": 0.645,
+    "st_ari": 0.6143
+   },
+   "unequal": [],
+   "same_eval_idx": true
+  },
+  "FROST_1.0.5": {
+   "orig": {
+    "nmi": 0.5287,
+    "ari": 0.4112,
+    "clisi": 0.9802,
+    "asw": 0.5062,
+    "iso_labels": 0.5356,
+    "batch_v2": 0.7922,
+    "bio_v2": 0.5924,
+    "xfer_main": 0.6576,
+    "st_ari": 0.5443
+   },
+   "rel": {
+    "nmi": 0.5287,
+    "ari": 0.4112,
+    "clisi": 0.9802,
+    "asw": 0.5062,
+    "iso_labels": 0.5356,
+    "batch_v2": 0.7922,
+    "bio_v2": 0.5924,
+    "xfer_main": 0.6576,
+    "st_ari": 0.5443
+   },
+   "unequal": [],
+   "same_eval_idx": true
+  }
+ }
+}

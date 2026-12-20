@@ -1,0 +1,198 @@
+{
+ "pair": "tTMA2 Lymphoma (CosMx)",
+ "use_coarse": false,
+ "S": [
+  "B",
+  "T/NK",
+  "endothelial",
+  "myeloid",
+  "stromal"
+ ],
+ "same_eval_idx": true,
+ "arms": {
+  "raw": {
+   "orig": {
+    "nmi": 0.2631,
+    "ari": 0.2682,
+    "clisi": 0.8718,
+    "asw": 0.514,
+    "iso_labels": 0.5298,
+    "bio_v2": 0.4894,
+    "xfer": 0.6177
+   },
+   "rel": {
+    "nmi": 0.2631,
+    "ari": 0.2682,
+    "clisi": 0.8718,
+    "asw": 0.514,
+    "iso_labels": 0.5298,
+    "bio_v2": 0.4894,
+    "xfer": 0.6177
+   },
+   "map": "cvt2nonhodgkinslymphoma__cosmx_pca__raw.npy",
+   "sec_orig": 32,
+   "sec_rel": 7
+  },
+  "center": {
+   "orig": {
+    "nmi": 0.266,
+    "ari": 0.2399,
+    "clisi": 0.8696,
+    "asw": 0.513,
+    "iso_labels": 0.531,
+    "bio_v2": 0.4839,
+    "xfer": 0.6644
+   },
+   "rel": {
+    "nmi": 0.266,
+    "ari": 0.2399,
+    "clisi": 0.8696,
+    "asw": 0.513,
+    "iso_labels": 0.531,
+    "bio_v2": 0.4839,
+    "xfer": 0.6644
+   },
+   "map": "cvt2nonhodgkinslymphoma__cosmx_pca__center.npy",
+   "sec_orig": 7,
+   "sec_rel": 7
+  },
+  "CORAL": {
+   "orig": {
+    "nmi": 0.3027,
+    "ari": 0.2288,
+    "clisi": 0.8916,
+    "asw": 0.5127,
+    "iso_labels": 0.5395,
+    "bio_v2": 0.4951,
+    "xfer": 0.7078
+   },
+   "rel": {
+    "nmi": 0.3027,
+    "ari": 0.2288,
+    "clisi": 0.8916,
+    "asw": 0.5127,
+    "iso_labels": 0.5395,
+    "bio_v2": 0.4951,
+    "xfer": 0.7078
+   },
+   "map": "cvt2nonhodgkinslymphoma__cosmx_pca__CORAL.npy",
+   "sec_orig": 9,
+   "sec_rel": 8
+  },
+  "MNN-ref": {
+   "orig": {
+    "nmi": 0.2712,
+    "ari": 0.2055,
+    "clisi": 0.8771,
+    "asw": 0.5156,
+    "iso_labels": 0.5314,
+    "bio_v2": 0.4802,
+    "xfer": 0.6158
+   },
+   "rel": {
+    "nmi": 0.2712,
+    "ari": 0.2055,
+    "clisi": 0.8771,
+    "asw": 0.5156,
+    "iso_labels": 0.5314,
+    "bio_v2": 0.4802,
+    "xfer": 0.6158
+   },
+   "map": "cvt2nonhodgkinslymphoma__cosmx_pca__MNN-ref.npy",
+   "sec_orig": 7,
+   "sec_rel": 6
+  },
+  "USHER": {
+   "orig": {
+    "nmi": 0.3774,
+    "ari": 0.3227,
+    "clisi": 0.892,
+    "asw": 0.5097,
+    "iso_labels": 0.5303,
+    "bio_v2": 0.5264,
+    "xfer": 0.6921
+   },
+   "rel": {
+    "nmi": 0.3774,
+    "ari": 0.3227,
+    "clisi": 0.892,
+    "asw": 0.5097,
+    "iso_labels": 0.5303,
+    "bio_v2": 0.5264,
+    "xfer": 0.6921
+   },
+   "map": "cvt2nonhodgkinslymphoma__cosmx_pca__USHER_s0.npy",
+   "sec_orig": 8,
+   "sec_rel": 15
+  },
+  "FROST_1.0": {
+   "orig": {
+    "nmi": 0.3129,
+    "ari": 0.2421,
+    "clisi": 0.8924,
+    "asw": 0.5127,
+    "iso_labels": 0.5397,
+    "bio_v2": 0.5,
+    "xfer": 0.7238
+   },
+   "rel": {
+    "nmi": 0.3129,
+    "ari": 0.2421,
+    "clisi": 0.8924,
+    "asw": 0.5127,
+    "iso_labels": 0.5397,
+    "bio_v2": 0.5,
+    "xfer": 0.7238
+   },
+   "map": "cvt2nonhodgkinslymphoma__cosmx_pca__FROST_1.0_s0.npy",
+   "sec_orig": 7,
+   "sec_rel": 9
+  },
+  "FROST_1.0.3": {
+   "orig": {
+    "nmi": 0.3278,
+    "ari": 0.2627,
+    "clisi": 0.9039,
+    "asw": 0.5144,
+    "iso_labels": 0.5426,
+    "bio_v2": 0.5103,
+    "xfer": 0.7302
+   },
+   "rel": {
+    "nmi": 0.3278,
+    "ari": 0.2627,
+    "clisi": 0.9039,
+    "asw": 0.5144,
+    "iso_labels": 0.5426,
+    "bio_v2": 0.5103,
+    "xfer": 0.7302
+   },
+   "map": "cvt2nonhodgkinslymphoma__cosmx_pca__FROST_1.0.3_s0.npy",
+   "sec_orig": 9,
+   "sec_rel": 7
+  },
+  "FROST_1.0.5": {
+   "orig": {
+    "nmi": 0.3923,
+    "ari": 0.3868,
+    "clisi": 0.9003,
+    "asw": 0.5138,
+    "iso_labels": 0.5414,
+    "bio_v2": 0.5469,
+    "xfer": 0.7308
+   },
+   "rel": {
+    "nmi": 0.3923,
+    "ari": 0.3868,
+    "clisi": 0.9003,
+    "asw": 0.5138,
+    "iso_labels": 0.5414,
+    "bio_v2": 0.5469,
+    "xfer": 0.7308
+   },
+   "map": "cvt2nonhodgkinslymphoma__cosmx_pca__FROST_1.0.5_s0.npy",
+   "sec_orig": 10,
+   "sec_rel": 7
+  }
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "pair": "COAD VisiumHD FFPE",
+ "ORIG_run04b": "26837a80",
+ "LITE": "/tmp/coad_sub/spatch_coad_lite",
+ "EMB_DIRS": {
+  "scgpt": "/tmp/coad_sub/coad/emb_scgpt",
+  "niche": "/kaggle/input/notebooks/hepha4438/03b-niche-emb/emb_niche"
+ },
+ "cmp": {
+  "q": {
+   "n_orig": 40383,
+   "n_rel": 40383,
+   "src": "lite",
+   "raw_equal": true,
+   "coarse_equal": true,
+   "md5_raw_orig": "5eba7f37e753",
+   "md5_raw_rel": "5eba7f37e753",
+   "md5_coarse_orig": "4c537ee2cddc",
+   "md5_coarse_rel": "4c537ee2cddc",
+   "coarse_classes_orig": [
+    "Endothelial",
+    "Epithelial",
+    "Lymphoid",
+    "Myeloid",
+    "Plasma",
+    "Stromal"
+   ],
+   "coarse_classes_rel": [
+    "Endothelial",
+    "Epithelial",
+    "Lymphoid",
+    "Myeloid",
+    "Plasma",
+    "Stromal"
+   ]
+  },
+  "r": {
+   "n_orig": 45121,
+   "n_rel": 45121,
+   "src": "lite",
+   "raw_equal": true,
+   "coarse_equal": true,
+   "md5_raw_orig": "48eb21f9512c",
+   "md5_raw_rel": "48eb21f9512c",
+   "md5_coarse_orig": "cf2104c77acb",
+   "md5_coarse_rel": "cf2104c77acb",
+   "coarse_classes_orig": [
+    "Endothelial",
+    "Epithelial",
+    "Lymphoid",
+    "Myeloid",
+    "Plasma",
+    "Stromal"
+   ],
+   "coarse_classes_rel": [
+    "Endothelial",
+    "Epithelial",
+    "Lymphoid",
+    "Myeloid",
+    "Plasma",
+    "Stromal"
+   ]
+  }
+ }
+}

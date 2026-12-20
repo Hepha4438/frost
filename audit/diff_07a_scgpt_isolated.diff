@@ -1,0 +1,221 @@
+--- /tmp/old_rel/frost/data_prep.py	2026-12-20 07:46:38
++++ frost/data_prep.py	2026-12-20 10:33:31
+@@ -1326,4 +1326,85 @@
+         os.remove(tmp_csv)
+         result[fi] = emb.astype(np.float32)
+     return result
++
++
++def compute_masked_scgpt_folds_isolated(
++    tissue: str,
++    query_assay: str,
++    target_assay: str,
++    model_dir: str,
++    out_dir: str,
++    folds_genes_upper: Sequence[Sequence[str]],
++    Xq: sp.csr_matrix,
++    obs_q: pd.DataFrame,
++    var_q: pd.DataFrame,
++    scgpt_repo_dir: str = "/kaggle/working/scGPT-spatial",
++    timeout_s: int = 100 * 60,
++) -> Dict[int, np.ndarray]:
++    """Masked-gene scGPT embeddings in a FRESH python process (as the original `scgpt_mask_worker.py` in an isolated venv).
++
++    07a1/07a4 hung (7 h, no error) right after the in-process scGPT passes (DataLoader forks + CUDA state in the USHER process).
++    Here the scGPT/CUDA state dies with the worker; if all fold caches already exist they are reused without any subprocess;
++    `timeout_s` turns a hang into one retry, then an error; the worker dumps all thread stacks every 15 min (faulthandler).
++    """
++    import pickle
++    import subprocess
++    import sys
+ 
++    n_folds = len(folds_genes_upper)
++    fps = [os.path.join(out_dir, f"{tissue}_{query_assay}_fs_scgpt_fold{fi}.npy") for fi in range(n_folds)]
++    os.makedirs(out_dir, exist_ok=True)
++    # Reuse fold caches of an earlier (stopped) run of the same shard attached as kernel source (verified bit-equal to the original worker output).
++    import glob
++    import shutil
++    for fi, fp in enumerate(fps):
++        if not os.path.exists(fp):
++            prior = sorted(glob.glob(f"/kaggle/input/**/masked_scgpt_cache/{os.path.basename(fp)}", recursive=True))
++            if prior and len(np.load(prior[0], mmap_mode="r")) == len(obs_q):
++                shutil.copy(prior[0], fp)
++                print(f"[scGPT-masked] reused prior cache {prior[0]}", flush=True)
++    if not all(os.path.exists(fp) and len(np.load(fp, mmap_mode="r")) == len(obs_q) for fp in fps):
++        job = os.path.join(out_dir, f"_job_{tissue}_{query_assay}_{os.getpid()}.pkl")
++        with open(job, "wb") as f:
++            pickle.dump({"tissue": tissue, "query_assay": query_assay, "target_assay": target_assay, "model_dir": model_dir,
++                         "out_dir": out_dir, "folds": [list(g) for g in folds_genes_upper], "Xq": sp.csr_matrix(Xq),
++                         "obs_q": obs_q, "var_q": var_q, "scgpt_repo_dir": scgpt_repo_dir}, f, protocol=4)
++        pkg_parent = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
++        env = dict(os.environ, MPLBACKEND="Agg", PYTHONUNBUFFERED="1", PYTHONPATH=pkg_parent + os.pathsep + os.environ.get("PYTHONPATH", ""))
++        print(f"[scGPT-masked] {tissue}:{query_assay} {n_folds} folds in isolated process (timeout {timeout_s}s)", flush=True)
++        import collections
++        import threading
++        cmd = [sys.executable, "-m", "frost.scgpt_worker", job]
++        for attempt in (1, 2):   # one retry after a timeout OR a non-zero exit (negative = killed by signal); folds already on disk are reused
++            tail = collections.deque(maxlen=60)
++            proc = subprocess.Popen(cmd, env=env, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True, bufsize=1, errors="replace")
++
++            def _pump(p=proc, t=tail):
++                for line in p.stdout:
++                    t.append(line.rstrip("\n"))
++                    print(line, end="", flush=True)
++
++            th = threading.Thread(target=_pump, daemon=True)
++            th.start()
++            reason = None
++            try:
++                rc = proc.wait(timeout=timeout_s)
++            except subprocess.TimeoutExpired:
++                proc.kill()
++                proc.wait()
++                rc, reason = None, f"timed out after {timeout_s}s"
++            th.join(timeout=30)
++            if rc == 0:
++                break
++            if reason is None:
++                reason = f"exit code {rc}" + (f" (killed by signal {-rc})" if rc < 0 else "")
++            done = [fi for fi, fp in enumerate(fps) if os.path.exists(fp)]
++            print(f"[scGPT-masked] {tissue}:{query_assay} worker failed: {reason} (attempt {attempt}/2); folds on disk: {done}; last worker output:\n  "
++                  + "\n  ".join(list(tail)[-25:]), flush=True)
++            if attempt == 2:
++                if rc is None:
++                    raise subprocess.TimeoutExpired(cmd, timeout_s)
++                raise subprocess.CalledProcessError(rc, cmd, output="\n".join(tail))
++            print(f"[scGPT-masked] {tissue}:{query_assay} retrying once, reusing folds {done}", flush=True)
++        os.remove(job)
++    return {fi: np.load(fp).astype(np.float32) for fi, fp in enumerate(fps)}
+--- /tmp/old_rel/frost/downstream_imputation.py	2026-12-20 07:46:38
++++ frost/downstream_imputation.py	2026-12-20 08:04:32
+@@ -8,6 +8,7 @@
+ 
+ import json
+ import os
++import time
+ from typing import Any, Dict, List, Optional, Sequence, Tuple
+ 
+ import numpy as np
+@@ -553,6 +554,7 @@
+     r_max_um = 200.0 if (tissue.lower() == "dlpfc" or tissue.lower().startswith("cvhrt")) else 100.0
+ 
+     # Precompute 15-NN niche matrices once on full tissue H5AD if supplied, else lite
++    print(f"[{pair_id}] precomputing niche matrices ...", flush=True)
+     if full_q is not None and full_r is not None:
+         nx_all, ns_all = precompute_niche_shared_from_arrays(
+             full_q[0], full_q[1].index, full_q[2], full_q[3],
+@@ -574,7 +576,9 @@
+     gate_cache: Dict[tuple, Dict[str, Any]] = {}
+     n_bins_200 = None
+ 
++    _t_cv = time.time()
+     for fi, fold_idx in enumerate(folds_sel):
++        print(f"[{pair_id}] fold {fi}: PCA on kept genes ({time.time() - _t_cv:.0f}s)", flush=True)
+         keep_mask = np.ones(len(G_arr), dtype=bool)
+         keep_mask[fold_idx] = False
+         ix_keep = ix_all[keep_mask]
+@@ -633,10 +637,12 @@
+             _score_method("pca_shared_knn", align_center(Fs_pca, Fx_pca, T_idx), Fr_use=Fx_pca[ref_idx], mu_use=Fx_pca.mean(0))
+ 
+         if "usher" in want and usher_seeds_t:
++            print(f"[{pair_id}] fold {fi}: LR auxiliary labels ({time.time() - _t_cv:.0f}s)", flush=True)
+             P_lr = maux_lr_masked(Xs_cap, Xr_raw, ix_keep, is_keep, lab_ref, classes)
+             lab_lr = classes[P_lr.argmax(1)]
+             tgt_usher = sample_stratified_target_with_floor(lab_lr[T_idx], lab_ref, floor=200, n_tgt=20000, seed=1)
+             for sd in usher_seeds_t:
++                print(f"[{pair_id}] fold {fi}: USHER seed {sd} start ({time.time() - _t_cv:.0f}s)", flush=True)
+                 F_u, _ = run_upstream_usher(
+                     Fs_rep, T_idx, P_lr, Fx_rep, tgt_usher, lab_ref, classes,
+                     seed=sd, upstream_base_dir=upstream_usher_dir, device=device,
+@@ -646,6 +652,7 @@
+                 del F_u
+ 
+         if "frost" in want or "frost_em" in want:
++            print(f"[{pair_id}] fold {fi}: FROST aux labels + niche PCA ({time.time() - _t_cv:.0f}s)", flush=True)
+             P_def, lab_def = compute_auxiliary_celltype_probs(Fs_rep, Fx_rep, T_idx, lab_ref, classes, k=15)
+             tgt_frost = sample_stratified_target_with_floor(lab_def[T_idx], lab_ref, floor=200, n_tgt=20000, seed=1)
+             niche_s, niche_x = niche_pca_from_cache(nx_all, ns_all, keep_mask, n_hvg=2000, n_pcs=50, seed=0)
+--- /dev/null	2026-12-20 10:34:27
++++ frost/scgpt_worker.py	2026-12-20 09:55:42
+@@ -0,0 +1,81 @@
++"""Isolated worker for masked-gene scGPT-spatial embeddings (see data_prep.compute_masked_scgpt_folds_isolated)."""
++import faulthandler
++import os
++import pickle
++import sys
++import time
++
++faulthandler.dump_traceback_later(int(os.environ.get("SCGPT_FH_S", "900")), repeat=True, file=sys.stderr)   # a hang prints every thread's stack every 15 min
++
++def emulate_dataloader_workers_inprocess():
++    """Make scGPT-spatial's `DataLoader(num_workers=N, pin_memory=True)` run in the main process (no fork, no pin thread) WITHOUT changing values.
++
++    The 07a1 worker hung (35 min, until timeout) while the multi-worker DataLoader shut down after the last batch of a fold. scGPT's
++    DataCollator(sampling=True) draws `torch.randperm` for cells with > max_length genes, so the batch values depend on which RNG stream
++    collates each batch: with N workers, `_BaseDataLoaderIter` draws base_seed = torch.empty((), int64).random_() from the main RNG and
++    worker w is seeded with base_seed + w, batch i being collated by worker i % N. Here one generator state per worker is seeded the same way
++    and swapped in around every collate call, so the result is bit-identical to the N-worker run (verified in audit/test_scgpt_dataloader_equiv.py).
++    Must run BEFORE scgpt_spatial.tasks.cell_emb is imported (it binds `DataLoader` at import time)."""
++    import torch
++    import torch.utils.data as tud
++
++    _Base = tud.DataLoader
++
++    class _InProcessLoader(_Base):
++        def __init__(self, dataset, *args, **kwargs):
++            self._emul_nw = int(kwargs.get("num_workers", 0) or 0)
++            kwargs["num_workers"] = 0
++            kwargs["pin_memory"] = False
++            kwargs.pop("prefetch_factor", None)
++            kwargs.pop("persistent_workers", None)
++            super().__init__(dataset, *args, **kwargs)
++            self._emul_collate = self.collate_fn
++
++        def __iter__(self):
++            nw = self._emul_nw
++            if nw <= 0:
++                return super().__iter__()
++            base_seed = torch.empty((), dtype=torch.int64).random_().item()   # same draw as the multi-worker iterator makes
++            states = []
++            for w in range(nw):
++                g = torch.Generator()
++                g.manual_seed(base_seed + w)
++                states.append(g.get_state())
++            counter = [0]
++            inner = self._emul_collate
++
++            def collate(batch):
++                w = counter[0] % nw
++                counter[0] += 1
++                cur = torch.get_rng_state()
++                torch.set_rng_state(states[w])
++                try:
++                    return inner(batch)
++                finally:
++                    states[w] = torch.get_rng_state()
++                    torch.set_rng_state(cur)
++
++            self.collate_fn = collate
++            try:
++                yield from super().__iter__()
++            finally:
++                self.collate_fn = inner
++
++    tud.DataLoader = _InProcessLoader
++
++
++if __name__ == "__main__":
++    emulate_dataloader_workers_inprocess()
++    job = pickle.load(open(sys.argv[1], "rb"))
++    # Kaggle's notebook log showed no stack dump from the 07a1 hang, so also write the periodic dumps to a file in out_dir (kept in the kernel output)
++    _stack_fh = open(os.path.join(job["out_dir"], "_scgpt_worker_stacks.txt"), "a")
++    faulthandler.dump_traceback_later(int(os.environ.get("SCGPT_FH_S", "900")), repeat=True, file=_stack_fh)
++    from frost.data_prep import compute_masked_scgpt_folds
++
++    t0 = time.time()
++    res = compute_masked_scgpt_folds(
++        job["tissue"], job["query_assay"], job["target_assay"], model_dir=job["model_dir"], out_dir=job["out_dir"],
++        scgpt_repo_dir=job["scgpt_repo_dir"], folds_genes_upper=job["folds"],
++        Xq_override=job["Xq"], obs_q_override=job["obs_q"], var_q_override=job["var_q"],
++    )
++    print(f"[scgpt_worker] {len(res)} folds done in {time.time() - t0:.0f}s", flush=True)

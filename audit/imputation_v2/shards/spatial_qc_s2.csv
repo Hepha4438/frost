@@ -1,0 +1,5 @@
+pair_id,tissue,extent_x_um,extent_y_um,median_nearest_neighbor_um,nn1_median_um,expected_spacing,spacing_flag,flag_lt30_bins
+lung13/pca,nsclc,3787.680000000006,3279.060000000003,8.669948096730366,8.67,cell-resolution assay (5-20 um),False,False
+hrtah1:q/pca,cvhrtah1,27768.74345761283,6532.300884955753,100.0,100.0,Visium spots (~100 um),False,False
+hrtav14:q/pca,cvhrtav14,17746.666666666668,6460.606060606061,100.0,100.0,Visium spots (~100 um),False,False
+hrtd8:q/pca,cvhrtd8,25224.67413864674,6371.689497716895,100.0,100.0,Visium spots (~100 um),False,False

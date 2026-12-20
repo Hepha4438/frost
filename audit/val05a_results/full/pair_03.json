@@ -1,0 +1,203 @@
+{
+ "pair": "NSCLC Lung13 (PCA)",
+ "use_coarse": false,
+ "S": [
+  "B-cell",
+  "NK/T cell",
+  "endothelial",
+  "epithelial",
+  "fibroblast",
+  "mast",
+  "myeloid",
+  "neutrophil",
+  "plasmablast",
+  "tumor"
+ ],
+ "same_eval_idx": true,
+ "arms": {
+  "raw": {
+   "orig": {
+    "nmi": 0.5939,
+    "ari": 0.5022,
+    "clisi": 0.9914,
+    "asw": 0.54,
+    "iso_labels": 0.5377,
+    "bio_v2": 0.633,
+    "xfer": 0.6915
+   },
+   "rel": {
+    "nmi": 0.5939,
+    "ari": 0.5022,
+    "clisi": 0.9914,
+    "asw": 0.54,
+    "iso_labels": 0.5377,
+    "bio_v2": 0.633,
+    "xfer": 0.6915
+   },
+   "map": "nsclc__lung13_pca__raw.npy",
+   "sec_orig": 67,
+   "sec_rel": 45
+  },
+  "center": {
+   "orig": {
+    "nmi": 0.5793,
+    "ari": 0.5083,
+    "clisi": 0.9924,
+    "asw": 0.5383,
+    "iso_labels": 0.5364,
+    "bio_v2": 0.6309,
+    "xfer": 0.7126
+   },
+   "rel": {
+    "nmi": 0.5793,
+    "ari": 0.5083,
+    "clisi": 0.9924,
+    "asw": 0.5383,
+    "iso_labels": 0.5364,
+    "bio_v2": 0.6309,
+    "xfer": 0.7126
+   },
+   "map": "nsclc__lung13_pca__center.npy",
+   "sec_orig": 38,
+   "sec_rel": 37
+  },
+  "CORAL": {
+   "orig": {
+    "nmi": 0.5214,
+    "ari": 0.4205,
+    "clisi": 0.9782,
+    "asw": 0.5242,
+    "iso_labels": 0.5288,
+    "bio_v2": 0.5946,
+    "xfer": 0.6251
+   },
+   "rel": {
+    "nmi": 0.5214,
+    "ari": 0.4205,
+    "clisi": 0.9782,
+    "asw": 0.5242,
+    "iso_labels": 0.5288,
+    "bio_v2": 0.5946,
+    "xfer": 0.6251
+   },
+   "map": "nsclc__lung13_pca__CORAL.npy",
+   "sec_orig": 44,
+   "sec_rel": 39
+  },
+  "MNN-ref": {
+   "orig": {
+    "nmi": 0.6002,
+    "ari": 0.5256,
+    "clisi": 0.9922,
+    "asw": 0.54,
+    "iso_labels": 0.538,
+    "bio_v2": 0.6392,
+    "xfer": 0.7119
+   },
+   "rel": {
+    "nmi": 0.6002,
+    "ari": 0.5256,
+    "clisi": 0.9922,
+    "asw": 0.54,
+    "iso_labels": 0.538,
+    "bio_v2": 0.6392,
+    "xfer": 0.7119
+   },
+   "map": "nsclc__lung13_pca__MNN-ref.npy",
+   "sec_orig": 39,
+   "sec_rel": 48
+  },
+  "USHER": {
+   "orig": {
+    "nmi": 0.6034,
+    "ari": 0.5401,
+    "clisi": 0.9922,
+    "asw": 0.5392,
+    "iso_labels": 0.5352,
+    "bio_v2": 0.642,
+    "xfer": 0.6726
+   },
+   "rel": {
+    "nmi": 0.6034,
+    "ari": 0.5401,
+    "clisi": 0.9922,
+    "asw": 0.5392,
+    "iso_labels": 0.5352,
+    "bio_v2": 0.642,
+    "xfer": 0.6726
+   },
+   "map": "nsclc__lung13_pca__USHER_s0.npy",
+   "sec_orig": 48,
+   "sec_rel": 44
+  },
+  "FROST_1.0": {
+   "orig": {
+    "nmi": 0.5752,
+    "ari": 0.4933,
+    "clisi": 0.9862,
+    "asw": 0.5307,
+    "iso_labels": 0.533,
+    "bio_v2": 0.6237,
+    "xfer": 0.6825
+   },
+   "rel": {
+    "nmi": 0.5752,
+    "ari": 0.4933,
+    "clisi": 0.9862,
+    "asw": 0.5307,
+    "iso_labels": 0.533,
+    "bio_v2": 0.6237,
+    "xfer": 0.6825
+   },
+   "map": "nsclc__lung13_pca__FROST_1.0_s0.npy",
+   "sec_orig": 43,
+   "sec_rel": 41
+  },
+  "FROST_1.0.3": {
+   "orig": {
+    "nmi": 0.5685,
+    "ari": 0.4867,
+    "clisi": 0.9851,
+    "asw": 0.532,
+    "iso_labels": 0.5327,
+    "bio_v2": 0.621,
+    "xfer": 0.6951
+   },
+   "rel": {
+    "nmi": 0.5685,
+    "ari": 0.4867,
+    "clisi": 0.9851,
+    "asw": 0.532,
+    "iso_labels": 0.5327,
+    "bio_v2": 0.621,
+    "xfer": 0.6951
+   },
+   "map": "nsclc__lung13_pca__FROST_1.0.3_s0.npy",
+   "sec_orig": 38,
+   "sec_rel": 43
+  },
+  "FROST_1.0.5": {
+   "orig": {
+    "nmi": 0.6104,
+    "ari": 0.5934,
+    "clisi": 0.9901,
+    "asw": 0.5353,
+    "iso_labels": 0.5364,
+    "bio_v2": 0.6531,
+    "xfer": 0.6951
+   },
+   "rel": {
+    "nmi": 0.6104,
+    "ari": 0.5934,
+    "clisi": 0.9901,
+    "asw": 0.5353,
+    "iso_labels": 0.5364,
+    "bio_v2": 0.6531,
+    "xfer": 0.6951
+   },
+   "map": "nsclc__lung13_pca__FROST_1.0.5_s0.npy",
+   "sec_orig": 38,
+   "sec_rel": 49
+  }
+ }
+}

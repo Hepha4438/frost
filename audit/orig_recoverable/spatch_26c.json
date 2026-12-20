@@ -1,0 +1,74 @@
+{
+  "xenium5k": [
+    "CD4T",
+    "CD8T",
+    "Endothelial",
+    "Epithelial",
+    "Fibroblast",
+    "Macrophage",
+    "Monocyte",
+    "NK",
+    "Neutrophil",
+    "Plasma",
+    "SMC"
+  ],
+  "cosmx6k": [
+    "Endothelial",
+    "Epithelial",
+    "Fibroblast",
+    "Macrophage",
+    "Plasma",
+    "SMC"
+  ],
+  "visiumhd_ffpe": [
+    "Endothelial",
+    "Epithelial",
+    "Fibroblast",
+    "Macrophage",
+    "Plasma",
+    "SMC"
+  ],
+  "stereoseq": [
+    "Epithelial",
+    "Fibroblast"
+  ],
+  "visiumhd_ff": [
+    "Epithelial",
+    "Fibroblast"
+  ],
+  "scrna": [
+    "CD4T",
+    "CD8T",
+    "Epithelial",
+    "Fibroblast",
+    "Macrophage",
+    "Monocyte",
+    "NK",
+    "Neutrophil",
+    "Plasma",
+    "SMC"
+  ],
+  "_coarse_map": {
+    "Epithelial": "Epithelial",
+    "Fibroblast": "Stromal",
+    "SMC": "Stromal",
+    "Endothelial": "Endothelial",
+    "Plasma": "Plasma",
+    "B": "Lymphoid",
+    "CD4T": "Lymphoid",
+    "CD8T": "Lymphoid",
+    "Tprolif": "Lymphoid",
+    "Macrophage": "Myeloid",
+    "Monocyte": "Myeloid",
+    "Neutrophil": "Myeloid",
+    "Mast": "Myeloid",
+    "cDC2": "Myeloid",
+    "mregDC": "Myeloid",
+    "pDC": "Myeloid",
+    "NK": "Lymphoid",
+    "DC": "Myeloid",
+    "Hepatocyte": "Epithelial",
+    "Kupffer": "Myeloid"
+  },
+  "_tau": 0.5
+}

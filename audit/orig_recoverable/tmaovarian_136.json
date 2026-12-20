@@ -1,0 +1,16 @@
+{
+ "xenium": [
+  "T/NK",
+  "endothelial",
+  "epithelial",
+  "myeloid",
+  "stromal"
+ ],
+ "cosmx": [
+  "T/NK",
+  "epithelial",
+  "myeloid",
+  "stromal"
+ ],
+ "_ghi_chu": "TMA Ovarian (vong 136): lop >= 50 diem hq trong lite"
+}

@@ -1,0 +1,21 @@
+{
+ "tag": "b",
+ "versions": {
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "scikit-learn": "1.9.1",
+  "pandas": "3.1.2"
+ },
+ "n_ref": 50000,
+ "n_q": 6282,
+ "n_shared": 32383,
+ "md5": {
+  "Xj_data": "1060b185c280",
+  "Y_data": "e775714a6bd1",
+  "hvg": "a67037ad5b70",
+  "Z": "42c9f6e908a1",
+  "Fx": "0a25ab8314d2",
+  "F_qry": "908908eefc5f"
+ },
+ "sec": 28
+}

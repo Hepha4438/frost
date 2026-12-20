@@ -1,0 +1,65 @@
+{
+ "pair": "nTMA Prostate (CosMx)",
+ "ORIG_run04b": "aacdbd78",
+ "LITE": "/tmp/o01c/scen1_cvtmaprostate_lite",
+ "EMB_DIRS": {
+  "scgpt": "",
+  "niche": "/kaggle/input/notebooks/hepha4438/03b-niche-emb/emb_niche"
+ },
+ "cmp": {
+  "q": {
+   "n_orig": 6759,
+   "n_rel": 6759,
+   "src": "lite",
+   "raw_equal": true,
+   "coarse_equal": true,
+   "md5_raw_orig": "3e9203658020",
+   "md5_raw_rel": "3e9203658020",
+   "md5_coarse_orig": "3e9203658020",
+   "md5_coarse_rel": "3e9203658020",
+   "coarse_classes_orig": [
+    "B",
+    "T/NK",
+    "endothelial",
+    "epithelial",
+    "myeloid",
+    "stromal"
+   ],
+   "coarse_classes_rel": [
+    "B",
+    "T/NK",
+    "endothelial",
+    "epithelial",
+    "myeloid",
+    "stromal"
+   ]
+  },
+  "r": {
+   "n_orig": 13023,
+   "n_rel": 13023,
+   "src": "lite",
+   "raw_equal": true,
+   "coarse_equal": true,
+   "md5_raw_orig": "8f639b7c5782",
+   "md5_raw_rel": "8f639b7c5782",
+   "md5_coarse_orig": "8f639b7c5782",
+   "md5_coarse_rel": "8f639b7c5782",
+   "coarse_classes_orig": [
+    "B",
+    "T/NK",
+    "endothelial",
+    "epithelial",
+    "myeloid",
+    "stromal"
+   ],
+   "coarse_classes_rel": [
+    "B",
+    "T/NK",
+    "endothelial",
+    "epithelial",
+    "myeloid",
+    "stromal"
+   ]
+  }
+ }
+}

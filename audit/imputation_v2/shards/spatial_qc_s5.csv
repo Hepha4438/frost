@@ -1,0 +1,4 @@
+pair_id,tissue,extent_x_um,extent_y_um,median_nearest_neighbor_um,nn1_median_um,expected_spacing,spacing_flag,flag_lt30_bins
+ov:visiumhd_ffpe/scgpt,ov,6707.542432210446,6628.258468531817,15.99644879525497,15.996,cell-resolution assay (5-20 um),False,False
+ov:stereoseq/scgpt,ov,8663.5,9661.5,17.356554957709783,17.357,cell-resolution assay (5-20 um),False,False
+hcc:cosmx6k/pca,hcc,7514.070826904806,9096.005796646914,16.892515504991092,16.893,cell-resolution assay (5-20 um),False,False

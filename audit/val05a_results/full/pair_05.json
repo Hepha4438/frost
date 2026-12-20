@@ -1,0 +1,199 @@
+{
+ "pair": "Heart hrtav14 (PCA)",
+ "use_coarse": false,
+ "S": [
+  "adipocyte",
+  "fibroblast of cardiac tissue",
+  "glial cell",
+  "regular atrial cardiac myocyte",
+  "smooth muscle cell of the pulmonary artery",
+  "vein endothelial cell"
+ ],
+ "same_eval_idx": true,
+ "arms": {
+  "raw": {
+   "orig": {
+    "nmi": 0.2924,
+    "ari": 0.1322,
+    "clisi": 0.9104,
+    "asw": 0.5127,
+    "iso_labels": 0.5359,
+    "bio_v2": 0.4767,
+    "xfer": 0.6341
+   },
+   "rel": {
+    "nmi": 0.2924,
+    "ari": 0.1322,
+    "clisi": 0.9104,
+    "asw": 0.5127,
+    "iso_labels": 0.5359,
+    "bio_v2": 0.4767,
+    "xfer": 0.6341
+   },
+   "map": "cvhrtav14__q_pca__raw.npy",
+   "sec_orig": 26,
+   "sec_rel": 8
+  },
+  "center": {
+   "orig": {
+    "nmi": 0.3059,
+    "ari": 0.1537,
+    "clisi": 0.9337,
+    "asw": 0.5195,
+    "iso_labels": 0.5395,
+    "bio_v2": 0.4905,
+    "xfer": 0.5443
+   },
+   "rel": {
+    "nmi": 0.3059,
+    "ari": 0.1537,
+    "clisi": 0.9337,
+    "asw": 0.5195,
+    "iso_labels": 0.5395,
+    "bio_v2": 0.4905,
+    "xfer": 0.5443
+   },
+   "map": "cvhrtav14__q_pca__center.npy",
+   "sec_orig": 8,
+   "sec_rel": 8
+  },
+  "CORAL": {
+   "orig": {
+    "nmi": 0.2529,
+    "ari": 0.113,
+    "clisi": 0.9019,
+    "asw": 0.5073,
+    "iso_labels": 0.5248,
+    "bio_v2": 0.46,
+    "xfer": 0.3145
+   },
+   "rel": {
+    "nmi": 0.2529,
+    "ari": 0.113,
+    "clisi": 0.9019,
+    "asw": 0.5073,
+    "iso_labels": 0.5248,
+    "bio_v2": 0.46,
+    "xfer": 0.3145
+   },
+   "map": "cvhrtav14__q_pca__CORAL.npy",
+   "sec_orig": 10,
+   "sec_rel": 12
+  },
+  "MNN-ref": {
+   "orig": {
+    "nmi": 0.3262,
+    "ari": 0.1966,
+    "clisi": 0.9066,
+    "asw": 0.5128,
+    "iso_labels": 0.5376,
+    "bio_v2": 0.496,
+    "xfer": 0.6457
+   },
+   "rel": {
+    "nmi": 0.3262,
+    "ari": 0.1966,
+    "clisi": 0.9066,
+    "asw": 0.5128,
+    "iso_labels": 0.5376,
+    "bio_v2": 0.496,
+    "xfer": 0.6457
+   },
+   "map": "cvhrtav14__q_pca__MNN-ref.npy",
+   "sec_orig": 9,
+   "sec_rel": 8
+  },
+  "USHER": {
+   "orig": {
+    "nmi": 0.2439,
+    "ari": 0.1102,
+    "clisi": 0.8665,
+    "asw": 0.505,
+    "iso_labels": 0.5258,
+    "bio_v2": 0.4503,
+    "xfer": 0.4581
+   },
+   "rel": {
+    "nmi": 0.2439,
+    "ari": 0.1102,
+    "clisi": 0.8665,
+    "asw": 0.505,
+    "iso_labels": 0.5258,
+    "bio_v2": 0.4503,
+    "xfer": 0.4581
+   },
+   "map": "cvhrtav14__q_pca__USHER_s0.npy",
+   "sec_orig": 9,
+   "sec_rel": 10
+  },
+  "FROST_1.0": {
+   "orig": {
+    "nmi": 0.2799,
+    "ari": 0.1589,
+    "clisi": 0.9058,
+    "asw": 0.5109,
+    "iso_labels": 0.5276,
+    "bio_v2": 0.4766,
+    "xfer": 0.3303
+   },
+   "rel": {
+    "nmi": 0.2799,
+    "ari": 0.1589,
+    "clisi": 0.9058,
+    "asw": 0.5109,
+    "iso_labels": 0.5276,
+    "bio_v2": 0.4766,
+    "xfer": 0.3303
+   },
+   "map": "cvhrtav14__q_pca__FROST_1.0_s0.npy",
+   "sec_orig": 12,
+   "sec_rel": 12
+  },
+  "FROST_1.0.3": {
+   "orig": {
+    "nmi": 0.3062,
+    "ari": 0.2631,
+    "clisi": 0.9157,
+    "asw": 0.5137,
+    "iso_labels": 0.5301,
+    "bio_v2": 0.5058,
+    "xfer": 0.3587
+   },
+   "rel": {
+    "nmi": 0.3062,
+    "ari": 0.2631,
+    "clisi": 0.9157,
+    "asw": 0.5137,
+    "iso_labels": 0.5301,
+    "bio_v2": 0.5058,
+    "xfer": 0.3587
+   },
+   "map": "cvhrtav14__q_pca__FROST_1.0.3_s0.npy",
+   "sec_orig": 10,
+   "sec_rel": 10
+  },
+  "FROST_1.0.5": {
+   "orig": {
+    "nmi": 0.3196,
+    "ari": 0.2584,
+    "clisi": 0.924,
+    "asw": 0.5128,
+    "iso_labels": 0.5321,
+    "bio_v2": 0.5094,
+    "xfer": 0.3878
+   },
+   "rel": {
+    "nmi": 0.3196,
+    "ari": 0.2584,
+    "clisi": 0.924,
+    "asw": 0.5128,
+    "iso_labels": 0.5321,
+    "bio_v2": 0.5094,
+    "xfer": 0.3878
+   },
+   "map": "cvhrtav14__q_pca__FROST_1.0.5_s0.npy",
+   "sec_orig": 12,
+   "sec_rel": 9
+  }
+ }
+}

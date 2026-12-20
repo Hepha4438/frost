@@ -1,0 +1,70 @@
+{
+ "pair_idx": 5,
+ "pair": "Heart hrtav14 (PCA)",
+ "versions": {
+  "scib-metrics": "0.6.2",
+  "pynndescent": "0.6.0",
+  "igraph": "1.0.0",
+  "numba": "0.67.0",
+  "numpy": "1.26.4",
+  "scipy": "1.15.3",
+  "scikit-learn": "1.7.2",
+  "torch": "2.13.0"
+ },
+ "inputs": {
+  "Fx": "cb25af7a8c2f|(50000, 50)|float32",
+  "lab_q": "40644e8f85dc|(6282,)|<U64",
+  "lab_r": "e7bfc2ba5834|(50000,)|<U64",
+  "lab_q_c": "215864d0b941|(6282,)|<U64",
+  "lab_r_c": "6fa75ea94fe3|(50000,)|<U64",
+  "H": "e3046fa16a2d|(3129,)|int64",
+  "ref_rel": "5478264e11d8|(20000,)|int64",
+  "ref_orig": "5478264e11d8|(20000,)|int64",
+  "idx_s_rel": "ad8cd6ba7c3b|(2351,)|int64",
+  "idx_t_rel": "ae57954d4570|(2351,)|int64",
+  "idx_s_orig": "ad8cd6ba7c3b|(2351,)|int64",
+  "idx_t_orig": "ae57954d4570|(2351,)|int64",
+  "q_rel": "e3046fa16a2d|(3129,)|int64",
+  "q_orig": "e3046fa16a2d|(3129,)|int64",
+  "xy_q": "4df4a42ed558|(6282, 2)|float64",
+  "S": [
+   "adipocyte",
+   "fibroblast of cardiac tissue",
+   "glial cell",
+   "regular atrial cardiac myocyte",
+   "smooth muscle cell of the pulmonary artery",
+   "vein endothelial cell"
+  ],
+  "use_coarse": false,
+  "n_H": 3129,
+  "same_idx": true,
+  "same_ref": true,
+  "same_q": true
+ },
+ "arms": {
+  "raw": {
+   "Fs": "399b934caf11|(6282, 50)|float32"
+  },
+  "center": {
+   "Fs": "e0b994ef6cda|(6282, 50)|float32"
+  },
+  "CORAL": {
+   "Fs": "0fbeac0866b3|(6282, 50)|float32"
+  },
+  "MNN-ref": {
+   "Fs": "5be17906e8b6|(6282, 50)|float32"
+  },
+  "USHER": {
+   "Fs": "d22f165efffb|(6282, 50)|float32"
+  },
+  "FROST_1.0": {
+   "Fs": "f9811ea61b5d|(6282, 50)|float32"
+  },
+  "FROST_1.0.3": {
+   "Fs": "64d2658b03ba|(6282, 50)|float32"
+  },
+  "FROST_1.0.5": {
+   "Fs": "b844f22d2347|(6282, 50)|float32"
+  }
+ }
+}

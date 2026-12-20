@@ -1,0 +1,75 @@
+{
+ "spec": [
+  "10x CRC P1",
+  "cvcrc1",
+  "visiumhd/pca",
+  "xenium",
+  100.0
+ ],
+ "n": 1200,
+ "dim": 50,
+ "K": 6,
+ "frac_isolated": 0.0,
+ "rows": {
+  "real": {
+   "orig": {
+    "on": false,
+    "lam": 100.0,
+    "w": 0.0,
+    "k": 0
+   },
+   "rel": {
+    "on": false,
+    "lam": 100.0,
+    "w": 0.0,
+    "k": 0
+   },
+   "equal_cols": true,
+   "sa_sb_bitequal": true,
+   "w_expr_equal": true,
+   "loss_grid_orig": {
+    "0.0": 5.7727,
+    "0.01": 5.7727,
+    "0.1": 5.7726,
+    "1.0": 5.7564,
+    "3.0": 5.7499,
+    "10.0": 5.749,
+    "30.0": 5.7489,
+    "100.0": 5.749
+   },
+   "sec_orig": 30.4,
+   "sec_rel": 29.6
+  },
+  "shuf": {
+   "orig": {
+    "on": false,
+    "lam": 100.0,
+    "w": 0.0,
+    "k": 0
+   },
+   "rel": {
+    "on": false,
+    "lam": 100.0,
+    "w": 0.0,
+    "k": 0
+   },
+   "equal_cols": true,
+   "sa_sb_bitequal": true,
+   "w_expr_equal": true,
+   "loss_grid_orig": {
+    "0.0": 5.7753,
+    "0.01": 5.7754,
+    "0.1": 5.7761,
+    "1.0": 5.7821,
+    "3.0": 5.7614,
+    "10.0": 5.762,
+    "30.0": 5.762,
+    "100.0": 5.762
+   },
+   "sec_orig": 29.9,
+   "sec_rel": 30.4
+  }
+ },
+ "all_equal": true,
+ "seconds": 122.8
+}

@@ -1,0 +1,17 @@
+# io.py: _emb_of_tissue (old=/tmp/old_rel)
+--- /tmp/old_rel/frost/io.py	2026-12-20 07:46:38
++++ frost/io.py	2026-12-20 07:44:30
+@@ -207,6 +207,13 @@
+     for i, part in enumerate(parts[1:], start=1):
+         if part.startswith("emb_") and parts[i - 1] in _SPATCH_TISSUE_DIRS and parts[i - 1] != tissue:
+             return False
++        if part.startswith("emb_"):
++            # `<P>/emb_*/`: if P holds lite dirs of other tissues but none of this tissue, the embedding belongs to another tissue
++            # (e.g. cvlung/emb_scgpt/visiumhd_obs.csv must not be used for cvcrc1/visiumhd; assay names collide across tissues)
++            base = os.sep.join(parts[:i])
++            lites = [d for d in glob.glob(os.path.join(base, "scen1_*_lite")) + glob.glob(os.path.join(base, "spatch_*_lite"))]
++            if lites and not any(os.path.basename(d) in (f"scen1_{tissue}_lite", f"spatch_{tissue}_lite") for d in lites):
++                return False
+     return True
+ 
+ 

@@ -1,0 +1,19 @@
+{
+ "xenium": [
+  "B",
+  "T/NK",
+  "endothelial",
+  "epithelial",
+  "myeloid",
+  "stromal"
+ ],
+ "merscope": [
+  "B",
+  "T/NK",
+  "endothelial",
+  "epithelial",
+  "myeloid",
+  "stromal"
+ ],
+ "_ghi_chu": "TMA t1 crc (vong 141): lop >= 50 diem hq trong lite"
+}

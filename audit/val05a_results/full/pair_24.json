@@ -1,0 +1,199 @@
+{
+ "pair": "tTMA1 CRC (MERSCOPE)",
+ "use_coarse": false,
+ "S": [
+  "B",
+  "T/NK",
+  "endothelial",
+  "epithelial",
+  "myeloid",
+  "stromal"
+ ],
+ "same_eval_idx": true,
+ "arms": {
+  "raw": {
+   "orig": {
+    "nmi": 0.4547,
+    "ari": 0.4312,
+    "clisi": 0.9508,
+    "asw": 0.5398,
+    "iso_labels": 0.5515,
+    "bio_v2": 0.5856,
+    "xfer": 0.7692
+   },
+   "rel": {
+    "nmi": 0.4547,
+    "ari": 0.4312,
+    "clisi": 0.9508,
+    "asw": 0.5398,
+    "iso_labels": 0.5515,
+    "bio_v2": 0.5856,
+    "xfer": 0.7692
+   },
+   "map": "cvt1crc__merscope_pca__raw.npy",
+   "sec_orig": 52,
+   "sec_rel": 22
+  },
+  "center": {
+   "orig": {
+    "nmi": 0.4594,
+    "ari": 0.4412,
+    "clisi": 0.9474,
+    "asw": 0.5362,
+    "iso_labels": 0.5497,
+    "bio_v2": 0.5868,
+    "xfer": 0.7859
+   },
+   "rel": {
+    "nmi": 0.4594,
+    "ari": 0.4412,
+    "clisi": 0.9474,
+    "asw": 0.5362,
+    "iso_labels": 0.5497,
+    "bio_v2": 0.5868,
+    "xfer": 0.7859
+   },
+   "map": "cvt1crc__merscope_pca__center.npy",
+   "sec_orig": 18,
+   "sec_rel": 25
+  },
+  "CORAL": {
+   "orig": {
+    "nmi": 0.4898,
+    "ari": 0.4893,
+    "clisi": 0.9563,
+    "asw": 0.5394,
+    "iso_labels": 0.5529,
+    "bio_v2": 0.6055,
+    "xfer": 0.7842
+   },
+   "rel": {
+    "nmi": 0.4898,
+    "ari": 0.4893,
+    "clisi": 0.9563,
+    "asw": 0.5394,
+    "iso_labels": 0.5529,
+    "bio_v2": 0.6055,
+    "xfer": 0.7842
+   },
+   "map": "cvt1crc__merscope_pca__CORAL.npy",
+   "sec_orig": 27,
+   "sec_rel": 24
+  },
+  "MNN-ref": {
+   "orig": {
+    "nmi": 0.4601,
+    "ari": 0.4362,
+    "clisi": 0.9515,
+    "asw": 0.5406,
+    "iso_labels": 0.5525,
+    "bio_v2": 0.5882,
+    "xfer": 0.7798
+   },
+   "rel": {
+    "nmi": 0.4601,
+    "ari": 0.4362,
+    "clisi": 0.9515,
+    "asw": 0.5406,
+    "iso_labels": 0.5525,
+    "bio_v2": 0.5882,
+    "xfer": 0.7798
+   },
+   "map": "cvt1crc__merscope_pca__MNN-ref.npy",
+   "sec_orig": 24,
+   "sec_rel": 20
+  },
+  "USHER": {
+   "orig": {
+    "nmi": 0.5121,
+    "ari": 0.5097,
+    "clisi": 0.9571,
+    "asw": 0.538,
+    "iso_labels": 0.5523,
+    "bio_v2": 0.6138,
+    "xfer": 0.7909
+   },
+   "rel": {
+    "nmi": 0.5121,
+    "ari": 0.5097,
+    "clisi": 0.9571,
+    "asw": 0.538,
+    "iso_labels": 0.5523,
+    "bio_v2": 0.6138,
+    "xfer": 0.7909
+   },
+   "map": "cvt1crc__merscope_pca__USHER_s0.npy",
+   "sec_orig": 23,
+   "sec_rel": 21
+  },
+  "FROST_1.0": {
+   "orig": {
+    "nmi": 0.4984,
+    "ari": 0.5013,
+    "clisi": 0.9596,
+    "asw": 0.5412,
+    "iso_labels": 0.5546,
+    "bio_v2": 0.611,
+    "xfer": 0.8002
+   },
+   "rel": {
+    "nmi": 0.4984,
+    "ari": 0.5013,
+    "clisi": 0.9596,
+    "asw": 0.5412,
+    "iso_labels": 0.5546,
+    "bio_v2": 0.611,
+    "xfer": 0.8002
+   },
+   "map": "cvt1crc__merscope_pca__FROST_1.0_s0.npy",
+   "sec_orig": 27,
+   "sec_rel": 21
+  },
+  "FROST_1.0.3": {
+   "orig": {
+    "nmi": 0.5249,
+    "ari": 0.5278,
+    "clisi": 0.9701,
+    "asw": 0.5466,
+    "iso_labels": 0.5597,
+    "bio_v2": 0.6258,
+    "xfer": 0.8163
+   },
+   "rel": {
+    "nmi": 0.5249,
+    "ari": 0.5278,
+    "clisi": 0.9701,
+    "asw": 0.5466,
+    "iso_labels": 0.5597,
+    "bio_v2": 0.6258,
+    "xfer": 0.8163
+   },
+   "map": "cvt1crc__merscope_pca__FROST_1.0.3_s0.npy",
+   "sec_orig": 23,
+   "sec_rel": 22
+  },
+  "FROST_1.0.5": {
+   "orig": {
+    "nmi": 0.5286,
+    "ari": 0.5395,
+    "clisi": 0.9698,
+    "asw": 0.5455,
+    "iso_labels": 0.5572,
+    "bio_v2": 0.6281,
+    "xfer": 0.823
+   },
+   "rel": {
+    "nmi": 0.5286,
+    "ari": 0.5395,
+    "clisi": 0.9698,
+    "asw": 0.5455,
+    "iso_labels": 0.5572,
+    "bio_v2": 0.6281,
+    "xfer": 0.823
+   },
+   "map": "cvt1crc__merscope_pca__FROST_1.0.5_s0.npy",
+   "sec_orig": 22,
+   "sec_rel": 23
+  }
+ }
+}

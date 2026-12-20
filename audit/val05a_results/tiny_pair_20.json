@@ -1,0 +1,87 @@
+{
+ "pair": "nTMA Ovarian (CosMx)",
+ "n_q": 1500,
+ "n_H": 768,
+ "n_r": 1500,
+ "same_ref": true,
+ "arms": {
+  "raw": {
+   "orig": {
+    "nmi": 0.1586,
+    "ari": 0.0649,
+    "clisi": 0.8585,
+    "asw": 0.5163,
+    "iso_labels": 0.5297,
+    "batch_v2": 0.4949,
+    "bio_v2": 0.4256,
+    "xfer_main": 0.3119,
+    "st_ari": 0.1214
+   },
+   "rel": {
+    "nmi": 0.1586,
+    "ari": 0.0649,
+    "clisi": 0.8585,
+    "asw": 0.5163,
+    "iso_labels": 0.5297,
+    "batch_v2": 0.4949,
+    "bio_v2": 0.4256,
+    "xfer_main": 0.3119,
+    "st_ari": 0.1214
+   },
+   "unequal": [],
+   "same_eval_idx": true
+  },
+  "USHER": {
+   "orig": {
+    "nmi": 0.1805,
+    "ari": 0.1032,
+    "clisi": 0.7856,
+    "asw": 0.4955,
+    "iso_labels": 0.5207,
+    "batch_v2": 0.7321,
+    "bio_v2": 0.4171,
+    "xfer_main": 0.3674,
+    "st_ari": 0.0999
+   },
+   "rel": {
+    "nmi": 0.1805,
+    "ari": 0.1032,
+    "clisi": 0.7856,
+    "asw": 0.4955,
+    "iso_labels": 0.5207,
+    "batch_v2": 0.7321,
+    "bio_v2": 0.4171,
+    "xfer_main": 0.3674,
+    "st_ari": 0.0999
+   },
+   "unequal": [],
+   "same_eval_idx": true
+  },
+  "FROST_1.0.5": {
+   "orig": {
+    "nmi": 0.276,
+    "ari": 0.2421,
+    "clisi": 0.8577,
+    "asw": 0.5058,
+    "iso_labels": 0.5441,
+    "batch_v2": 0.8597,
+    "bio_v2": 0.4851,
+    "xfer_main": 0.4972,
+    "st_ari": 0.2533
+   },
+   "rel": {
+    "nmi": 0.276,
+    "ari": 0.2421,
+    "clisi": 0.8577,
+    "asw": 0.5058,
+    "iso_labels": 0.5441,
+    "batch_v2": 0.8597,
+    "bio_v2": 0.4851,
+    "xfer_main": 0.4972,
+    "st_ari": 0.2533
+   },
+   "unequal": [],
+   "same_eval_idx": true
+  }
+ }
+}

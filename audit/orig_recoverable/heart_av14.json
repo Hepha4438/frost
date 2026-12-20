@@ -1,0 +1,39 @@
+{
+ "ref": [
+  "CD14-low, CD16-positive monocyte",
+  "CD16-positive, CD56-dim natural killer cell, human",
+  "CD8-positive, alpha-beta cytotoxic T cell",
+  "adipocyte",
+  "capillary endothelial cell",
+  "cardiac pacemaker cell of sinoatrial node",
+  "dendritic cell, human",
+  "endocardial cell",
+  "endothelial cell",
+  "endothelial cell of artery",
+  "endothelial cell of lymphatic vessel",
+  "fibroblast of cardiac tissue",
+  "glial cell",
+  "macrophage",
+  "mast cell",
+  "mesothelial cell",
+  "monocyte",
+  "mucosal-associated invariant T cell",
+  "neutrophil",
+  "pericyte",
+  "plasma cell",
+  "regular atrial cardiac myocyte",
+  "regular ventricular cardiac myocyte",
+  "smooth muscle cell",
+  "smooth muscle cell of the pulmonary artery",
+  "vein endothelial cell"
+ ],
+ "q": [
+  "adipocyte",
+  "fibroblast of cardiac tissue",
+  "glial cell",
+  "regular atrial cardiac myocyte",
+  "smooth muscle cell of the pulmonary artery",
+  "vein endothelial cell"
+ ],
+ "_ghi_chu": "KB1 cvhrt query AV14: lop >= 50 trong lite"
+}

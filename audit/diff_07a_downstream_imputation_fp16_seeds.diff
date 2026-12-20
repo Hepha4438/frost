@@ -1,0 +1,138 @@
+--- /tmp/o07a2v2/frost/downstream_imputation.py	2026-12-19 15:01:40
++++ frost/downstream_imputation.py	2026-12-19 23:09:41
+@@ -484,6 +484,11 @@
+         "folds_sel": folds_sel,
+         "folds_genes_upper": folds_genes_upper,
+     }
++
++
++def round_usher_map_fp16(F: np.ndarray) -> np.ndarray:
++    """USHER map as the original pipeline sees it: usher_orig_worker.py:88 saves float16, imp_runner.py:187 reloads float32."""
++    return np.asarray(F).astype(np.float16).astype(np.float32)
+ 
+ 
+ def run_zero_leak_cv_pair(
+@@ -505,6 +510,8 @@
+     seed: int = 0,
+     min_det: float = 0.05,
+     methods: Sequence[str] = ("usher", "frost"),
++    seeds: Optional[Sequence[int]] = None,
++    usher_seeds: Optional[Sequence[int]] = None,
+     device: Optional[str] = None,
+     gate_device: str = "auto",
+     masked_scgpt_folds: Optional[Dict[int, np.ndarray]] = None,
+@@ -512,7 +519,16 @@
+     full_r: Optional[Tuple[sp.csr_matrix, pd.DataFrame, pd.DataFrame, np.ndarray]] = None,
+     upstream_usher_dir: str = "/kaggle/working/usher_upstream",
+ ) -> Dict[str, Any]:
+-    """Execute 5-fold zero-leakage gene masking imputation benchmark matching imp_runner.py."""
++    """Execute 5-fold zero-leakage gene masking imputation benchmark matching imp_runner.py.
++
++    `seeds` (default `(seed,)`) are the USHER/FROST-EM seeds looped inside each fold, as imp_runner.py does (fold split,
++    reference sample, PCA, niche, aux probabilities and targets are seed-independent and computed once per fold).
++    `usher_seeds` (default = `seeds`) restricts the USHER baseline to a subset of those seeds; FROST does not read any
++    USHER output (own P_def/tgt_frost/niche/EM), so skipping USHER for a seed leaves FROST unchanged.
++    The USHER map is rounded to float16 and cast back to float32, as imp_runner.py:187 does after usher_orig_worker.py:88.
++    """
++    seeds_t = tuple(int(x) for x in (seeds if seeds is not None else (seed,)))
++    usher_seeds_t = seeds_t if usher_seeds is None else tuple(int(x) for x in usher_seeds)
+     split_arr = np.full(len(obs_q), "other", dtype=object)
+     split_arr[train_idx] = "T"
+     split_arr[holdout_idx] = "H"
+@@ -580,13 +596,13 @@
+         Fr_eval = Fx_rep[ref_idx]
+         mu_ref = Fx_rep.mean(0)
+ 
+-        def _score_method(mname: str, Fmap: np.ndarray, Fr_use=Fr_eval, mu_use=mu_ref):
++        def _score_method(mname: str, Fmap: np.ndarray, Fr_use=Fr_eval, mu_use=mu_ref, seed_val: int = seeds_t[0]):
+             nonlocal n_bins_200
+             pred_Q = knn_impute_multi_k(Fmap[Q_idx], Fr_use, Yr_fold, mu_use, ks=(10,))[10]
+             met_c = compute_li2022_metrics(truth_Q, pred_Q)
+             for gi, gsym in enumerate(fold_genes):
+                 gene_rows.append({
+-                    "method": mname, "fold": fi, "gene": str(gsym),
++                    "method": mname, "seed": seed_val, "fold": fi, "gene": str(gsym),
+                     "pcc": float(met_c["pcc"][gi]), "ssim": float(met_c["ssim"][gi]),
+                     "rmse": float(met_c["rmse"][gi]), "js": float(met_c["js"][gi]),
+                 })
+@@ -599,7 +615,7 @@
+                 bmet = compute_li2022_metrics(t_bin, p_bin) if nb else {m: np.full(len(fold_genes), np.nan) for m in ("pcc", "ssim", "rmse", "js")}
+                 for gi, gsym in enumerate(fold_genes):
+                     bin_gene_rows.append({
+-                        "method": mname, "fold": fi, "gene": str(gsym),
++                        "method": mname, "seed": seed_val, "fold": fi, "gene": str(gsym),
+                         "bin_um": bin_um, "n_bins": nb,
+                         "pcc": float(bmet["pcc"][gi]), "ssim": float(bmet["ssim"][gi]),
+                         "rmse": float(bmet["rmse"][gi]), "js": float(bmet["js"][gi]),
+@@ -616,15 +632,18 @@
+         if "pca_shared_knn" in want:
+             _score_method("pca_shared_knn", align_center(Fs_pca, Fx_pca, T_idx), Fr_use=Fx_pca[ref_idx], mu_use=Fx_pca.mean(0))
+ 
+-        if "usher" in want:
++        if "usher" in want and usher_seeds_t:
+             P_lr = maux_lr_masked(Xs_cap, Xr_raw, ix_keep, is_keep, lab_ref, classes)
+             lab_lr = classes[P_lr.argmax(1)]
+             tgt_usher = sample_stratified_target_with_floor(lab_lr[T_idx], lab_ref, floor=200, n_tgt=20000, seed=1)
+-            F_u, _ = run_upstream_usher(
+-                Fs_rep, T_idx, P_lr, Fx_rep, tgt_usher, lab_ref, classes,
+-                seed=seed, upstream_base_dir=upstream_usher_dir, device=device,
+-            )
+-            _score_method("usher", F_u)
++            for sd in usher_seeds_t:
++                F_u, _ = run_upstream_usher(
++                    Fs_rep, T_idx, P_lr, Fx_rep, tgt_usher, lab_ref, classes,
++                    seed=sd, upstream_base_dir=upstream_usher_dir, device=device,
++                )
++                F_u = round_usher_map_fp16(F_u)
++                _score_method("usher", F_u, seed_val=sd)
++                del F_u
+ 
+         if "frost" in want or "frost_em" in want:
+             P_def, lab_def = compute_auxiliary_celltype_probs(Fs_rep, Fx_rep, T_idx, lab_ref, classes, k=15)
+@@ -635,22 +654,23 @@
+             F_tt = np.hstack([Fx_rep, s_norm * niche_x]).astype(np.float32)
+             dep_s_k = np.asarray(Xs_cap[:, is_keep].sum(1)).ravel().astype(np.float64)
+             dr_x = float(np.median(np.asarray(Xr_raw[:, ix_keep].sum(1)).ravel()))
+-            F0_eb0, _ = run_frost_stage1(Fs_rep, T_idx, P_def, Fx_rep, tgt_frost, lab_ref, classes, F_ss, F_tt, seed=seed, device=device)
+-            Zc, _, Fm, _ = apply_frost_105(
+-                F0_eb0, Fx_rep, T_idx, ref_idx, lab_ref, xy_s, xy_x, dep_s_k, dr_x,
+-                r_max_um=r_max_um, gate_cache=gate_cache, fast_gate=True, device=gate_device,
+-            )
+-            if "frost_em" in want:
+-                _score_method("frost_em", Zc)
+-            if "frost" in want:
+-                _score_method("frost", Fm)
++            for sd in seeds_t:
++                F0_eb0, _ = run_frost_stage1(Fs_rep, T_idx, P_def, Fx_rep, tgt_frost, lab_ref, classes, F_ss, F_tt, seed=sd, device=device)
++                Zc, _, Fm, _ = apply_frost_105(
++                    F0_eb0, Fx_rep, T_idx, ref_idx, lab_ref, xy_s, xy_x, dep_s_k, dr_x,
++                    r_max_um=r_max_um, gate_cache=gate_cache, fast_gate=True, device=gate_device,
++                )
++                if "frost_em" in want:
++                    _score_method("frost_em", Zc, seed_val=sd)
++                if "frost" in want:
++                    _score_method("frost", Fm, seed_val=sd)
+ 
+     df_c = pd.DataFrame(gene_rows)
+     df_b = pd.DataFrame(bin_gene_rows)
+     summary_rows: List[Dict[str, Any]] = []
+     if not df_c.empty:
+-        for mname, grp in df_c.groupby("method"):
+-            row: Dict[str, Any] = {"pair_id": pair_id, "method": mname, "seed": seed}
++        for (mname, sd_), grp in df_c.groupby(["method", "seed"]):
++            row: Dict[str, Any] = {"pair_id": pair_id, "method": mname, "seed": int(sd_)}
+             for m in ("pcc", "ssim", "rmse", "js"):
+                 vals = grp[m].dropna().to_numpy(dtype=np.float64)
+                 row[f"{m}_med"] = float(np.median(vals)) if len(vals) else np.nan
+@@ -660,9 +680,9 @@
+             row.update({"n_genes": int(len(grp)), "level": "cell", "n_bins": np.nan, "flag_lt30_bins": False, "bin_um": np.nan})
+             summary_rows.append(row)
+     if not df_b.empty:
+-        for (mname, bin_um), grp in df_b.groupby(["method", "bin_um"]):
++        for (mname, sd_, bin_um), grp in df_b.groupby(["method", "seed", "bin_um"]):
+             nb = int(grp["n_bins"].min())
+-            row = {"pair_id": pair_id, "method": mname, "seed": seed}
++            row = {"pair_id": pair_id, "method": mname, "seed": int(sd_)}
+             for m in ("pcc", "ssim", "rmse", "js"):
+                 vals = grp[m].dropna().to_numpy(dtype=np.float64)
+                 row[f"{m}_med"] = float(np.median(vals)) if len(vals) else np.nan

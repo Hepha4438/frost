@@ -1,0 +1,87 @@
+dataset,dir,combo,rep,real_on,shuf_on,lam_real,w_real,k_real,lam_shuf,w_shuf,k_shuf
+SPATCH COAD,tmp_w143_a,cosmx6k/pca,pca,False,True,100.0,0.0,0,0.1,29.208,9
+SPATCH COAD,tmp_w143_a,visiumhd_ff/scgpt,scgpt,False,False,100.0,0.0,0,100.0,0.0,0
+SPATCH COAD,tmp_w143_a,visiumhd_ffpe/pca,pca,True,False,1.0,2.472,10,100.0,0.0,0
+SPATCH COAD,tmp_w143_a,stereoseq/scgpt,scgpt,False,False,100.0,0.0,0,100.0,0.0,0
+SPATCH COAD,tmp_w143_a,visiumhd_ff/pca,pca,False,False,100.0,0.0,0,100.0,0.0,0
+SPATCH COAD,tmp_w143_a,stereoseq/pca,pca,False,False,100.0,0.0,0,100.0,0.0,0
+SPATCH OV,tmp_w143_b,cosmx6k/pca,pca,False,False,100.0,0.0,0,100.0,0.0,0
+SPATCH OV,tmp_w143_b,visiumhd_ff/scgpt,scgpt,False,False,100.0,0.0,0,100.0,0.0,0
+SPATCH OV,tmp_w143_b,visiumhd_ffpe/scgpt,scgpt,False,False,100.0,0.0,0,100.0,0.0,0
+SPATCH OV,tmp_w143_b,stereoseq/scgpt,scgpt,False,False,100.0,0.0,0,100.0,0.0,0
+SPATCH OV,tmp_w143_b,visiumhd_ff/pca,pca,False,True,100.0,0.0,0,1.0,0.16,9
+SPATCH OV,tmp_w143_b,visiumhd_ffpe/pca,pca,False,True,100.0,0.0,0,0.1,34.535,10
+SPATCH OV,tmp_w143_b,stereoseq/pca,pca,False,False,100.0,0.0,0,100.0,0.0,0
+SPATCH HCC,tmp_w143_c,cosmx6k/pca,pca,False,False,100.0,0.0,0,100.0,0.0,0
+SPATCH HCC,tmp_w143_c,visiumhd_ff/pca,pca,False,False,3.0,0.0,0,100.0,0.0,0
+SPATCH HCC,tmp_w143_c,visiumhd_ffpe/scgpt,scgpt,False,False,100.0,0.0,0,100.0,0.0,0
+SPATCH HCC,tmp_w143_c,stereoseq/scgpt,scgpt,False,False,100.0,0.0,0,100.0,0.0,0
+SPATCH HCC,tmp_w143_c,visiumhd_ffpe/pca,pca,False,False,100.0,0.0,0,100.0,0.0,0
+SPATCH HCC,tmp_w143_c,stereoseq/pca,pca,False,False,100.0,0.0,0,100.0,0.0,0
+DLPFC,tmp_w143_d,dlpfc151509/pca,pca,True,False,0.01,548.684,7,100.0,0.0,0
+DLPFC,tmp_w143_d,dlpfc151509/scgpt,scgpt,True,False,0.1,662.776,6,100.0,0.0,0
+DLPFC,tmp_w143_d,dlpfc151672/pca,pca,True,False,1.0,430.761,7,100.0,0.0,0
+DLPFC,tmp_w143_d,dlpfc151672/scgpt,scgpt,True,False,0.1,662.776,6,100.0,0.0,0
+DLPFC,tmp_w143_d,dlpfc_q5292/pca,pca,True,False,0.01,459.096,7,100.0,0.0,0
+DLPFC,tmp_w143_d,dlpfc_q5292/scgpt,scgpt,True,False,0.1,662.776,6,100.0,0.0,0
+NSCLC,tmp_w143_e,lung13/pca,pca,False,False,100.0,0.0,0,100.0,0.0,0
+NSCLC,tmp_w143_e,lung13/scgpt,scgpt,False,False,100.0,0.0,0,100.0,0.0,0
+Cervilla lung,tmp133l,visiumhd/pca,pca,False,False,100.0,0.0,0,100.0,0.0,0
+Cervilla lung,tmp133l,visiumhd/scgpt,scgpt,False,False,100.0,0.0,0,100.0,0.0,0
+Cervilla ovary,tmp133o,visiumhd/pca,pca,False,False,100.0,0.0,0,100.0,0.0,0
+Cervilla ovary,tmp133o,visiumhd/scgpt,scgpt,False,False,100.0,0.0,0,100.0,0.0,0
+Cervilla lymphoma,tmp133y,visiumhd/pca,pca,False,False,100.0,0.0,0,100.0,0.0,0
+Cervilla lymphoma,tmp133y,visiumhd/scgpt,scgpt,False,False,100.0,0.0,0,100.0,0.0,0
+Cervilla CRC,tmp133c,visiumhd/pca,pca,False,False,100.0,0.0,0,100.0,0.0,0
+Cervilla CRC,tmp133c,visiumhd/scgpt,scgpt,False,False,100.0,0.0,0,100.0,0.0,0
+10x CRC P1,tmp_g_crc1,visiumhd/pca,pca,False,False,100.0,0.0,0,100.0,0.0,0
+10x CRC P2,tmp_g_crc2,visiumhd/pca,pca,False,False,100.0,0.0,0,100.0,0.0,0
+10x CRC P5,tmp_s_crc5,visiumhd/pca,pca,False,False,100.0,0.0,0,100.0,0.0,0
+tTMA1 bladder,tmp_s_a,merscope/pca,pca,False,False,100.0,0.0,0,100.0,0.0,0
+tTMA1 CRC,tmp_s_t1crc,merscope/pca,pca,True,False,0.1,9.699,5,100.0,0.0,0
+tTMA1 HNSCC,tmp_s_h,merscope/pca,pca,False,False,100.0,0.0,0,100.0,0.0,0
+tTMA1 melanoma,tmp_s_m,merscope/pca,pca,False,False,100.0,0.0,0,100.0,0.0,0
+tTMA1 BRC,tmp_g_t1brc,cosmx/pca,pca,False,False,100.0,0.0,0,100.0,0.0,0
+tTMA1 BRC,tmp_g_t1brc,merscope/pca,pca,False,False,100.0,0.0,0,100.0,0.0,0
+tTMA1 NSCLC,tmp_g_t1nsclc,cosmx/pca,pca,False,False,100.0,0.0,0,100.0,0.0,0
+tTMA1 NSCLC,tmp_g_t1nsclc,merscope/pca,pca,False,False,100.0,0.0,0,100.0,0.0,0
+tTMA1 OV,tmp_g_t1ov,cosmx/pca,pca,False,False,100.0,0.0,0,100.0,0.0,0
+tTMA1 OV,tmp_g_t1ov,merscope/pca,pca,False,False,100.0,0.0,0,100.0,0.0,0
+tTMA2 non-Hodgkin,tmp_s_b,cosmx/pca,pca,True,False,0.1,17.883,4,100.0,0.0,0
+tTMA2 colon,tmp_s_c,cosmx/pca,pca,True,False,1.0,0.091,4,100.0,0.0,0
+tTMA2 DCIS,tmp_s_d,cosmx/pca,pca,False,False,100.0,0.0,0,100.0,0.0,0
+tTMA2 pancreas,tmp_s_p,cosmx/pca,pca,False,False,100.0,0.0,0,100.0,0.0,0
+tTMA2 kidney,tmp_s_t2kidney,cosmx/pca,pca,True,False,0.1,41.874,5,1.0,0.0,0
+tTMA2 renal,tmp_g_t2renal,cosmx/pca,pca,False,True,100.0,0.0,0,0.1,4.655,2
+tTMA2 SCC,tmp_g_t2scc,cosmx/pca,pca,False,False,100.0,0.0,0,100.0,0.0,0
+tTMA2 bladder,tmp_g_t2bladder,cosmx/pca,pca,False,False,100.0,0.0,0,100.0,0.0,0
+tTMA2 ovarian,tmp_g_t2ovarian,cosmx/pca,pca,False,True,100.0,0.0,0,1.0,0.125,3
+tTMA2 liver,tmp_g_t2liver,cosmx/pca,pca,False,False,100.0,0.0,0,100.0,0.0,0
+tTMA2 LN B-cell,tmp_g_t2lnb,cosmx/pca,pca,False,True,100.0,0.0,0,0.1,65.432,5
+tTMA2 melanoma,tmp_g_t2melanoma,cosmx/pca,pca,False,False,100.0,0.0,0,100.0,0.0,0
+nTMA bladder,tmp_s_tmabladder,cosmx/pca,pca,True,False,0.01,7.988,5,100.0,0.0,0
+nTMA colon,tmp_s_tmacolon,cosmx/pca,pca,False,False,100.0,0.0,0,100.0,0.0,0
+nTMA heart,tmp_s_tmaheart,cosmx/pca,pca,False,False,100.0,0.0,0,100.0,0.0,0
+nTMA kidney,tmp_s_tmakidney,cosmx/pca,pca,False,False,100.0,0.0,0,100.0,0.0,0
+nTMA liver,tmp_s_tmaliver,cosmx/pca,pca,True,False,0.1,6.361,5,100.0,0.0,0
+nTMA ovarian,tmp_s_tmaovarian,cosmx/pca,pca,True,False,0.01,41.332,3,100.0,0.0,0
+nTMA prostate,tmp_s_tmaprostate,cosmx/pca,pca,True,False,0.1,17.151,6,100.0,0.0,0
+nTMA skin,tmp_s_tmaskin,cosmx/pca,pca,True,True,0.1,132.063,6,0.1,22.088,5
+nTMA thyroid,tmp_s_tmathyroid,cosmx/pca,pca,False,False,100.0,0.0,0,100.0,0.0,0
+tim hrtah1,tmp_s_hrtah1,q/pca,pca,True,False,1.0,197.584,31,100.0,0.0,0
+tim hrtah6,tmp_s_hrtah6,q/pca,pca,True,False,1.0,208.628,32,100.0,0.0,0
+tim hrtav14,tmp_s_hrtav14,q/pca,pca,True,False,1.0,256.298,35,100.0,0.0,0
+tim hrtd3,tmp_s_hrtd3,q/pca,pca,True,False,1.0,216.901,31,100.0,0.0,0
+tim hrtd7,tmp_s_hrtd7,q/pca,pca,True,False,1.0,209.117,31,100.0,0.0,0
+tim hrtd8,tmp_s_hrtd8,q/pca,pca,True,False,1.0,205.82,30,100.0,0.0,0
+RCC rccpd45816,tmp_s_rccpd45816,q/pca,pca,True,False,1.0,168.45,21,100.0,0.0,0
+RCC rccpd47171,tmp_s_rccpd47171,q/pca,pca,True,False,1.0,221.856,22,100.0,0.0,0
+RCC rccpd47512,tmp_s_rccpd47512,q/pca,pca,True,False,1.0,181.266,24,100.0,0.0,0
+SEA-AD sea2033025,tmp_s_sea2033025,q/pca,pca,False,False,100.0,0.0,0,100.0,0.0,0
+SEA-AD sea2033040,tmp_s_sea2033040,q/pca,pca,False,False,100.0,0.0,0,100.0,0.0,0
+SEA-AD sea2133005,tmp_s_sea2133005,q/pca,pca,False,False,100.0,0.0,0,100.0,0.0,0
+SEA-AD sea2133006,tmp_s_sea2133006,q/pca,pca,False,False,100.0,0.0,0,100.0,0.0,0
+SEA-AD sea2133012,tmp_s_sea2133012,q/pca,pca,False,False,100.0,0.0,0,100.0,0.0,0
+SEA-AD sea2133014,tmp_s_sea2133014,q/pca,pca,False,False,100.0,0.0,0,100.0,0.0,0
+SEA-AD sea2133021,tmp_s_sea2133021,q/pca,pca,False,False,100.0,0.0,0,100.0,0.0,0
+SEA-AD sea2133038,tmp_s_sea2133038,q/pca,pca,False,False,100.0,0.0,0,100.0,0.0,0

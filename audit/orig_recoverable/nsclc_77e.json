@@ -1,0 +1,27 @@
+{
+ "nsclc_ref": [
+  "B-cell",
+  "NK/T cell",
+  "endothelial",
+  "epithelial",
+  "fibroblast",
+  "mast",
+  "myeloid",
+  "neutrophil",
+  "plasmablast",
+  "tumor"
+ ],
+ "lung13": [
+  "B-cell",
+  "NK/T cell",
+  "endothelial",
+  "epithelial",
+  "fibroblast",
+  "mast",
+  "myeloid",
+  "neutrophil",
+  "plasmablast",
+  "tumor"
+ ],
+ "_ghi_chu": "kich ban 1 (nsclc): lop co >= 50 te bao high_quality trong lite"
+}
