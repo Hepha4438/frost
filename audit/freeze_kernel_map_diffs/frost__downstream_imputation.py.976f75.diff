@@ -1,0 +1,92 @@
+--- pushed
++++ frozen
+@@ -10,0 +11 @@
++import time
+@@ -488,0 +490,5 @@
++def round_usher_map_fp16(F: np.ndarray) -> np.ndarray:
++    """USHER map as the original pipeline sees it: usher_orig_worker.py:88 saves float16, imp_runner.py:187 reloads float32."""
++    return np.asarray(F).astype(np.float16).astype(np.float32)
++
++
+@@ -507,0 +514,2 @@
++    seeds: Optional[Sequence[int]] = None,
++    usher_seeds: Optional[Sequence[int]] = None,
+@@ -515 +523,10 @@
+-    """Execute 5-fold zero-leakage gene masking imputation benchmark matching imp_runner.py."""
++    """Execute 5-fold zero-leakage gene masking imputation benchmark matching imp_runner.py.
++
++    `seeds` (default `(seed,)`) are the USHER/FROST-EM seeds looped inside each fold, as imp_runner.py does (fold split,
++    reference sample, PCA, niche, aux probabilities and targets are seed-independent and computed once per fold).
++    `usher_seeds` (default = `seeds`) restricts the USHER baseline to a subset of those seeds; FROST does not read any
++    USHER output (own P_def/tgt_frost/niche/EM), so skipping USHER for a seed leaves FROST unchanged.
++    The USHER map is rounded to float16 and cast back to float32, as imp_runner.py:187 does after usher_orig_worker.py:88.
++    """
++    seeds_t = tuple(int(x) for x in (seeds if seeds is not None else (seed,)))
++    usher_seeds_t = seeds_t if usher_seeds is None else tuple(int(x) for x in usher_seeds)
+@@ -539,0 +557 @@
++    print(f"[{pair_id}] precomputing niche matrices ...", flush=True)
+@@ -560,0 +579 @@
++    _t_cv = time.time()
+@@ -561,0 +581 @@
++        print(f"[{pair_id}] fold {fi}: PCA on kept genes ({time.time() - _t_cv:.0f}s)", flush=True)
+@@ -583 +603 @@
+-        def _score_method(mname: str, Fmap: np.ndarray, Fr_use=Fr_eval, mu_use=mu_ref):
++        def _score_method(mname: str, Fmap: np.ndarray, Fr_use=Fr_eval, mu_use=mu_ref, seed_val: int = seeds_t[0]):
+@@ -589 +609 @@
+-                    "method": mname, "fold": fi, "gene": str(gsym),
++                    "method": mname, "seed": seed_val, "fold": fi, "gene": str(gsym),
+@@ -602 +622 @@
+-                        "method": mname, "fold": fi, "gene": str(gsym),
++                        "method": mname, "seed": seed_val, "fold": fi, "gene": str(gsym),
+@@ -619 +639,2 @@
+-        if "usher" in want:
++        if "usher" in want and usher_seeds_t:
++            print(f"[{pair_id}] fold {fi}: LR auxiliary labels ({time.time() - _t_cv:.0f}s)", flush=True)
+@@ -623,5 +644,9 @@
+-            F_u, _ = run_upstream_usher(
+-                Fs_rep, T_idx, P_lr, Fx_rep, tgt_usher, lab_ref, classes,
+-                seed=seed, upstream_base_dir=upstream_usher_dir, device=device,
+-            )
+-            _score_method("usher", F_u)
++            for sd in usher_seeds_t:
++                print(f"[{pair_id}] fold {fi}: USHER seed {sd} start ({time.time() - _t_cv:.0f}s)", flush=True)
++                F_u, _ = run_upstream_usher(
++                    Fs_rep, T_idx, P_lr, Fx_rep, tgt_usher, lab_ref, classes,
++                    seed=sd, upstream_base_dir=upstream_usher_dir, device=device,
++                )
++                F_u = round_usher_map_fp16(F_u)
++                _score_method("usher", F_u, seed_val=sd)
++                del F_u
+@@ -629,0 +655 @@
++            print(f"[{pair_id}] fold {fi}: FROST aux labels + niche PCA ({time.time() - _t_cv:.0f}s)", flush=True)
+@@ -638,9 +664,10 @@
+-            F0_eb0, _ = run_frost_stage1(Fs_rep, T_idx, P_def, Fx_rep, tgt_frost, lab_ref, classes, F_ss, F_tt, seed=seed, device=device)
+-            Zc, _, Fm, _ = apply_frost_105(
+-                F0_eb0, Fx_rep, T_idx, ref_idx, lab_ref, xy_s, xy_x, dep_s_k, dr_x,
+-                r_max_um=r_max_um, gate_cache=gate_cache, fast_gate=True, device=gate_device,
+-            )
+-            if "frost_em" in want:
+-                _score_method("frost_em", Zc)
+-            if "frost" in want:
+-                _score_method("frost", Fm)
++            for sd in seeds_t:
++                F0_eb0, _ = run_frost_stage1(Fs_rep, T_idx, P_def, Fx_rep, tgt_frost, lab_ref, classes, F_ss, F_tt, seed=sd, device=device)
++                Zc, _, Fm, _ = apply_frost_105(
++                    F0_eb0, Fx_rep, T_idx, ref_idx, lab_ref, xy_s, xy_x, dep_s_k, dr_x,
++                    r_max_um=r_max_um, gate_cache=gate_cache, fast_gate=True, device=gate_device,
++                )
++                if "frost_em" in want:
++                    _score_method("frost_em", Zc, seed_val=sd)
++                if "frost" in want:
++                    _score_method("frost", Fm, seed_val=sd)
+@@ -652,2 +679,2 @@
+-        for mname, grp in df_c.groupby("method"):
+-            row: Dict[str, Any] = {"pair_id": pair_id, "method": mname, "seed": seed}
++        for (mname, sd_), grp in df_c.groupby(["method", "seed"]):
++            row: Dict[str, Any] = {"pair_id": pair_id, "method": mname, "seed": int(sd_)}
+@@ -663 +690 @@
+-        for (mname, bin_um), grp in df_b.groupby(["method", "bin_um"]):
++        for (mname, sd_, bin_um), grp in df_b.groupby(["method", "seed", "bin_um"]):
+@@ -665 +692 @@
+-            row = {"pair_id": pair_id, "method": mname, "seed": seed}
++            row = {"pair_id": pair_id, "method": mname, "seed": int(sd_)}

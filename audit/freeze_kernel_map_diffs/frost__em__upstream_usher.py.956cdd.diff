@@ -1,0 +1,5 @@
+--- pushed
++++ frozen
+@@ -28 +28 @@
+-        subprocess.run(["git", "clone", USHER_REPO_URL, repo_dir], check=True)
++        subprocess.run(["git", "clone", USHER_REPO_URL, repo_dir], check=True, timeout=900)

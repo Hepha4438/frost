@@ -194,6 +194,7 @@ SOURCE_REGISTRY = {
         "origin_type": "figshare",
         "figshare_doi": "10.6084/m9.figshare.28356068",
         "repo_url": "https://github.com/bowang-lab/scGPT-spatial.git",
+        "commit": "f9442d777ba47cd3dcac8253833a233ff5bf7262",  # last commit of the repo (2025-02-13); it was HEAD during every release run of Dec 2026
     },
 }
 

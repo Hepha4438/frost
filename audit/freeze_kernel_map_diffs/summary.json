@@ -1,0 +1,669 @@
+{
+ "00_setup": {
+  "kernel": "00_setup",
+  "frozen_nbs": [
+   "00_setup.ipynb"
+  ],
+  "00_setup.ipynb": {
+   "pkg_files_diff": [
+    "frost/config.py",
+    "frost/data_prep.py",
+    "frost/downstream_imputation.py",
+    "frost/downstream_malignant.py",
+    "frost/em/upstream_usher.py",
+    "frost/io.py",
+    "frost/recoverable.py",
+    "frost/scgpt_worker.py",
+    "frost/verify.py"
+   ],
+   "cells_old": 3,
+   "cells_new": 3,
+   "cell_diffs": [
+    1
+   ]
+  }
+ },
+ "01a_prep_spatch_coad": {
+  "kernel": "01a_prep_spatch_coad",
+  "frozen_nbs": [
+   "01a_prep_spatch_coad.ipynb"
+  ],
+  "01a_prep_spatch_coad.ipynb": {
+   "pkg_files_diff": [
+    "frost/config.py",
+    "frost/data_prep.py",
+    "frost/downstream_imputation.py",
+    "frost/downstream_malignant.py",
+    "frost/em/upstream_usher.py",
+    "frost/io.py",
+    "frost/recoverable.py",
+    "frost/scgpt_worker.py",
+    "frost/verify.py"
+   ],
+   "cells_old": 3,
+   "cells_new": 3,
+   "cell_diffs": [
+    1
+   ]
+  }
+ },
+ "01b1_prep_spatch_ov": {
+  "kernel": "01b1_prep_spatch_ov",
+  "frozen_nbs": [
+   "01b1_prep_spatch_ov.ipynb"
+  ],
+  "01b1_prep_spatch_ov.ipynb": {
+   "pkg_files_diff": [
+    "frost/config.py",
+    "frost/data_prep.py",
+    "frost/downstream_imputation.py",
+    "frost/downstream_malignant.py",
+    "frost/em/upstream_usher.py",
+    "frost/io.py",
+    "frost/recoverable.py",
+    "frost/scgpt_worker.py",
+    "frost/verify.py"
+   ],
+   "cells_old": 3,
+   "cells_new": 3,
+   "cell_diffs": [
+    0,
+    1
+   ]
+  }
+ },
+ "01b2_prep_spatch_hcc": {
+  "kernel": "01b2_prep_spatch_hcc",
+  "frozen_nbs": [
+   "01b2_prep_spatch_hcc.ipynb"
+  ],
+  "01b2_prep_spatch_hcc.ipynb": {
+   "pkg_files_diff": [
+    "frost/config.py",
+    "frost/data_prep.py",
+    "frost/downstream_imputation.py",
+    "frost/downstream_malignant.py",
+    "frost/em/upstream_usher.py",
+    "frost/io.py",
+    "frost/recoverable.py",
+    "frost/scgpt_worker.py",
+    "frost/verify.py"
+   ],
+   "cells_old": 3,
+   "cells_new": 3,
+   "cell_diffs": [
+    0,
+    1
+   ]
+  }
+ },
+ "01c2_embed_nsclc_ref": {
+  "kernel": "01c2_embed_nsclc_ref",
+  "frozen_nbs": [
+   "01c2_embed_nsclc_ref.ipynb"
+  ],
+  "01c2_embed_nsclc_ref.ipynb": {
+   "pkg_files_diff": [
+    "frost/config.py",
+    "frost/data_prep.py",
+    "frost/downstream_imputation.py",
+    "frost/io.py",
+    "frost/recoverable.py",
+    "frost/scgpt_worker.py",
+    "frost/verify.py"
+   ],
+   "cells_old": 3,
+   "cells_new": 3,
+   "cell_diffs": [
+    1
+   ]
+  }
+ },
+ "01c_prep_nsclc_tma": {
+  "kernel": "01c_prep_nsclc_tma",
+  "frozen_nbs": [
+   "01c_prep_nsclc_tma.ipynb"
+  ],
+  "01c_prep_nsclc_tma.ipynb": {
+   "pkg_files_diff": [
+    "frost/config.py",
+    "frost/data_prep.py",
+    "frost/downstream_imputation.py",
+    "frost/downstream_malignant.py",
+    "frost/em/upstream_usher.py",
+    "frost/io.py",
+    "frost/recoverable.py",
+    "frost/scgpt_worker.py",
+    "frost/verify.py"
+   ],
+   "cells_old": 3,
+   "cells_new": 3,
+   "cell_diffs": [
+    1
+   ]
+  }
+ },
+ "01d_prep_tma_gate": {
+  "kernel": "01d_prep_tma_gate",
+  "frozen_nbs": [
+   "01d_prep_tma_gate.ipynb"
+  ],
+  "01d_prep_tma_gate.ipynb": {
+   "pkg_files_diff": [
+    "frost/config.py",
+    "frost/data_prep.py",
+    "frost/downstream_imputation.py",
+    "frost/downstream_malignant.py",
+    "frost/em/upstream_usher.py",
+    "frost/io.py",
+    "frost/recoverable.py",
+    "frost/scgpt_worker.py",
+    "frost/verify.py"
+   ],
+   "cells_old": 3,
+   "cells_new": 3,
+   "cell_diffs": [
+    1
+   ]
+  }
+ },
+ "02_baselines": {
+  "kernel": "02_baselines",
+  "frozen_nbs": [
+   "02_baselines.ipynb"
+  ],
+  "02_baselines.ipynb": {
+   "pkg_files_diff": [
+    "frost/config.py",
+    "frost/data_prep.py",
+    "frost/downstream_imputation.py",
+    "frost/io.py",
+    "frost/recoverable.py",
+    "frost/scgpt_worker.py",
+    "frost/verify.py"
+   ],
+   "cells_old": 4,
+   "cells_new": 4,
+   "cell_diffs": []
+  }
+ },
+ "03a_usher_kb1": {
+  "kernel": "03a_usher_kb1",
+  "frozen_nbs": [
+   "03a_usher_kb1.ipynb"
+  ],
+  "03a_usher_kb1.ipynb": {
+   "pkg_files_diff": [
+    "frost/config.py",
+    "frost/data_prep.py",
+    "frost/downstream_imputation.py",
+    "frost/downstream_malignant.py",
+    "frost/em/upstream_usher.py",
+    "frost/io.py",
+    "frost/recoverable.py",
+    "frost/scgpt_worker.py",
+    "frost/verify.py"
+   ],
+   "cells_old": 3,
+   "cells_new": 3,
+   "cell_diffs": [
+    1
+   ]
+  }
+ },
+ "03b1_usher_spatch_coad": {
+  "kernel": "03b1_usher_spatch_coad",
+  "frozen_nbs": [
+   "03b1_usher_spatch_coad.ipynb"
+  ],
+  "03b1_usher_spatch_coad.ipynb": {
+   "pkg_files_diff": [
+    "frost/config.py",
+    "frost/data_prep.py",
+    "frost/downstream_imputation.py",
+    "frost/downstream_malignant.py",
+    "frost/em/upstream_usher.py",
+    "frost/io.py",
+    "frost/recoverable.py",
+    "frost/scgpt_worker.py",
+    "frost/verify.py"
+   ],
+   "cells_old": 3,
+   "cells_new": 3,
+   "cell_diffs": [
+    1
+   ]
+  }
+ },
+ "03b2_usher_spatch_ov": {
+  "kernel": "03b2_usher_spatch_ov",
+  "frozen_nbs": [
+   "03b2_usher_spatch_ov.ipynb"
+  ],
+  "03b2_usher_spatch_ov.ipynb": {
+   "pkg_files_diff": [
+    "frost/config.py",
+    "frost/data_prep.py",
+    "frost/downstream_imputation.py",
+    "frost/io.py",
+    "frost/recoverable.py",
+    "frost/scgpt_worker.py",
+    "frost/verify.py"
+   ],
+   "cells_old": 3,
+   "cells_new": 3,
+   "cell_diffs": [
+    1
+   ]
+  }
+ },
+ "03b3_usher_spatch_hcc": {
+  "kernel": "03b3_usher_spatch_hcc",
+  "frozen_nbs": [
+   "03b3_usher_spatch_hcc.ipynb"
+  ],
+  "03b3_usher_spatch_hcc.ipynb": {
+   "pkg_files_diff": [
+    "frost/config.py",
+    "frost/data_prep.py",
+    "frost/downstream_imputation.py",
+    "frost/io.py",
+    "frost/recoverable.py",
+    "frost/scgpt_worker.py",
+    "frost/verify.py"
+   ],
+   "cells_old": 3,
+   "cells_new": 3,
+   "cell_diffs": [
+    1
+   ]
+  }
+ },
+ "03c_usher_tma": {
+  "kernel": "03c_usher_tma",
+  "frozen_nbs": [
+   "03c_usher_tma.ipynb"
+  ],
+  "03c_usher_tma.ipynb": {
+   "pkg_files_diff": [
+    "frost/config.py",
+    "frost/data_prep.py",
+    "frost/downstream_imputation.py",
+    "frost/downstream_malignant.py",
+    "frost/em/upstream_usher.py",
+    "frost/io.py",
+    "frost/recoverable.py",
+    "frost/scgpt_worker.py",
+    "frost/verify.py"
+   ],
+   "cells_old": 3,
+   "cells_new": 3,
+   "cell_diffs": [
+    1,
+    2
+   ]
+  }
+ },
+ "04a_cpu_frost_heart": {
+  "kernel": "04a_cpu_frost_heart",
+  "frozen_nbs": [
+   "04a_cpu_frost_heart.ipynb"
+  ],
+  "04a_cpu_frost_heart.ipynb": {
+   "pkg_files_diff": [
+    "frost/config.py",
+    "frost/data_prep.py",
+    "frost/downstream_imputation.py",
+    "frost/downstream_malignant.py",
+    "frost/em/upstream_usher.py",
+    "frost/io.py",
+    "frost/recoverable.py",
+    "frost/scgpt_worker.py",
+    "frost/verify.py"
+   ],
+   "cells_old": 3,
+   "cells_new": 3,
+   "cell_diffs": [
+    1
+   ]
+  }
+ },
+ "04a_frost_kb1": {
+  "kernel": "04a_frost_kb1",
+  "frozen_nbs": [
+   "04a_frost_kb1.ipynb"
+  ],
+  "04a_frost_kb1.ipynb": {
+   "pkg_files_diff": [
+    "frost/config.py",
+    "frost/data_prep.py",
+    "frost/downstream_imputation.py",
+    "frost/downstream_malignant.py",
+    "frost/em/upstream_usher.py",
+    "frost/io.py",
+    "frost/recoverable.py",
+    "frost/scgpt_worker.py",
+    "frost/verify.py"
+   ],
+   "cells_old": 3,
+   "cells_new": 3,
+   "cell_diffs": [
+    1
+   ]
+  }
+ },
+ "04b1_frost_spatch_coad": {
+  "kernel": "04b1_frost_spatch_coad",
+  "frozen_nbs": [
+   "04b1_frost_spatch_coad.ipynb"
+  ],
+  "04b1_frost_spatch_coad.ipynb": {
+   "pkg_files_diff": [
+    "frost/config.py",
+    "frost/data_prep.py",
+    "frost/downstream_imputation.py",
+    "frost/io.py",
+    "frost/recoverable.py",
+    "frost/scgpt_worker.py",
+    "frost/verify.py"
+   ],
+   "cells_old": 3,
+   "cells_new": 3,
+   "cell_diffs": [
+    1
+   ]
+  }
+ },
+ "04b2_frost_spatch_ov": {
+  "kernel": "04b2_frost_spatch_ov",
+  "frozen_nbs": [
+   "04b2_frost_spatch_ov.ipynb"
+  ],
+  "04b2_frost_spatch_ov.ipynb": {
+   "pkg_files_diff": [
+    "frost/config.py",
+    "frost/data_prep.py",
+    "frost/downstream_imputation.py",
+    "frost/io.py",
+    "frost/recoverable.py",
+    "frost/scgpt_worker.py",
+    "frost/verify.py"
+   ],
+   "cells_old": 3,
+   "cells_new": 3,
+   "cell_diffs": [
+    1
+   ]
+  }
+ },
+ "04b3_frost_spatch_hcc": {
+  "kernel": "04b3_frost_spatch_hcc",
+  "frozen_nbs": [
+   "04b3_frost_spatch_hcc.ipynb"
+  ],
+  "04b3_frost_spatch_hcc.ipynb": {
+   "pkg_files_diff": [
+    "frost/config.py",
+    "frost/data_prep.py",
+    "frost/downstream_imputation.py",
+    "frost/io.py",
+    "frost/recoverable.py",
+    "frost/scgpt_worker.py",
+    "frost/verify.py"
+   ],
+   "cells_old": 3,
+   "cells_new": 3,
+   "cell_diffs": [
+    1
+   ]
+  }
+ },
+ "04c_frost_tma": {
+  "kernel": "04c_frost_tma",
+  "frozen_nbs": [
+   "04c_frost_tma.ipynb"
+  ],
+  "04c_frost_tma.ipynb": {
+   "pkg_files_diff": [
+    "frost/config.py",
+    "frost/data_prep.py",
+    "frost/downstream_imputation.py",
+    "frost/downstream_malignant.py",
+    "frost/em/upstream_usher.py",
+    "frost/io.py",
+    "frost/recoverable.py",
+    "frost/scgpt_worker.py",
+    "frost/verify.py"
+   ],
+   "cells_old": 3,
+   "cells_new": 3,
+   "cell_diffs": [
+    0,
+    1,
+    2
+   ]
+  }
+ },
+ "05a_metrics_tables": {
+  "kernel": "05a_metrics_tables",
+  "frozen_nbs": [
+   "05a1_metrics_pairs_00_07.ipynb",
+   "05a2_metrics_pairs_08_15.ipynb",
+   "05a3_metrics_pairs_16_24.ipynb",
+   "05a4_metrics_agg.ipynb"
+  ],
+  "05a1_metrics_pairs_00_07.ipynb": {
+   "pkg_files_diff": [
+    "frost/config.py",
+    "frost/data_prep.py",
+    "frost/verify.py"
+   ],
+   "cells_old": 4,
+   "cells_new": 4,
+   "cell_diffs": [
+    0,
+    2,
+    3
+   ]
+  },
+  "05a2_metrics_pairs_08_15.ipynb": {
+   "pkg_files_diff": [
+    "frost/config.py",
+    "frost/data_prep.py",
+    "frost/verify.py"
+   ],
+   "cells_old": 4,
+   "cells_new": 4,
+   "cell_diffs": [
+    0,
+    2,
+    3
+   ]
+  },
+  "05a3_metrics_pairs_16_24.ipynb": {
+   "pkg_files_diff": [
+    "frost/config.py",
+    "frost/data_prep.py",
+    "frost/verify.py"
+   ],
+   "cells_old": 4,
+   "cells_new": 4,
+   "cell_diffs": [
+    0,
+    2,
+    3
+   ]
+  },
+  "05a4_metrics_agg.ipynb": {
+   "pkg_files_diff": [
+    "frost/config.py",
+    "frost/data_prep.py",
+    "frost/verify.py"
+   ],
+   "cells_old": 4,
+   "cells_new": 4,
+   "cell_diffs": [
+    0,
+    2,
+    3
+   ]
+  }
+ },
+ "05b_gate_benchmark": {
+  "kernel": "05b_gate_benchmark",
+  "frozen_nbs": [
+   "05b_gate_benchmark.ipynb"
+  ],
+  "05b_gate_benchmark.ipynb": {
+   "pkg_files_diff": [
+    "frost/config.py",
+    "frost/data_prep.py",
+    "frost/scgpt_worker.py",
+    "frost/verify.py"
+   ],
+   "cells_old": 5,
+   "cells_new": 5,
+   "cell_diffs": []
+  }
+ },
+ "06_downstream_malignant": {
+  "kernel": "06_downstream_malignant",
+  "frozen_nbs": [
+   "06_downstream_malignant.ipynb"
+  ],
+  "06_downstream_malignant.ipynb": {
+   "pkg_files_diff": [
+    "frost/config.py",
+    "frost/data_prep.py",
+    "frost/downstream_imputation.py",
+    "frost/io.py",
+    "frost/recoverable.py",
+    "frost/scgpt_worker.py",
+    "frost/verify.py"
+   ],
+   "cells_old": 4,
+   "cells_new": 4,
+   "cell_diffs": []
+  }
+ },
+ "07a1_imp_cv_dlpfc_tma": {
+  "kernel": "07a1_imp_cv_dlpfc_tma",
+  "frozen_nbs": [
+   "07a1_imp_cv_dlpfc_tma.ipynb"
+  ],
+  "07a1_imp_cv_dlpfc_tma.ipynb": {
+   "pkg_files_diff": [
+    "frost/config.py",
+    "frost/data_prep.py",
+    "frost/verify.py"
+   ],
+   "cells_old": 4,
+   "cells_new": 4,
+   "cell_diffs": [
+    1
+   ]
+  }
+ },
+ "07a2_imp_cv_heart_nsclc": {
+  "kernel": "07a2_imp_cv_heart_nsclc",
+  "frozen_nbs": [
+   "07a2_imp_cv_heart_nsclc.ipynb"
+  ],
+  "07a2_imp_cv_heart_nsclc.ipynb": {
+   "pkg_files_diff": [
+    "frost/config.py",
+    "frost/data_prep.py",
+    "frost/downstream_imputation.py",
+    "frost/io.py",
+    "frost/recoverable.py",
+    "frost/scgpt_worker.py",
+    "frost/verify.py"
+   ],
+   "cells_old": 4,
+   "cells_new": 4,
+   "cell_diffs": [
+    1,
+    2
+   ]
+  }
+ },
+ "07a3_imp_cv_coad_pca": {
+  "kernel": "07a3_imp_cv_coad_pca",
+  "frozen_nbs": [
+   "07a3_imp_cv_coad_pca.ipynb"
+  ],
+  "07a3_imp_cv_coad_pca.ipynb": {
+   "pkg_files_diff": [
+    "frost/config.py",
+    "frost/data_prep.py",
+    "frost/downstream_imputation.py",
+    "frost/io.py",
+    "frost/recoverable.py",
+    "frost/scgpt_worker.py",
+    "frost/verify.py"
+   ],
+   "cells_old": 4,
+   "cells_new": 4,
+   "cell_diffs": [
+    1,
+    2
+   ]
+  }
+ },
+ "07a4_imp_cv_coad_scgpt": {
+  "kernel": "07a4_imp_cv_coad_scgpt",
+  "frozen_nbs": [
+   "07a4_imp_cv_coad_scgpt.ipynb"
+  ],
+  "07a4_imp_cv_coad_scgpt.ipynb": {
+   "pkg_files_diff": [
+    "frost/config.py",
+    "frost/data_prep.py",
+    "frost/verify.py"
+   ],
+   "cells_old": 4,
+   "cells_new": 4,
+   "cell_diffs": [
+    1
+   ]
+  }
+ },
+ "07a5_imp_cv_ov_hcc": {
+  "kernel": "07a5_imp_cv_ov_hcc",
+  "frozen_nbs": [
+   "07a5_imp_cv_ov_hcc.ipynb"
+  ],
+  "07a5_imp_cv_ov_hcc.ipynb": {
+   "pkg_files_diff": [
+    "frost/config.py",
+    "frost/data_prep.py",
+    "frost/verify.py"
+   ],
+   "cells_old": 4,
+   "cells_new": 4,
+   "cell_diffs": [
+    1
+   ]
+  }
+ },
+ "07b_downstream_imputation_oop": {
+  "kernel": "07b_downstream_imputation_oop",
+  "frozen_nbs": [
+   "07b_downstream_imputation_oop.ipynb"
+  ],
+  "07b_downstream_imputation_oop.ipynb": {
+   "pkg_files_diff": [
+    "frost/config.py",
+    "frost/data_prep.py",
+    "frost/downstream_imputation.py",
+    "frost/io.py",
+    "frost/recoverable.py",
+    "frost/scgpt_worker.py",
+    "frost/verify.py"
+   ],
+   "cells_old": 4,
+   "cells_new": 4,
+   "cell_diffs": []
+  }
+ }
+}

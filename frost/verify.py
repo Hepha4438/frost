@@ -225,6 +225,8 @@ def compare_imputation_seed0(
             obs = float(p_row[col]) if (has_row and col in p_row.index) else np.nan
             diff = (obs - exp) if np.isfinite(obs) else np.nan
             status = "MISSING" if np.isnan(obs) else ("PASS" if abs(diff) <= tol else "FAIL")
+            if np.isnan(exp) and np.isnan(obs):   # metric undefined on both sides (e.g. too few bins at this level)
+                status, diff = "PASS", 0.0
             rows.append({
                 "suite": "imputation_cv",
                 "pair": f"{r['pair_id']}[{r['level']}]",
@@ -273,6 +275,56 @@ def compare_oop_seed0(
                 "abs_diff": abs(diff) if np.isfinite(diff) else np.nan,
                 "status": status,
             })
+    return pd.DataFrame(rows)
+
+
+RELEASE_BIT_TOL = 1e-12
+
+
+def compare_release_run(
+    produced_df: pd.DataFrame,
+    release_csv_path: str,
+    keys: List[str],
+    suite: str,
+    tol: float = RELEASE_BIT_TOL,
+) -> pd.DataFrame:
+    """Compare a produced table with the output of the release run (same table, same columns) cell by cell.
+
+    Numeric cells must agree within `tol` (bit-equal in practice; two NaN count as equal), other cells must be equal.
+    Rows present on one side only are reported as MISSING.
+    """
+    ref = pd.read_csv(release_csv_path)
+    cols = [c for c in ref.columns if c in produced_df.columns and c not in keys]
+    prod = produced_df.drop_duplicates(subset=keys).set_index(keys)
+    rows: List[Dict[str, Any]] = []
+    for _, r in ref.iterrows():
+        key = tuple(r[k] for k in keys)
+        key = key[0] if len(key) == 1 else key
+        name = "|".join(str(r[k]) for k in keys)
+        has = key in prod.index
+        for col in cols:
+            exp, obs = r[col], (prod.loc[key, col] if has else np.nan)
+            e_num, o_num = isinstance(exp, (int, float, np.number)) and not isinstance(exp, (bool, np.bool_)), isinstance(obs, (int, float, np.number)) and not isinstance(obs, (bool, np.bool_))
+            if not has:
+                status, diff = "MISSING", np.nan
+            elif e_num and o_num:
+                if np.isnan(exp) and np.isnan(obs):
+                    status, diff = "PASS", 0.0
+                else:
+                    diff = float(obs) - float(exp)
+                    status = "PASS" if np.isfinite(diff) and abs(diff) <= tol else "FAIL"
+            else:
+                status, diff = ("PASS" if str(exp) == str(obs) else "FAIL"), np.nan
+            rows.append({"suite": suite, "pair": name, "arm": "", "metric": col,
+                         "expected": exp if e_num else np.nan, "observed": obs if o_num else np.nan,
+                         "diff": diff, "abs_diff": abs(diff) if np.isfinite(diff) else (0.0 if status == "PASS" else np.nan), "status": status})
+    # produced rows that the release run did not have
+    ref_keys = set(tuple(x) for x in ref[keys].itertuples(index=False, name=None))
+    for key in prod.index:
+        k = key if isinstance(key, tuple) else (key,)
+        if k not in ref_keys:
+            rows.append({"suite": suite, "pair": "|".join(str(x) for x in k), "arm": "", "metric": "(row not in release run)",
+                         "expected": np.nan, "observed": np.nan, "diff": np.nan, "abs_diff": np.nan, "status": "MISSING"})
     return pd.DataFrame(rows)
 
 

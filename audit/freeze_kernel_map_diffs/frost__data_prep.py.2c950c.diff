@@ -1,0 +1,49 @@
+--- pushed
++++ frozen
+@@ -720,0 +721 @@
++        subprocess.run(["git", "-C", scgpt_repo_dir, "checkout", "-q", SOURCE_REGISTRY["scgpt_spatial_v1"]["commit"]], check=True, timeout=300)
+@@ -1342 +1343 @@
+-    timeout_s: int = 45 * 60,
++    timeout_s: int = 100 * 60,
+@@ -1348 +1349 @@
+-    `timeout_s` turns a hang into an error and the worker dumps all thread stacks every 15 min (faulthandler).
++    `timeout_s` turns a hang into one retry, then an error; the worker dumps all thread stacks every 15 min (faulthandler).
+@@ -1367 +1368 @@
+-        job = os.path.join(out_dir, f"_job_{tissue}_{query_assay}.pkl")
++        job = os.path.join(out_dir, f"_job_{tissue}_{query_assay}_{os.getpid()}.pkl")
+@@ -1375 +1376,34 @@
+-        subprocess.run([sys.executable, "-m", "frost.scgpt_worker", job], env=env, check=True, timeout=timeout_s)
++        import collections
++        import threading
++        cmd = [sys.executable, "-m", "frost.scgpt_worker", job]
++        for attempt in (1, 2):   # one retry after a timeout OR a non-zero exit (negative = killed by signal); folds already on disk are reused
++            tail = collections.deque(maxlen=60)
++            proc = subprocess.Popen(cmd, env=env, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True, bufsize=1, errors="replace")
++
++            def _pump(p=proc, t=tail):
++                for line in p.stdout:
++                    t.append(line.rstrip("\n"))
++                    print(line, end="", flush=True)
++
++            th = threading.Thread(target=_pump, daemon=True)
++            th.start()
++            reason = None
++            try:
++                rc = proc.wait(timeout=timeout_s)
++            except subprocess.TimeoutExpired:
++                proc.kill()
++                proc.wait()
++                rc, reason = None, f"timed out after {timeout_s}s"
++            th.join(timeout=30)
++            if rc == 0:
++                break
++            if reason is None:
++                reason = f"exit code {rc}" + (f" (killed by signal {-rc})" if rc < 0 else "")
++            done = [fi for fi, fp in enumerate(fps) if os.path.exists(fp)]
++            print(f"[scGPT-masked] {tissue}:{query_assay} worker failed: {reason} (attempt {attempt}/2); folds on disk: {done}; last worker output:\n  "
++                  + "\n  ".join(list(tail)[-25:]), flush=True)
++            if attempt == 2:
++                if rc is None:
++                    raise subprocess.TimeoutExpired(cmd, timeout_s)
++                raise subprocess.CalledProcessError(rc, cmd, output="\n".join(tail))
++            print(f"[scGPT-masked] {tissue}:{query_assay} retrying once, reusing folds {done}", flush=True)

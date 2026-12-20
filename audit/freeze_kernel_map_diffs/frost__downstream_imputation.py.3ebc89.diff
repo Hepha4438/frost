@@ -1,0 +1,16 @@
+--- pushed
++++ frozen
+@@ -10,0 +11 @@
++import time
+@@ -555,0 +557 @@
++    print(f"[{pair_id}] precomputing niche matrices ...", flush=True)
+@@ -576,0 +579 @@
++    _t_cv = time.time()
+@@ -577,0 +581 @@
++        print(f"[{pair_id}] fold {fi}: PCA on kept genes ({time.time() - _t_cv:.0f}s)", flush=True)
+@@ -635,0 +640 @@
++            print(f"[{pair_id}] fold {fi}: LR auxiliary labels ({time.time() - _t_cv:.0f}s)", flush=True)
+@@ -639,0 +645 @@
++                print(f"[{pair_id}] fold {fi}: USHER seed {sd} start ({time.time() - _t_cv:.0f}s)", flush=True)
+@@ -648,0 +655 @@
++            print(f"[{pair_id}] fold {fi}: FROST aux labels + niche PCA ({time.time() - _t_cv:.0f}s)", flush=True)

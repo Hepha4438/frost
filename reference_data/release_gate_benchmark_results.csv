@@ -1,0 +1,79 @@
+dataset,combo,rep,real_on,shuf_on,lam_real,w_real,k_real,lam_shuf,w_shuf,k_shuf
+SPATCH COAD,cosmx6k/pca,pca,False,True,100.0,0.0,0,0.1,29.208,9
+SPATCH COAD,visiumhd_ff/scgpt,scgpt,False,False,100.0,0.0,0,100.0,0.0,0
+SPATCH COAD,visiumhd_ffpe/pca,pca,True,False,1.0,2.472,10,100.0,0.0,0
+SPATCH COAD,stereoseq/scgpt,scgpt,False,False,100.0,0.0,0,100.0,0.0,0
+SPATCH COAD,visiumhd_ff/pca,pca,False,False,100.0,0.0,0,100.0,0.0,0
+SPATCH COAD,stereoseq/pca,pca,False,False,100.0,0.0,0,100.0,0.0,0
+SPATCH OV,cosmx6k/pca,pca,False,False,100.0,0.0,0,100.0,0.0,0
+SPATCH OV,visiumhd_ff/scgpt,scgpt,False,False,100.0,0.0,0,100.0,0.0,0
+SPATCH OV,visiumhd_ffpe/scgpt,scgpt,False,False,100.0,0.0,0,100.0,0.0,0
+SPATCH OV,stereoseq/scgpt,scgpt,False,False,100.0,0.0,0,100.0,0.0,0
+SPATCH OV,visiumhd_ff/pca,pca,False,True,100.0,0.0,0,1.0,0.16,9
+SPATCH OV,visiumhd_ffpe/pca,pca,False,True,100.0,0.0,0,0.1,34.535,10
+SPATCH OV,stereoseq/pca,pca,False,False,100.0,0.0,0,100.0,0.0,0
+SPATCH HCC,cosmx6k/pca,pca,False,False,100.0,0.0,0,100.0,0.0,0
+SPATCH HCC,visiumhd_ff/pca,pca,False,False,3.0,0.0,0,100.0,0.0,0
+SPATCH HCC,visiumhd_ffpe/scgpt,scgpt,False,False,100.0,0.0,0,100.0,0.0,0
+SPATCH HCC,stereoseq/scgpt,scgpt,False,False,100.0,0.0,0,100.0,0.0,0
+SPATCH HCC,visiumhd_ffpe/pca,pca,False,False,100.0,0.0,0,100.0,0.0,0
+SPATCH HCC,stereoseq/pca,pca,False,False,100.0,0.0,0,100.0,0.0,0
+DLPFC,dlpfc151509/pca,pca,True,False,0.01,548.684,7,100.0,0.0,0
+DLPFC,dlpfc151509/scgpt,scgpt,True,False,0.1,662.776,6,100.0,0.0,0
+DLPFC,dlpfc151672/pca,pca,True,False,1.0,430.761,7,100.0,0.0,0
+DLPFC,dlpfc151672/scgpt,scgpt,True,False,0.1,662.776,6,100.0,0.0,0
+DLPFC,dlpfc_q5292/pca,pca,True,False,0.01,459.096,7,100.0,0.0,0
+DLPFC,dlpfc_q5292/scgpt,scgpt,True,False,0.1,662.776,6,100.0,0.0,0
+NSCLC,lung13/pca,pca,False,False,100.0,0.0,0,100.0,0.0,0
+NSCLC,lung13/scgpt,scgpt,False,False,100.0,0.0,0,100.0,0.0,0
+Cervilla lung,visiumhd/pca,pca,False,False,100.0,0.0,0,100.0,0.0,0
+Cervilla lung,visiumhd/scgpt,scgpt,False,False,100.0,0.0,0,100.0,0.0,0
+Cervilla ovary,visiumhd/pca,pca,False,False,100.0,0.0,0,100.0,0.0,0
+Cervilla ovary,visiumhd/scgpt,scgpt,False,False,100.0,0.0,0,100.0,0.0,0
+Cervilla lymphoma,visiumhd/pca,pca,False,False,100.0,0.0,0,100.0,0.0,0
+Cervilla lymphoma,visiumhd/scgpt,scgpt,False,False,100.0,0.0,0,100.0,0.0,0
+Cervilla CRC,visiumhd/pca,pca,False,False,100.0,0.0,0,100.0,0.0,0
+Cervilla CRC,visiumhd/scgpt,scgpt,False,False,100.0,0.0,0,100.0,0.0,0
+10x CRC P1,visiumhd/pca,pca,False,False,100.0,0.0,0,100.0,0.0,0
+10x CRC P2,visiumhd/pca,pca,False,False,100.0,0.0,0,100.0,0.0,0
+10x CRC P5,visiumhd/pca,pca,False,False,100.0,0.0,0,100.0,0.0,0
+tTMA1 bladder,merscope/pca,pca,False,False,100.0,0.0,0,100.0,0.0,0
+tTMA1 CRC,merscope/pca,pca,True,False,0.1,9.699,5,100.0,0.0,0
+tTMA1 HNSCC,merscope/pca,pca,False,False,100.0,0.0,0,100.0,0.0,0
+tTMA1 melanoma,merscope/pca,pca,False,False,100.0,0.0,0,100.0,0.0,0
+tTMA1 BRC,cosmx/pca,pca,False,False,100.0,0.0,0,100.0,0.0,0
+tTMA1 BRC,merscope/pca,pca,False,False,100.0,0.0,0,100.0,0.0,0
+tTMA1 NSCLC,cosmx/pca,pca,False,False,100.0,0.0,0,100.0,0.0,0
+tTMA1 NSCLC,merscope/pca,pca,False,False,100.0,0.0,0,100.0,0.0,0
+tTMA1 OV,cosmx/pca,pca,False,False,100.0,0.0,0,100.0,0.0,0
+tTMA1 OV,merscope/pca,pca,False,False,100.0,0.0,0,100.0,0.0,0
+tTMA2 non-Hodgkin,cosmx/pca,pca,True,False,0.1,17.883,4,100.0,0.0,0
+tTMA2 colon,cosmx/pca,pca,True,False,1.0,0.091,4,100.0,0.0,0
+tTMA2 DCIS,cosmx/pca,pca,False,False,100.0,0.0,0,100.0,0.0,0
+tTMA2 pancreas,cosmx/pca,pca,False,False,100.0,0.0,0,100.0,0.0,0
+tTMA2 kidney,cosmx/pca,pca,True,False,0.1,41.874,5,1.0,0.0,0
+tTMA2 renal,cosmx/pca,pca,False,True,100.0,0.0,0,0.1,4.655,2
+tTMA2 SCC,cosmx/pca,pca,False,False,100.0,0.0,0,100.0,0.0,0
+tTMA2 bladder,cosmx/pca,pca,False,False,100.0,0.0,0,100.0,0.0,0
+tTMA2 ovarian,cosmx/pca,pca,False,True,100.0,0.0,0,1.0,0.125,3
+tTMA2 liver,cosmx/pca,pca,False,False,100.0,0.0,0,100.0,0.0,0
+tTMA2 LN B-cell,cosmx/pca,pca,False,True,100.0,0.0,0,0.1,65.432,5
+tTMA2 melanoma,cosmx/pca,pca,False,False,100.0,0.0,0,100.0,0.0,0
+nTMA bladder,cosmx/pca,pca,True,False,0.01,7.988,5,100.0,0.0,0
+nTMA colon,cosmx/pca,pca,False,False,100.0,0.0,0,100.0,0.0,0
+nTMA heart,cosmx/pca,pca,False,False,100.0,0.0,0,100.0,0.0,0
+nTMA kidney,cosmx/pca,pca,False,False,100.0,0.0,0,100.0,0.0,0
+nTMA liver,cosmx/pca,pca,True,False,0.1,6.361,5,100.0,0.0,0
+nTMA ovarian,cosmx/pca,pca,True,False,0.01,41.332,3,100.0,0.0,0
+nTMA prostate,cosmx/pca,pca,True,False,0.1,17.151,6,100.0,0.0,0
+nTMA skin,cosmx/pca,pca,True,True,0.1,132.063,6,0.1,22.088,5
+nTMA thyroid,cosmx/pca,pca,False,False,100.0,0.0,0,100.0,0.0,0
+tim hrtah1,q/pca,pca,True,False,1.0,197.584,31,100.0,0.0,0
+tim hrtah6,q/pca,pca,True,False,1.0,208.628,32,100.0,0.0,0
+tim hrtav14,q/pca,pca,True,False,1.0,256.298,35,100.0,0.0,0
+tim hrtd3,q/pca,pca,True,False,1.0,216.901,31,100.0,0.0,0
+tim hrtd7,q/pca,pca,True,False,1.0,209.117,31,100.0,0.0,0
+tim hrtd8,q/pca,pca,True,False,1.0,205.82,30,100.0,0.0,0
+RCC rccpd45816,q/pca,pca,True,False,1.0,168.45,21,100.0,0.0,0
+RCC rccpd47171,q/pca,pca,True,False,1.0,221.856,22,100.0,0.0,0
+RCC rccpd47512,q/pca,pca,True,False,1.0,181.266,24,100.0,0.0,0

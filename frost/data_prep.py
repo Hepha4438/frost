@@ -718,6 +718,7 @@ def compute_scgpt_embeddings_for_assay(
 
     if not os.path.isdir(scgpt_repo_dir):
         subprocess.run(["git", "clone", SOURCE_REGISTRY["scgpt_spatial_v1"]["repo_url"], scgpt_repo_dir], check=True, timeout=900)
+        subprocess.run(["git", "-C", scgpt_repo_dir, "checkout", "-q", SOURCE_REGISTRY["scgpt_spatial_v1"]["commit"]], check=True, timeout=300)
     if scgpt_repo_dir not in sys.path:
         sys.path.insert(0, scgpt_repo_dir)
 

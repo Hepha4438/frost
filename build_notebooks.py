@@ -106,6 +106,8 @@ import subprocess as _sp
 SGS_DIR = "/tmp/scGPT-spatial"
 if not os.path.isdir(SGS_DIR):
     _sp.run(["git", "clone", "-q", "https://github.com/bowang-lab/scGPT-spatial.git", SGS_DIR], check=True, timeout=900)
+_sp.run(["git", "-C", SGS_DIR, "checkout", "-q", "f9442d777ba47cd3dcac8253833a233ff5bf7262"], check=True, timeout=300)
+print("[scGPT-spatial] commit", _sp.check_output(["git", "-C", SGS_DIR, "rev-parse", "HEAD"], text=True).strip(), flush=True)
 if SGS_DIR not in sys.path:
     sys.path.insert(0, SGS_DIR)
 try:
@@ -186,18 +188,20 @@ def _iso(name: str, env: Dict[str, str], code: str, scgpt: bool = False) -> List
 
 
 
-def _iso_pairwise(name: str, env: Dict[str, str], code: str, n_pairs: int = 25) -> List[Dict[str, Any]]:
-    """Like `_iso` but the run cell launches one fresh process per pair (PAIR_IDX) then an AGG process; per-pair CSVs make it resumable."""
+def _iso_pairwise(name: str, env: Dict[str, str], code: str, n_pairs: int = 25, pairs=None, agg: bool = True) -> List[Dict[str, Any]]:
+    """Like `_iso` but the run cell launches one fresh process per pair (PAIR_IDX) then (agg=True) an AGG process; per-pair CSVs make it resumable.
+    `pairs` restricts the pair indices of this notebook (05a is split in 05a1-05a3 + the separate AGG notebook 05a4)."""
     cells = _iso(name, env, code)
     fn = f"_iso_{name}.py"
+    pairs = list(range(n_pairs)) if pairs is None else list(pairs)
     cells[1] = _code(
         "import os\n"
         f"_env = {env!r}\n"
-        f"for _i in range({n_pairs}):\n"
+        f"for _i in {pairs!r}:\n"
         "    if os.path.exists(os.path.join(WORK_DIR, 'out_metrics', f'metrics_pair_{_i:02d}.csv')):\n"
         "        print(f'[resume] pair {_i} already done'); continue\n"
-        f"    run_isolated({fn!r}, {{**_env, 'PAIR_IDX': str(_i)}})\n"
-        f"run_isolated({fn!r}, {{**_env, 'PAIR_IDX': 'AGG'}})"
+        f"    run_isolated({fn!r}, {{**_env, 'PAIR_IDX': str(_i)}})"
+        + (f"\nrun_isolated({fn!r}, {{**_env, 'PAIR_IDX': 'AGG'}})" if agg else "")
     )
     return cells
 
@@ -785,10 +789,7 @@ pd.DataFrame(meta_rows).to_csv(os.path.join(OUT_DIR, "frost_run_meta_s0.csv"), i
     # ------------------------------------------------------------------
     # 05a_metrics_tables
     # ------------------------------------------------------------------
-    paths.append(_save_nb("05a_metrics_tables", [
-        _md("# 05a — Benchmark Metric Evaluation (Table 3, Table S4/S5 Ladder, PAS10, PAS15)\n\nEvaluates all 25 benchmark pairs x 8 arms (`raw`, `center`, `CORAL`, `MNN-ref`, `USHER`, `FROST_1.0`, `FROST_1.0.3`, `FROST_1.0.5`) at `seed=0`, writes `metrics_25pairs_seed0.csv`, and writes the full 25x8 paper comparison table `metrics_25pairs_seed0_vs_paper.csv` flagging any `|diff| > 5e-4`."),
-        _code(boot_scib_ref),
-        *_iso_pairwise("05a", ENV_RUN45, '''import os, numpy as np, pandas as pd
+    _code_05a = '''import os, numpy as np, pandas as pd
 from frost.baselines import compute_mix_ref_indices
 from frost.config import ARMS_CANONICAL, BENCHMARK_25_PAIRS, DEFAULT_VERIFY_TOL
 from frost.data_prep import prepare_pair_representations
@@ -857,7 +858,7 @@ if not df.empty:
     print("\\n=== Mean Metrics Ladder (Seed 0) ===")
     print(ladder.reindex([a for a in ARMS_CANONICAL if a in ladder.index]).round(4).to_string())
 
-    ref_csv = os.path.join(WORK_DIR, "reference_data", "per_seed_25pairs.csv")
+    ref_csv = os.path.join(WORK_DIR, "reference_data", "per_seed_25pairs_v2.csv")
     if os.path.exists(ref_csv):
         cmp_df = compare_25pairs_seed0(df, ref_csv, tol=DEFAULT_VERIFY_TOL)
         cmp_df["exceeds_5e4"] = cmp_df["status"] != "PASS"
@@ -875,7 +876,34 @@ if not df.empty:
         n_fail = int((cmp_df["status"] != "PASS").sum())
         print(f"\\n=== 25x8 Paper Comparison (tol={DEFAULT_VERIFY_TOL}): PASS={n_pass} / {len(cmp_df)}, EXCEEDS_5e4={n_fail} ===")
         if n_fail:
-            print(cmp_df[cmp_df["exceeds_5e4"]].sort_values("abs_diff", ascending=False).head(40).to_string(index=False))'''),
+            print(cmp_df[cmp_df["exceeds_5e4"]].sort_values("abs_diff", ascending=False).head(40).to_string(index=False))'''
+    _md_05a = ("Evaluates the 25 benchmark pairs x 8 arms (`raw`, `center`, `CORAL`, `MNN-ref`, `USHER`, `FROST_1.0`, `FROST_1.0.3`, `FROST_1.0.5`) at `seed=0`. "
+               "The evaluation is split in three CPU notebooks `05a1` (pairs 0-7), `05a2` (pairs 8-15), `05a3` (pairs 16-24) that write one `out_metrics/metrics_pair_XX.csv` per pair "
+               "(one fresh process per pair, same code and environment as the single notebook), and the notebook `05a4_metrics_agg` merges the 25 per-pair CSVs into "
+               "`metrics_25pairs_seed0.csv` and `metrics_25pairs_seed0_vs_paper.csv` (flags any `|diff| > 5e-4` against `per_seed_25pairs_v2.csv`).")
+    for _slug, _lo, _hi in (("05a1_metrics_pairs_00_07", 0, 8), ("05a2_metrics_pairs_08_15", 8, 16), ("05a3_metrics_pairs_16_24", 16, 25)):
+        paths.append(_save_nb(_slug, [
+            _md(f"# {_slug[:4]} - Benchmark Metric Evaluation, pairs {_lo}-{_hi - 1}\n\n" + _md_05a),
+            _code(boot_scib_ref),
+            *_iso_pairwise("05a", ENV_RUN45, _code_05a, pairs=range(_lo, _hi), agg=False),
+        ]))
+    _agg_cells = _iso_pairwise("05a", ENV_RUN45, _code_05a, pairs=[], agg=True)
+    _agg_cells[1] = _code(
+        "import glob, os, shutil\n"
+        f"_env = {ENV_RUN45!r}\n"
+        "_root = os.environ.get('FROST_INPUT_ROOT', '/kaggle/input')\n"
+        "_out = os.path.join(WORK_DIR, 'out_metrics'); os.makedirs(_out, exist_ok=True)\n"
+        "for _i in range(25):\n"
+        "    _f = f'metrics_pair_{_i:02d}.csv'\n"
+        "    _c = sorted(set(glob.glob(os.path.join(_root, '**', 'out_metrics', _f), recursive=True)))\n"
+        "    assert len(_c) == 1, (_f, _c)   # exactly one copy among the attached 05a1-05a3 outputs\n"
+        "    shutil.copy(_c[0], os.path.join(_out, _f))\n"
+        "run_isolated('_iso_05a.py', {**_env, 'PAIR_IDX': 'AGG'})"
+    )
+    paths.append(_save_nb("05a4_metrics_agg", [
+        _md("# 05a4 - Merge of the per-pair metric tables of 05a1-05a3\n\nAttach the outputs of 05a1, 05a2 and 05a3. Copies the 25 `metrics_pair_XX.csv` (exactly one copy of each is required), then merges them in pair order exactly as the single notebook did.\n\n" + _md_05a),
+        _code(boot_scib_ref),
+        *_agg_cells,
     ]))
 
     # ------------------------------------------------------------------
@@ -1454,12 +1482,12 @@ print(df_oop[df_oop["k"] == 10].round(4).to_string(index=False))'''),
     # 08_verify
     # ------------------------------------------------------------------
     paths.append(_save_nb("08_verify", [
-        _md("# 08 — Verification Against Paper Data (`|diff| <= 5e-4`, Seed 0)\n\nCompares all seed-0 outputs from notebooks 02–07 against paper reference tables (`per_seed_25pairs.csv`, `gate_86rows.csv` excluding dropped SEA-AD, `tma_metrics.csv`, `pair_seed_level_summary.csv`, `oop_summary_all.csv`) and reports a PASS/FAIL table and diagnostics."),
+        _md("# 08 — Verification (Seed 0): paper v2 numbers (`|diff| <= 5e-4`) and bit-level agreement with the release run (`|diff| <= 1e-12`)\n\nCompares all seed-0 outputs from notebooks 02–07 (1) against the paper reference tables (`per_seed_25pairs_v2.csv`, `gate_86rows.csv` excluding dropped SEA-AD, `tma_metrics.csv`, `pair_seed_level_summary_v2.csv`, `oop_summary_all.csv`; tolerance 5e-4) and (2) against the tables of the release run kept in `reference_data/release_*.csv` (suites `release_*`; tolerance 1e-12, NaN equals NaN), and reports a PASS/FAIL table and diagnostics."),
         _code(boot_verify),
         _code('''import glob, os, pandas as pd
 from frost.config import DEFAULT_VERIFY_TOL
 from frost.io import find_path
-from frost.verify import compare_25pairs_seed0, compare_gate_86, compare_imputation_seed0, compare_malignant_tables_seed0, compare_oop_seed0, compare_tma_malignant_seed0, summarize_verification
+from frost.verify import compare_25pairs_seed0, compare_gate_86, compare_imputation_seed0, compare_malignant_tables_seed0, compare_oop_seed0, compare_release_run, compare_tma_malignant_seed0, summarize_verification
 
 OUT_DIR = os.path.join(WORK_DIR, "out_verify")
 os.makedirs(OUT_DIR, exist_ok=True)
@@ -1479,12 +1507,12 @@ if shard_csvs:
 
 checks = []
 for name, fn, prod_pat, ref_name, extra in [
-    ("benchmark_25pairs", compare_25pairs_seed0, "metrics_25pairs_seed0.csv", "per_seed_25pairs.csv", {}),
+    ("benchmark_25pairs", compare_25pairs_seed0, "metrics_25pairs_seed0.csv", "per_seed_25pairs_v2.csv", {}),
     ("gate_78", compare_gate_86, "gate_benchmark_results.csv", "gate_86rows.csv", {}),
     ("malignant_tma", compare_tma_malignant_seed0, "tma_metrics_s0.csv", "tma_metrics.csv", {}),
     ("malignant_primary", compare_malignant_tables_seed0, "malignant_cell_tables_s0.csv", "primary_tier1_tier2b.csv", {"suite_name": "malignant_primary"}),
     ("malignant_supp_tier2a", compare_malignant_tables_seed0, "malignant_cell_tables_s0.csv", "supp_tier2a_12pairs.csv", {"suite_name": "malignant_tier2a"}),
-    ("imputation_cv", compare_imputation_seed0, "pair_seed_level_summary_s0.csv", "pair_seed_level_summary.csv", {}),
+    ("imputation_cv", compare_imputation_seed0, "pair_seed_level_summary_s0.csv", "pair_seed_level_summary_v2.csv", {}),
     ("imputation_oop", compare_oop_seed0, "oop_summary_all_s0.csv", "oop_summary_all.csv", {}),
 ]:
     if name == "imputation_cv" and os.path.exists(imp_merged_path):
@@ -1496,6 +1524,23 @@ for name, fn, prod_pat, ref_name, extra in [
         print(f"[SKIP] {name}: prod={p_prod} | ref={p_ref}")
         continue
     checks.append(fn(pd.read_csv(p_prod), p_ref, tol=TOL, **extra))
+
+# Second criterion: bit-level (<= RELEASE_TOL) agreement of the public rerun with the release run (tables of the release kernels, reference_data/release_*.csv)
+RELEASE_TOL = 1e-12
+for suite, prod_pat, ref_name, keys in [
+    ("release_benchmark_25pairs", "metrics_25pairs_seed0.csv", "release_metrics_25pairs_seed0.csv", ["pair", "arm"]),
+    ("release_gate_78", "gate_benchmark_results.csv", "release_gate_benchmark_results.csv", ["dataset", "combo", "rep"]),
+    ("release_malignant_tma", "tma_metrics_s0.csv", "release_tma_metrics_s0.csv", ["scope", "level", "arm", "seed"]),
+    ("release_malignant_tables", "malignant_cell_tables_s0.csv", "release_malignant_cell_tables_s0.csv", ["tissue", "combo", "task", "classifier", "arm", "seed"]),
+    ("release_imputation_cv", "pair_seed_level_summary_s0.csv", "release_pair_seed_level_summary.csv", ["pair_id", "method", "seed", "level"]),
+    ("release_imputation_oop", "oop_summary_all_s0.csv", "release_oop_summary_all_s0.csv", ["method", "seed", "k", "bin_um"]),
+]:
+    p_prod = imp_merged_path if (suite == "release_imputation_cv" and os.path.exists(imp_merged_path)) else find_path([prod_pat])
+    p_ref = os.path.join(REF_DIR, ref_name)
+    if p_prod is None or not os.path.exists(p_ref):
+        print(f"[SKIP] {suite}: prod={p_prod} | ref={p_ref}")
+        continue
+    checks.append(compare_release_run(pd.read_csv(p_prod), p_ref, keys, suite, tol=RELEASE_TOL))
 
 if checks:
     df_all = pd.concat(checks, ignore_index=True)

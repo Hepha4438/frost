@@ -1,0 +1,11 @@
+--- pushed
++++ frozen
+@@ -628,3 +628,5 @@
+-            req = urllib.request.Request(source_data_zip_url, headers={"User-Agent": "FROST-TMA/1.0"})
+-            with urllib.request.urlopen(req, timeout=60) as resp:
+-                payload = resp.read()
++            from frost.data_prep import download_file
++            import tempfile
++            _zp = download_file(source_data_zip_url, os.path.join(tempfile.mkdtemp(), "Source_Data.zip"), timeout=60, max_seconds=900)
++            with open(_zp, "rb") as _fh:
++                payload = _fh.read()

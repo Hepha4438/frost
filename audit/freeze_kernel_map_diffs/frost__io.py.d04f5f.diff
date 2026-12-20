@@ -1,0 +1,24 @@
+--- pushed
++++ frozen
+@@ -209,0 +210,7 @@
++        if part.startswith("emb_"):
++            # `<P>/emb_*/`: if P holds lite dirs of other tissues but none of this tissue, the embedding belongs to another tissue
++            # (e.g. cvlung/emb_scgpt/visiumhd_obs.csv must not be used for cvcrc1/visiumhd; assay names collide across tissues)
++            base = os.sep.join(parts[:i])
++            lites = [d for d in glob.glob(os.path.join(base, "scen1_*_lite")) + glob.glob(os.path.join(base, "spatch_*_lite"))]
++            if lites and not any(os.path.basename(d) in (f"scen1_{tissue}_lite", f"spatch_{tissue}_lite") for d in lites):
++                return False
+@@ -395,0 +403 @@
++    generate_if_missing: bool = False,
+@@ -405,0 +414,6 @@
++    if path is None and generate_if_missing and tissue in ("coad", "ov", "hcc"):
++        # SPATCH lite prepared without the file: regenerate with the run04b section C logic (cached in /tmp)
++        path = os.path.join("/tmp", f"frost_recoverable_{tissue}", "recoverable_classes.json")
++        if not os.path.exists(path):
++            from .recoverable import write_recoverable_json
++            path = write_recoverable_json(tissue, os.path.dirname(path), roots=roots)
+@@ -417,0 +432 @@
++    generate_if_missing: bool = False,
+@@ -420 +435 @@
+-    data = load_all_recoverable_classes(tissue, roots=roots)
++    data = load_all_recoverable_classes(tissue, roots=roots, generate_if_missing=generate_if_missing)

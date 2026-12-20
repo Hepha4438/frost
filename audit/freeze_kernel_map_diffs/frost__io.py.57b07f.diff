@@ -1,0 +1,53 @@
+--- pushed
++++ frozen
+@@ -8 +8 @@
+-from typing import Any, Dict, List, Optional, Sequence, Tuple
++from typing import Any, Callable, Dict, List, Optional, Sequence, Tuple
+@@ -105,0 +106 @@
++    accept: Optional[Callable[[str], bool]] = None,
+@@ -107 +108 @@
+-    """Locate the first existing path matching any glob pattern across search roots."""
++    """Locate the first existing path matching any glob pattern across search roots (optionally filtered by `accept`)."""
+@@ -113,0 +115,2 @@
++            if accept is not None:
++                hits = [h for h in hits if accept(h)]
+@@ -197,0 +201,19 @@
++_SPATCH_TISSUE_DIRS = ("coad", "ov", "hcc")
++
++
++def _emb_of_tissue(path: str, tissue: str) -> bool:
++    """False if `path` lies under `<other spatch tissue>/emb_*/` (several tissues can be mounted at once; assay names collide)."""
++    parts = path.split(os.sep)
++    for i, part in enumerate(parts[1:], start=1):
++        if part.startswith("emb_") and parts[i - 1] in _SPATCH_TISSUE_DIRS and parts[i - 1] != tissue:
++            return False
++        if part.startswith("emb_"):
++            # `<P>/emb_*/`: if P holds lite dirs of other tissues but none of this tissue, the embedding belongs to another tissue
++            # (e.g. cvlung/emb_scgpt/visiumhd_obs.csv must not be used for cvcrc1/visiumhd; assay names collide across tissues)
++            base = os.sep.join(parts[:i])
++            lites = [d for d in glob.glob(os.path.join(base, "scen1_*_lite")) + glob.glob(os.path.join(base, "spatch_*_lite"))]
++            if lites and not any(os.path.basename(d) in (f"scen1_{tissue}_lite", f"spatch_{tissue}_lite") for d in lites):
++                return False
++    return True
++
++
+@@ -210 +232 @@
+-    path = find_path(patterns, roots=roots, prefer_substring=tissue)
++    path = find_path(patterns, roots=roots, prefer_substring=tissue, accept=lambda p: _emb_of_tissue(p, tissue))
+@@ -354 +376 @@
+-    path = find_path(patterns, roots=roots, prefer_substring=tissue)
++    path = find_path(patterns, roots=roots, prefer_substring=tissue, accept=lambda p: _emb_of_tissue(p, tissue))
+@@ -380,0 +403 @@
++    generate_if_missing: bool = False,
+@@ -390,0 +414,6 @@
++    if path is None and generate_if_missing and tissue in ("coad", "ov", "hcc"):
++        # SPATCH lite prepared without the file: regenerate with the run04b section C logic (cached in /tmp)
++        path = os.path.join("/tmp", f"frost_recoverable_{tissue}", "recoverable_classes.json")
++        if not os.path.exists(path):
++            from .recoverable import write_recoverable_json
++            path = write_recoverable_json(tissue, os.path.dirname(path), roots=roots)
+@@ -402,0 +432 @@
++    generate_if_missing: bool = False,
+@@ -405 +435 @@
+-    data = load_all_recoverable_classes(tissue, roots=roots)
++    data = load_all_recoverable_classes(tissue, roots=roots, generate_if_missing=generate_if_missing)

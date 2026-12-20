@@ -55,7 +55,7 @@ frost/ (repository root)
 | 4b2 | `04b2_frost_spatch_ov.ipynb` | GPU T4 (EM) + CPU (gate) | FROST Stage-1 EM + Stage-2 at seed 0 on SPATCH OV (4 pairs, `float16` cached niche); split per tissue to stay below the 12 h session limit | Tables 1, S4–S6, Timing |
 | 4b3 | `04b3_frost_spatch_hcc.ipynb` | GPU T4 (EM) + CPU (gate) | FROST Stage-1 EM + Stage-2 at seed 0 on SPATCH HCC (4 pairs, `float16` cached niche); split per tissue to stay below the 12 h session limit | Tables 1, S4–S6, Timing |
 | 4c | `04c_frost_tma.ipynb` | GPU T4 (EM) + CPU (gate) | FROST Stage-1 EM + Stage-2 at seed 0 on Wang TMA (5 pairs, `float32` niche) | Tables 1, S4–S6, Timing |
-| 5a | `05a_metrics_tables.ipynb` | CPU | Computes scIB v2 (`batch_v2`, `bio_v2`, `total_v2`), `xfer_main`, `st_ari`, `pas_abs_dev`, `pas10_abs_dev`, `pas15_pred`, `pas15_true` -> `metrics_25pairs_seed0.csv` | Tables 1, 3, S4, S5, PAS10/PAS15 |
+| 5a | `05a1_metrics_pairs_00_07.ipynb`, `05a2_metrics_pairs_08_15.ipynb`, `05a3_metrics_pairs_16_24.ipynb` (pairs 0-7 / 8-15 / 16-24, ~2 h each) + `05a4_metrics_agg.ipynb` (merges the 25 per-pair tables) | CPU | Computes scIB v2 (`batch_v2`, `bio_v2`, `total_v2`), `xfer_main`, `st_ari`, `pas_abs_dev`, `pas10_abs_dev`, `pas15_pred`, `pas15_true` -> `metrics_25pairs_seed0.csv` | Tables 1, 3, S4, S5, PAS10/PAS15 |
 | 5b | `05b_gate_benchmark.ipynb` | GPU T4 | NCA group-lasso microenvironment gate specificity benchmark (real vs shuffled descriptor) across 78 active cohorts (SEA-AD excluded) -> `gate_benchmark_results.csv` | Table 2, Table S8 |
 | 6 | `06_downstream_malignant.ipynb` | CPU | Zero-shot reference-trained LR & 15-NN malignant classification: NSCLC Lung13 Tier 1, SPATCH Tier 2a, COAD CosMx/VHD-FFPE Tier 2b (`tau_ref = -0.35`), Wang tTMA1 CRC | Tables 3, 4, Supp. Malignant Tables |
 | 7a | `07a_downstream_imputation_cv.ipynb` | GPU T4 | 5-fold zero-leakage gene masking imputation across 15 pairs (cell, 100 um, 200 um) + `spatial_qc.csv` (Lung13 cell-resolution fix) | Supp. Imputation & Spatial QC Tables |
@@ -69,37 +69,54 @@ frost/ (repository root)
 Each notebook was run as one Kaggle kernel; `07a` is the template that was split into five kernels `07a1`-`07a5` (07a5 ran on `hepha4438` because `hepha3107` had used its weekly GPU quota).
 Links point to the latest version of each kernel at the time of writing (public kernels; outputs are the seed-0 tables used in the paper).
 
-| Notebook | Kaggle kernel of the release run (seed 0) | last run (UTC date) |
+| Notebook | Kaggle kernel of the release run (seed 0) | last run (UTC date) | computation vs `v1.0-freeze` |
+|---|---|---|---|
+| `00_setup` | [hepha4438/frost-release-00-setup](https://www.kaggle.com/code/hepha4438/frost-release-00-setup) | 2026-12-18 | differs: rerun at v1.0-freeze |
+| `01a_prep_spatch_coad` | [hepha4438/frost-release-01a-prep-spatch-coad](https://www.kaggle.com/code/hepha4438/frost-release-01a-prep-spatch-coad) | 2026-12-18 | same computation as v1.0-freeze |
+| `01b1_prep_spatch_ov` | [ngovuminh00060006/frost-release-01b-prep-spatch-ov](https://www.kaggle.com/code/ngovuminh00060006/frost-release-01b-prep-spatch-ov) | 2026-12-19 | same computation as v1.0-freeze |
+| `01b2_prep_spatch_hcc` | [ngovuminh00060006/frost-release-01b-prep-spatch-hcc](https://www.kaggle.com/code/ngovuminh00060006/frost-release-01b-prep-spatch-hcc) | 2026-12-19 | same computation as v1.0-freeze |
+| `01c_prep_nsclc_tma` | [minhminhminh0005/frost-release-01c-prep-nsclc-tma](https://www.kaggle.com/code/minhminhminh0005/frost-release-01c-prep-nsclc-tma) | 2026-12-18 | same computation as v1.0-freeze |
+| `01c2_embed_nsclc_ref` | [ngovuminh00060006/frost-release-01c2-embed-nsclc-ref](https://www.kaggle.com/code/ngovuminh00060006/frost-release-01c2-embed-nsclc-ref) | 2026-12-19 | same computation as v1.0-freeze |
+| `01d_prep_tma_gate` | [ngovuminh00060006/frost-release-01d-prep-tma-gate](https://www.kaggle.com/code/ngovuminh00060006/frost-release-01d-prep-tma-gate) | 2026-12-18 | same computation as v1.0-freeze |
+| `02_baselines` | [hepha4438/frost-release-02-baselines](https://www.kaggle.com/code/hepha4438/frost-release-02-baselines) | 2026-12-19 | same computation as v1.0-freeze |
+| `03a_usher_kb1` | [hepha3107/frost-release-03a-usher-kb1](https://www.kaggle.com/code/hepha3107/frost-release-03a-usher-kb1) | 2026-12-19 | same computation as v1.0-freeze |
+| `03b1_usher_spatch_coad` | [minh0003tungtungtung/frost-release-03b1-usher-spatch-coad](https://www.kaggle.com/code/minh0003tungtungtung/frost-release-03b1-usher-spatch-coad) | 2026-12-19 | same computation as v1.0-freeze |
+| `03b2_usher_spatch_ov` | [ngovuminh00060006/frost-release-03b2-usher-spatch-ov](https://www.kaggle.com/code/ngovuminh00060006/frost-release-03b2-usher-spatch-ov) | 2026-12-19 | same computation as v1.0-freeze |
+| `03b3_usher_spatch_hcc` | [ngovuminh00060006/frost-release-03b3-usher-spatch-hcc](https://www.kaggle.com/code/ngovuminh00060006/frost-release-03b3-usher-spatch-hcc) | 2026-12-19 | same computation as v1.0-freeze |
+| `03c_usher_tma` | [minhminhminh0005/frost-release-03c-usher-tma](https://www.kaggle.com/code/minhminhminh0005/frost-release-03c-usher-tma) | 2026-12-19 | differs: rerun at v1.0-freeze |
+| `04a_frost_kb1` | [hepha3107/frost-release-04a-frost-kb1](https://www.kaggle.com/code/hepha3107/frost-release-04a-frost-kb1) | 2026-12-19 | same computation as v1.0-freeze |
+| `04a_cpu_frost_heart` | [hepha4438/frost-release-04a-cpu-frost-heart](https://www.kaggle.com/code/hepha4438/frost-release-04a-cpu-frost-heart) | 2026-12-19 | same computation as v1.0-freeze |
+| `04b1_frost_spatch_coad` | [hepha4438/frost-release-04b1-frost-spatch-coad](https://www.kaggle.com/code/hepha4438/frost-release-04b1-frost-spatch-coad) | 2026-12-19 | same computation as v1.0-freeze |
+| `04b2_frost_spatch_ov` | [ngovuminh00060006/frost-release-04b2-frost-spatch-ov](https://www.kaggle.com/code/ngovuminh00060006/frost-release-04b2-frost-spatch-ov) | 2026-12-19 | same computation as v1.0-freeze |
+| `04b3_frost_spatch_hcc` | [hepha3107/frost-release-04b3-frost-spatch-hcc](https://www.kaggle.com/code/hepha3107/frost-release-04b3-frost-spatch-hcc) | 2026-12-19 | same computation as v1.0-freeze |
+| `04c_frost_tma` | [ngovuminh00060006/frost-release-04c-frost-tma](https://www.kaggle.com/code/ngovuminh00060006/frost-release-04c-frost-tma) | 2026-12-19 | same computation as v1.0-freeze |
+| `05a_metrics_tables (v3)` | [minhminhminh0005/frost-release-05a-metrics-tables](https://www.kaggle.com/code/minhminhminh0005/frost-release-05a-metrics-tables) | 2026-12-20 | differs: rerun at v1.0-freeze as 05a1-05a4 |
+| `05b_gate_benchmark (v4)` | [minh0003tungtungtung/frost-release-05b-gate-benchmark](https://www.kaggle.com/code/minh0003tungtungtung/frost-release-05b-gate-benchmark) | 2026-12-20 | same computation as v1.0-freeze |
+| `06_downstream_malignant` | [minh0003tungtungtung/frost-release-06-downstream-malignant](https://www.kaggle.com/code/minh0003tungtungtung/frost-release-06-downstream-malignant) | 2026-12-19 | same computation as v1.0-freeze |
+| `07a1_imp_cv_dlpfc_tma (v4)` | [minhminhminh0005/frost-release-07a1-imp-cv-dlpfc-tma](https://www.kaggle.com/code/minhminhminh0005/frost-release-07a1-imp-cv-dlpfc-tma) | 2026-12-20 | same computation as v1.0-freeze |
+| `07a2_imp_cv_heart_nsclc` | [hepha3107/frost-release-07a2-imp-cv-heart-nsclc](https://www.kaggle.com/code/hepha3107/frost-release-07a2-imp-cv-heart-nsclc) | 2026-12-19 | same computation as v1.0-freeze |
+| `07a3_imp_cv_coad_pca` | [hepha4438/frost-release-07a3-imp-cv-coad-pca](https://www.kaggle.com/code/hepha4438/frost-release-07a3-imp-cv-coad-pca) | 2026-12-19 | same computation as v1.0-freeze |
+| `07a4_imp_cv_coad_scgpt (v3)` | [ngovuminh00060006/frost-release-07a4-imp-cv-coad-scgpt](https://www.kaggle.com/code/ngovuminh00060006/frost-release-07a4-imp-cv-coad-scgpt) | 2026-12-20 | same computation as v1.0-freeze |
+| `07a5_imp_cv_ov_hcc` | [hepha4438/frost-release-07a5-imp-cv-ov-hcc](https://www.kaggle.com/code/hepha4438/frost-release-07a5-imp-cv-ov-hcc) | 2026-12-20 | same computation as v1.0-freeze |
+| `07b_downstream_imputation_oop` | [hepha4438/frost-release-07b-downstream-imputation-oop](https://www.kaggle.com/code/hepha4438/frost-release-07b-downstream-imputation-oop) | 2026-12-19 | same computation as v1.0-freeze |
+| `08_verify` | not run yet (runs after the reruns) | - | - |
+
+Kernels that differ from the frozen code are rerun with the code of tag `v1.0-freeze` (docker image pinned, see Environment); their links are added to the table below when they finish:
+
+| Notebook | Kaggle kernel | state |
 |---|---|---|
-| `00_setup` | [hepha4438/frost-release-00-setup](https://www.kaggle.com/code/hepha4438/frost-release-00-setup) | 2026-12-18 |
-| `01a_prep_spatch_coad` | [hepha4438/frost-release-01a-prep-spatch-coad](https://www.kaggle.com/code/hepha4438/frost-release-01a-prep-spatch-coad) | 2026-12-18 |
-| `01b1_prep_spatch_ov` | [ngovuminh00060006/frost-release-01b-prep-spatch-ov](https://www.kaggle.com/code/ngovuminh00060006/frost-release-01b-prep-spatch-ov) | 2026-12-19 |
-| `01b2_prep_spatch_hcc` | [ngovuminh00060006/frost-release-01b-prep-spatch-hcc](https://www.kaggle.com/code/ngovuminh00060006/frost-release-01b-prep-spatch-hcc) | 2026-12-19 |
-| `01c_prep_nsclc_tma` | [minhminhminh0005/frost-release-01c-prep-nsclc-tma](https://www.kaggle.com/code/minhminhminh0005/frost-release-01c-prep-nsclc-tma) | 2026-12-18 |
-| `01c2_embed_nsclc_ref` | [ngovuminh00060006/frost-release-01c2-embed-nsclc-ref](https://www.kaggle.com/code/ngovuminh00060006/frost-release-01c2-embed-nsclc-ref) | 2026-12-19 |
-| `01d_prep_tma_gate` | [ngovuminh00060006/frost-release-01d-prep-tma-gate](https://www.kaggle.com/code/ngovuminh00060006/frost-release-01d-prep-tma-gate) | 2026-12-18 |
-| `02_baselines` | [hepha4438/frost-release-02-baselines](https://www.kaggle.com/code/hepha4438/frost-release-02-baselines) | 2026-12-19 |
-| `03a_usher_kb1` | [hepha3107/frost-release-03a-usher-kb1](https://www.kaggle.com/code/hepha3107/frost-release-03a-usher-kb1) | 2026-12-19 |
-| `03b1_usher_spatch_coad` | [minh0003tungtungtung/frost-release-03b1-usher-spatch-coad](https://www.kaggle.com/code/minh0003tungtungtung/frost-release-03b1-usher-spatch-coad) | 2026-12-19 |
-| `03b2_usher_spatch_ov` | [ngovuminh00060006/frost-release-03b2-usher-spatch-ov](https://www.kaggle.com/code/ngovuminh00060006/frost-release-03b2-usher-spatch-ov) | 2026-12-19 |
-| `03b3_usher_spatch_hcc` | [ngovuminh00060006/frost-release-03b3-usher-spatch-hcc](https://www.kaggle.com/code/ngovuminh00060006/frost-release-03b3-usher-spatch-hcc) | 2026-12-19 |
-| `03c_usher_tma` | [minhminhminh0005/frost-release-03c-usher-tma](https://www.kaggle.com/code/minhminhminh0005/frost-release-03c-usher-tma) | 2026-12-19 |
-| `04a_frost_kb1` | [hepha3107/frost-release-04a-frost-kb1](https://www.kaggle.com/code/hepha3107/frost-release-04a-frost-kb1) | 2026-12-19 |
-| `04a_cpu_frost_heart` | [hepha4438/frost-release-04a-cpu-frost-heart](https://www.kaggle.com/code/hepha4438/frost-release-04a-cpu-frost-heart) | 2026-12-19 |
-| `04b1_frost_spatch_coad` | [hepha4438/frost-release-04b1-frost-spatch-coad](https://www.kaggle.com/code/hepha4438/frost-release-04b1-frost-spatch-coad) | 2026-12-19 |
-| `04b2_frost_spatch_ov` | [ngovuminh00060006/frost-release-04b2-frost-spatch-ov](https://www.kaggle.com/code/ngovuminh00060006/frost-release-04b2-frost-spatch-ov) | 2026-12-19 |
-| `04b3_frost_spatch_hcc` | [hepha3107/frost-release-04b3-frost-spatch-hcc](https://www.kaggle.com/code/hepha3107/frost-release-04b3-frost-spatch-hcc) | 2026-12-19 |
-| `04c_frost_tma` | [ngovuminh00060006/frost-release-04c-frost-tma](https://www.kaggle.com/code/ngovuminh00060006/frost-release-04c-frost-tma) | 2026-12-19 |
-| `05a_metrics_tables (v3)` | [minhminhminh0005/frost-release-05a-metrics-tables](https://www.kaggle.com/code/minhminhminh0005/frost-release-05a-metrics-tables) | 2026-12-20 |
-| `05b_gate_benchmark (v4)` | [minh0003tungtungtung/frost-release-05b-gate-benchmark](https://www.kaggle.com/code/minh0003tungtungtung/frost-release-05b-gate-benchmark) | 2026-12-20 |
-| `06_downstream_malignant` | [minh0003tungtungtung/frost-release-06-downstream-malignant](https://www.kaggle.com/code/minh0003tungtungtung/frost-release-06-downstream-malignant) | 2026-12-19 |
-| `07a1_imp_cv_dlpfc_tma (v4)` | [minhminhminh0005/frost-release-07a1-imp-cv-dlpfc-tma](https://www.kaggle.com/code/minhminhminh0005/frost-release-07a1-imp-cv-dlpfc-tma) | 2026-12-20 |
-| `07a2_imp_cv_heart_nsclc` | [hepha3107/frost-release-07a2-imp-cv-heart-nsclc](https://www.kaggle.com/code/hepha3107/frost-release-07a2-imp-cv-heart-nsclc) | 2026-12-19 |
-| `07a3_imp_cv_coad_pca` | [hepha4438/frost-release-07a3-imp-cv-coad-pca](https://www.kaggle.com/code/hepha4438/frost-release-07a3-imp-cv-coad-pca) | 2026-12-19 |
-| `07a4_imp_cv_coad_scgpt (v3)` | [ngovuminh00060006/frost-release-07a4-imp-cv-coad-scgpt](https://www.kaggle.com/code/ngovuminh00060006/frost-release-07a4-imp-cv-coad-scgpt) | 2026-12-20 |
-| `07a5_imp_cv_ov_hcc` | [hepha4438/frost-release-07a5-imp-cv-ov-hcc](https://www.kaggle.com/code/hepha4438/frost-release-07a5-imp-cv-ov-hcc) | 2026-12-20 |
-| `07b_downstream_imputation_oop` | [hepha4438/frost-release-07b-downstream-imputation-oop](https://www.kaggle.com/code/hepha4438/frost-release-07b-downstream-imputation-oop) | 2026-12-19 |
-| `08_verify` | not run yet (runs after the code freeze) | - |
+| `00_setup` | (pending) | rerun at `v1.0-freeze` |
+| `03c_usher_tma` | (pending, account `hepha4438`) | rerun at `v1.0-freeze`, maps compared bit-wise with the kernel above |
+| `05a1_metrics_pairs_00_07` / `05a2_metrics_pairs_08_15` / `05a3_metrics_pairs_16_24` / `05a4_metrics_agg` | (pending) | rerun at `v1.0-freeze`, merged table compared byte-wise with 05a v3 |
+| `08_verify` | (pending) | after the reruns |
+
+### Pushed kernels versus the frozen code
+
+`audit/freeze_kernel_map.md` compares, for every release kernel, the latest pushed notebook and the `frost` package embedded in it with the frozen notebooks and package (real diffs in `audit/freeze_kernel_map_diffs/`). The column above is its classification:
+
+- *same computation*: every differing line is logging, a diagnostics block, download fail-fast, timeout/retry of the scGPT worker, the scGPT-spatial commit pin (the commit that was `HEAD` during the runs), an unused code path, or an explicit value equal to the default.
+- *differs*: `00_setup` (pushed pin `scib-metrics==0.6.3`, frozen `0.6.2`), `03c_usher_tma` (pushed USHER worker without `OMP/MKL/OPENBLAS_NUM_THREADS=4`) and `05a` (split into `05a1-05a4`).
+- One entry is reasoning, not a bit proof: `io.find_path` now rejects an `emb_*` directory that belongs to another tissue. It changes the chosen file only if the older package had picked another tissue's embedding. The outputs of the kernels with the older package (02, 06, 07a2, 07a3, 07b, 01c2) were checked against the original numbers: 05a v3 reproduces 2128/2128 values of `results_v2/per_seed_25pairs_v2.csv` within 5e-4 and 05b, 06 and 07b match their reference tables (`reference_data/release_*.csv`, `08_verify`).
 
 `frost-release-ccby-data` ([dataset](https://www.kaggle.com/datasets/hepha4438/frost-release-ccby-data)) holds the CC-BY inputs and the scGPT-spatial weights (see Upstream Code & Dataset Policy).
 
@@ -131,10 +148,10 @@ Links point to the latest version of each kernel at the time of writing (public 
 - Threads: every metric / downstream worker runs in a fresh subprocess with `OMP_NUM_THREADS=MKL_NUM_THREADS=OPENBLAS_NUM_THREADS=4` (plus `NN_JOBS=4` for 06 and 07a/07b), matching the original kernels; a missing thread variable changes USHER results on DLPFC/Heart (found and fixed in 03a v2).
 - `scib-metrics==0.6.2` is enforced fail-fast in the notebooks that need it (see below).
 
-## Code hashes (pre-freeze)
+## Code hashes (`v1.0-freeze`)
 
-`HASHES.sha256` lists SHA-256 of every file of the `frost` package, `build_notebooks.py`, `requirements.txt`, `tests/` and the 30 notebooks. Aggregate: SHA-256 of the lines of `HASHES.sha256` that start with `frost/` -> first 16 hex digits `a186934cc0bc0764` (package tree); SHA-256 of `HASHES.sha256` -> `fb4287c6dbdd5a3e`.
-These are the hashes of this repository state. Some Kaggle kernels were pushed earlier than the latest notebook edit (the latest edits are robustness changes of `07a` and diagnostics that do not change computations), so the hashes do not yet identify each pushed kernel version one-to-one: the frozen public rerun of all kernels is still pending, after which the hashes of the rerun will be added here.
+`HASHES.sha256` lists SHA-256 of every file of the `frost` package, `build_notebooks.py`, `requirements.txt`, `tests/` and the 33 notebooks. Aggregate: SHA-256 of the lines of `HASHES.sha256` that start with `frost/` -> first 16 hex digits `8c84ff9de7528878` (package tree); SHA-256 of `HASHES.sha256` -> `00e90a9ff62635d0`.
+These are the hashes of the frozen code (tag `v1.0-freeze`). Kernels classified "same computation" in the table above keep their earlier output: their pushed code differs from the frozen code only in lines that do not change the numbers (`audit/freeze_kernel_map.md`), so their embedded package hashes are not the ones above. The rerun kernels use exactly the frozen notebooks.
 
 ## Known differences from the original paper numbers (why seed 0 was re-run)
 
@@ -144,11 +161,11 @@ Evidence (audit/diag05a, audit/envswap): running the original script packages em
 
 ## Status
 
-**This is a pre-freeze release.**
+**Code frozen at tag `v1.0-freeze`.** The code is not edited after the tag except for errors.
 
-- All hashes in this README and `HASHES.sha256` are pre-freeze hashes of the current code; they will change at the code freeze.
+- Kernels classified "same computation" keep the output of their release run (public). `00_setup`, `03c_usher_tma`, `05a1-05a4` and `08_verify` are run with the frozen code and the docker image pinned; results and links are added to the table above (README only; the tag stays on the code).
+- The docker image of the rerun kernels is the Kaggle default image of the run date (pinned with `docker_image_pinning_type: original`); it is the image of the rerun, not of the December release kernels.
 - `requirements.txt` is not a frozen environment (it lists only what the notebooks install); the `pip freeze` of the release kernels is in `env/`.
-- The seed-0 kernels listed above produce the reference tables. The code freeze, the bit-for-bit rerun of every kernel with the frozen code (public run) and `08_verify` on the frozen outputs are still pending.
 
 ## Reference numbers for the paper (`results_v2/`)
 

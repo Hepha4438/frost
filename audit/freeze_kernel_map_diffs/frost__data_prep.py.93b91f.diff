@@ -1,0 +1,170 @@
+--- pushed
++++ frozen
+@@ -8,0 +9 @@
++import time
+@@ -38,2 +39,7 @@
+-def download_file(url: str, dest_path: str, timeout: int = 120, retries: int = 4) -> str:
+-    """Download a file from `url` with retries and streaming write."""
++def download_file(url: str, dest_path: str, timeout: int = 120, retries: int = 1, max_seconds: int = 3600) -> str:
++    """Download `url` to `dest_path` (I/O only; fail fast).
++
++    - `max_seconds` is a hard wall-clock cap for the WHOLE file (all attempts); exceeding it raises immediately.
++    - At most `retries` extra attempt(s) (default 1), resuming with an HTTP Range request while budget remains.
++    - Byte progress is printed every 30 s; the final size is checked against Content-Length.
++    """
+@@ -44,2 +50,2 @@
+-    headers = {"User-Agent": "FROST-Release-Downloader/1.0"}
+-
++    name = os.path.basename(dest_path)
++    t_start = time.time()
+@@ -47 +53,10 @@
+-    for attempt in range(1, retries + 1):
++
++    def _fail(msg: str) -> "RuntimeError":
++        got = os.path.getsize(tmp_path) if os.path.exists(tmp_path) else 0
++        return RuntimeError(f"Download failed: file={name} url={url} bytes_downloaded={got} elapsed={time.time() - t_start:.0f}s (cap {max_seconds}s): {msg}")
++
++    for attempt in range(1, int(retries) + 2):
++        have = os.path.getsize(tmp_path) if os.path.exists(tmp_path) else 0
++        headers = {"User-Agent": "FROST-Release-Downloader/1.0"}
++        if have > 0:
++            headers["Range"] = f"bytes={have}-"
+@@ -51 +66,5 @@
+-                with open(tmp_path, "wb") as f:
++                if have > 0 and resp.status_code != 206:
++                    have = 0  # server ignored Range -> restart this file from scratch
++                total = int(resp.headers["Content-Length"]) + have if resp.headers.get("Content-Length") else None
++                t_log = time.time()
++                with open(tmp_path, "ab" if have > 0 else "wb") as f:
+@@ -53,2 +72,12 @@
+-                        if chunk:
+-                            f.write(chunk)
++                        if not chunk:
++                            continue
++                        f.write(chunk)
++                        have += len(chunk)
++                        now = time.time()
++                        if now - t_log >= 30:
++                            t_log = now
++                            print(f"[download {name}] attempt {attempt}: {have / 1e6:.0f}/{(total or 0) / 1e6:.0f} MB, {now - t_start:.0f}s", flush=True)
++                        if now - t_start > max_seconds:
++                            raise _fail("total time cap exceeded")
++            if total is not None and have != total:
++                raise IOError(f"size mismatch: got {have} bytes, Content-Length says {total}")
+@@ -55,0 +85 @@
++            print(f"[download {name}] done: {have / 1e6:.0f} MB in {time.time() - t_start:.0f}s", flush=True)
+@@ -56,0 +87,4 @@
++        except RuntimeError as exc:
++            if str(exc).startswith("Download failed:"):
++                raise  # cap exceeded: stop immediately, no retry
++            last_err = exc
+@@ -59,3 +93,4 @@
+-            if os.path.exists(tmp_path):
+-                os.remove(tmp_path)
+-    raise RuntimeError(f"Failed downloading {url} after {retries} attempts: {last_err}")
++        print(f"[download {name}] attempt {attempt} failed: {last_err!r}", flush=True)
++        if time.time() - t_start > max_seconds:
++            raise _fail(f"total time cap exceeded after error: {last_err!r}")
++    raise _fail(f"{last_err!r}")
+@@ -255,0 +291 @@
++    niche_f16_roundtrip: bool = False,
+@@ -338,2 +374,7 @@
+-            np.save(os.path.join(niche_cache_dir, f"niche_{target_assay}_{query_assay}.npy"), niche_r.astype(np.float16))
+-            np.save(os.path.join(niche_cache_dir, f"niche_{query_assay}.npy"), niche_q.astype(np.float16))
++            nr_f16 = niche_r.astype(np.float16)
++            nq_f16 = niche_q.astype(np.float16)
++            np.save(os.path.join(niche_cache_dir, f"niche_{target_assay}_{query_assay}.npy"), nr_f16)
++            np.save(os.path.join(niche_cache_dir, f"niche_{query_assay}.npy"), nq_f16)
++            if niche_f16_roundtrip:
++                niche_r = nr_f16.astype(np.float32)
++                niche_q = nq_f16.astype(np.float32)
+@@ -542,0 +584,3 @@
++    # recoverable_classes.json (run04b section C logic; same file the original 04b/26c/27c kernels fed to the evaluation)
++    from .recoverable import write_recoverable_json
++    write_recoverable_json(tissue, lite_dir, roots=[work_dir])
+@@ -676 +720,2 @@
+-        subprocess.run(["git", "clone", SOURCE_REGISTRY["scgpt_spatial_v1"]["repo_url"], scgpt_repo_dir], check=True)
++        subprocess.run(["git", "clone", SOURCE_REGISTRY["scgpt_spatial_v1"]["repo_url"], scgpt_repo_dir], check=True, timeout=900)
++        subprocess.run(["git", "-C", scgpt_repo_dir, "checkout", "-q", SOURCE_REGISTRY["scgpt_spatial_v1"]["commit"]], check=True, timeout=300)
+@@ -1285,0 +1331,81 @@
++
++def compute_masked_scgpt_folds_isolated(
++    tissue: str,
++    query_assay: str,
++    target_assay: str,
++    model_dir: str,
++    out_dir: str,
++    folds_genes_upper: Sequence[Sequence[str]],
++    Xq: sp.csr_matrix,
++    obs_q: pd.DataFrame,
++    var_q: pd.DataFrame,
++    scgpt_repo_dir: str = "/kaggle/working/scGPT-spatial",
++    timeout_s: int = 100 * 60,
++) -> Dict[int, np.ndarray]:
++    """Masked-gene scGPT embeddings in a FRESH python process (as the original `scgpt_mask_worker.py` in an isolated venv).
++
++    07a1/07a4 hung (7 h, no error) right after the in-process scGPT passes (DataLoader forks + CUDA state in the USHER process).
++    Here the scGPT/CUDA state dies with the worker; if all fold caches already exist they are reused without any subprocess;
++    `timeout_s` turns a hang into one retry, then an error; the worker dumps all thread stacks every 15 min (faulthandler).
++    """
++    import pickle
++    import subprocess
++    import sys
++
++    n_folds = len(folds_genes_upper)
++    fps = [os.path.join(out_dir, f"{tissue}_{query_assay}_fs_scgpt_fold{fi}.npy") for fi in range(n_folds)]
++    os.makedirs(out_dir, exist_ok=True)
++    # Reuse fold caches of an earlier (stopped) run of the same shard attached as kernel source (verified bit-equal to the original worker output).
++    import glob
++    import shutil
++    for fi, fp in enumerate(fps):
++        if not os.path.exists(fp):
++            prior = sorted(glob.glob(f"/kaggle/input/**/masked_scgpt_cache/{os.path.basename(fp)}", recursive=True))
++            if prior and len(np.load(prior[0], mmap_mode="r")) == len(obs_q):
++                shutil.copy(prior[0], fp)
++                print(f"[scGPT-masked] reused prior cache {prior[0]}", flush=True)
++    if not all(os.path.exists(fp) and len(np.load(fp, mmap_mode="r")) == len(obs_q) for fp in fps):
++        job = os.path.join(out_dir, f"_job_{tissue}_{query_assay}_{os.getpid()}.pkl")
++        with open(job, "wb") as f:
++            pickle.dump({"tissue": tissue, "query_assay": query_assay, "target_assay": target_assay, "model_dir": model_dir,
++                         "out_dir": out_dir, "folds": [list(g) for g in folds_genes_upper], "Xq": sp.csr_matrix(Xq),
++                         "obs_q": obs_q, "var_q": var_q, "scgpt_repo_dir": scgpt_repo_dir}, f, protocol=4)
++        pkg_parent = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
++        env = dict(os.environ, MPLBACKEND="Agg", PYTHONUNBUFFERED="1", PYTHONPATH=pkg_parent + os.pathsep + os.environ.get("PYTHONPATH", ""))
++        print(f"[scGPT-masked] {tissue}:{query_assay} {n_folds} folds in isolated process (timeout {timeout_s}s)", flush=True)
++        import collections
++        import threading
++        cmd = [sys.executable, "-m", "frost.scgpt_worker", job]
++        for attempt in (1, 2):   # one retry after a timeout OR a non-zero exit (negative = killed by signal); folds already on disk are reused
++            tail = collections.deque(maxlen=60)
++            proc = subprocess.Popen(cmd, env=env, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True, bufsize=1, errors="replace")
++
++            def _pump(p=proc, t=tail):
++                for line in p.stdout:
++                    t.append(line.rstrip("\n"))
++                    print(line, end="", flush=True)
++
++            th = threading.Thread(target=_pump, daemon=True)
++            th.start()
++            reason = None
++            try:
++                rc = proc.wait(timeout=timeout_s)
++            except subprocess.TimeoutExpired:
++                proc.kill()
++                proc.wait()
++                rc, reason = None, f"timed out after {timeout_s}s"
++            th.join(timeout=30)
++            if rc == 0:
++                break
++            if reason is None:
++                reason = f"exit code {rc}" + (f" (killed by signal {-rc})" if rc < 0 else "")
++            done = [fi for fi, fp in enumerate(fps) if os.path.exists(fp)]
++            print(f"[scGPT-masked] {tissue}:{query_assay} worker failed: {reason} (attempt {attempt}/2); folds on disk: {done}; last worker output:\n  "
++                  + "\n  ".join(list(tail)[-25:]), flush=True)
++            if attempt == 2:
++                if rc is None:
++                    raise subprocess.TimeoutExpired(cmd, timeout_s)
++                raise subprocess.CalledProcessError(rc, cmd, output="\n".join(tail))
++            print(f"[scGPT-masked] {tissue}:{query_assay} retrying once, reusing folds {done}", flush=True)
++        os.remove(job)
++    return {fi: np.load(fp).astype(np.float32) for fi, fp in enumerate(fps)}
