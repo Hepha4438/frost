@@ -64,8 +64,8 @@ Seed-0 runs used for the paper (public kernels; each output holds the tables of 
 | `05a1_metrics_pairs_00_07` | [hepha4438/frost-release-05a1-metrics-pairs-00-07](https://www.kaggle.com/code/hepha4438/frost-release-05a1-metrics-pairs-00-07) |
 | `05a2_metrics_pairs_08_15` | [minh0003tungtungtung/frost-release-05a2-metrics-pairs-08-15](https://www.kaggle.com/code/minh0003tungtungtung/frost-release-05a2-metrics-pairs-08-15) |
 | `05a3_metrics_pairs_16_24` | [ngovuminh00060006/frost-release-05a3-metrics-pairs-16-24](https://www.kaggle.com/code/ngovuminh00060006/frost-release-05a3-metrics-pairs-16-24) |
-| `05a4_metrics_agg` | (pending) |
-| `08_verify` | (pending) |
+| `05a4_metrics_agg` | [hepha4438/frost-release-05a4-metrics-agg](https://www.kaggle.com/code/hepha4438/frost-release-05a4-metrics-agg) |
+| `08_verify` | [hepha4438/frost-release-08-verify](https://www.kaggle.com/code/hepha4438/frost-release-08-verify) |
 
 Inputs: dataset [`hepha4438/frost-release-ccby-data`](https://www.kaggle.com/datasets/hepha4438/frost-release-ccby-data) (open-license data and scGPT-spatial weights).
 
