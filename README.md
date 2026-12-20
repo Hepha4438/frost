@@ -9,7 +9,8 @@ Clean, submission-quality Kaggle/Python pipeline reproducing **FROST** (*Fused-G
 ```
 frost/ (repository root)
 ├── README.md
-├── requirements.txt
+├── requirements.txt          # only what the notebooks install (see env/)
+├── env/                      # pip freeze of the release kernels + version table
 ├── build_notebooks.py          # Rebuilds standalone Kaggle notebooks in notebooks/
 ├── reference_data/             # Paper verification CSVs used exclusively by 08_verify
 ├── frost/                      # Core modular Python library
@@ -122,14 +123,17 @@ Links point to the latest version of each kernel at the time of writing (public 
 
 ## Environment
 
-- Kaggle CPU/T4 kernels, Python 3.13, default Kaggle image of 2026-12-20 (docker `gcr.io/kaggle-images/python@sha256:7de5e1496c568335455c8bb1f86f5c36f0591e87e92e9aa9f0eefcd07f227c66` is what the Kaggle API reports for CPU kernels; the API reports the *current* default image, not necessarily the image a past run used).
-- Full `pip freeze` of the 05a/metrics environment (CPU kernel, 2026-12-20): `audit/envcheck/freeze_kaggle_cpu_05a_env.txt` (numpy 2.2.6, scipy 1.16.3, scikit-learn 1.6.1, numba 0.61.2, pynndescent 0.6.0, pandas 2.3.3, igraph 1.0.0, scib-metrics 0.6.2 pinned, POT 0.9.7.post1, jax 0.11.1, anndata 0.14.0, scanpy 1.13.1; CPU Intel Xeon 2.20 GHz, OpenBLAS 0.3.29 Haswell). `requirements.txt` is the intended pin list; the freeze file is what actually ran.
+- Kaggle CPU and T4 kernels, Python 3.13, default Kaggle image on the run dates (2026-12-18 to 2026-12-20). The image sha cannot be obtained from the Kaggle API (it reports the current default image, not the one a past run used), so it is not recorded.
+- The exact packages are in `env/`: `pip freeze` of every kernel whose log has one (`env/freeze/<kernel>.txt`), merged into four group files, plus a table of key versions (`env/README.md`). The CPU kernels differ: 05a ran numpy 2.2.6, anndata 0.14.0, scanpy 1.13.1, scib-metrics 0.6.2; 02/05b/06 ran numpy 2.1.3, anndata 0.11.4; GPU kernels ran numpy 2.1.3, anndata 0.11.4, scanpy 1.12.6, torch 2.11.0+cu130. The bootstrap installs a pin only when the package is not importable, which is why anndata differs between images.
+- Kernels that ran before the freeze diagnostic existed (00, 01*, 03*, 04*, 07a1) have no freeze in their log; the frozen public rerun will print it for every kernel.
+- `requirements.txt` lists only the packages the notebooks install themselves, with their pinned versions, and the preinstalled versions as comments. It is not a full environment.
+- `audit/envcheck/freeze_kaggle_cpu_05a_env.txt` is the freeze of a diagnostic kernel, not of a release kernel (CPU Intel Xeon 2.20 GHz, OpenBLAS 0.3.29 Haswell).
 - Threads: every metric / downstream worker runs in a fresh subprocess with `OMP_NUM_THREADS=MKL_NUM_THREADS=OPENBLAS_NUM_THREADS=4` (plus `NN_JOBS=4` for 06 and 07a/07b), matching the original kernels; a missing thread variable changes USHER results on DLPFC/Heart (found and fixed in 03a v2).
 - `scib-metrics==0.6.2` is enforced fail-fast in the notebooks that need it (see below).
 
 ## Code hashes (pre-freeze)
 
-`HASHES.sha256` lists SHA-256 of every file of the `frost` package, `build_notebooks.py`, `requirements.txt`, `tests/` and the 30 notebooks. Aggregate: SHA-256 of the lines of `HASHES.sha256` that start with `frost/` -> first 16 hex digits `a186934cc0bc0764` (package tree); SHA-256 of `HASHES.sha256` -> `6921cd786a340211`.
+`HASHES.sha256` lists SHA-256 of every file of the `frost` package, `build_notebooks.py`, `requirements.txt`, `tests/` and the 30 notebooks. Aggregate: SHA-256 of the lines of `HASHES.sha256` that start with `frost/` -> first 16 hex digits `a186934cc0bc0764` (package tree); SHA-256 of `HASHES.sha256` -> `fb4287c6dbdd5a3e`.
 These are the hashes of this repository state. Some Kaggle kernels were pushed earlier than the latest notebook edit (the latest edits are robustness changes of `07a` and diagnostics that do not change computations), so the hashes do not yet identify each pushed kernel version one-to-one: the frozen public rerun of all kernels is still pending, after which the hashes of the rerun will be added here.
 
 ## Known differences from the original paper numbers (why seed 0 was re-run)
@@ -143,7 +147,7 @@ Evidence (audit/diag05a, audit/envswap): running the original script packages em
 **This is a pre-freeze release.**
 
 - All hashes in this README and `HASHES.sha256` are pre-freeze hashes of the current code; they will change at the code freeze.
-- `requirements.txt` is not the frozen environment. The full `pip freeze` of each run is in the kernel logs; `audit/envcheck/freeze_kaggle_cpu_05a_env.txt` holds one example.
+- `requirements.txt` is not a frozen environment (it lists only what the notebooks install); the `pip freeze` of the release kernels is in `env/`.
 - The seed-0 kernels listed above produce the reference tables. The code freeze, the bit-for-bit rerun of every kernel with the frozen code (public run) and `08_verify` on the frozen outputs are still pending.
 
 ## Reference numbers for the paper (`results_v2/`)
